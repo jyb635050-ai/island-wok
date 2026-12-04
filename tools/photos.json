@@ -1,0 +1,218 @@
+{
+ "pechay": {
+  "file": "img/pechay.jpg",
+  "commons": "File:Brassica rapa chinensis 4610994.jpg",
+  "author": "Jon Sullivan",
+  "license": "CC BY 4.0"
+ },
+ "pechay-baguio": {
+  "file": "img/pechay-baguio.jpg",
+  "commons": "File:Napa Cabbage.jpg",
+  "author": "SarKaLay စာကလေး",
+  "license": "CC BY-SA 4.0"
+ },
+ "cabbage": {
+  "file": "img/cabbage.jpg",
+  "commons": "File:Cabbage on farm.jpg",
+  "author": "Yusuf Muhammed Thanni",
+  "license": "CC BY-SA 4.0"
+ },
+ "kangkong": {
+  "file": "img/kangkong.jpg",
+  "commons": "File:Ipomoea aquatica (water spinach), harvested stems and leaves (SaatPilot).jpg",
+  "author": "Steffen Bauer (www.saatpilot.de)",
+  "license": "CC BY 4.0"
+ },
+ "ampalaya": {
+  "file": "img/ampalaya.jpg",
+  "commons": "File:ကြက်ဟင်းခါးသီး Bitter Melon.jpg",
+  "author": "စာကလေး SarKaLay",
+  "license": "CC0"
+ },
+ "eggplant": {
+  "file": "img/eggplant.jpg",
+  "commons": "File:Eleven long purple eggplants.jpg",
+  "author": "JVRKPRASAD",
+  "license": "CC BY-SA 4.0"
+ },
+ "sitaw": {
+  "file": "img/sitaw.jpg",
+  "commons": "File:Long Bean.JPG",
+  "author": "David",
+  "license": "Public domain"
+ },
+ "baguio-beans": {
+  "file": "img/baguio-beans.jpg",
+  "commons": "File:Green beans 169clue.jpg",
+  "author": "16:9clue",
+  "license": "CC BY 2.0"
+ },
+ "tomato": {
+  "file": "img/tomato.jpg",
+  "commons": "File:Tomatoes at a market in Maracaibo.jpg",
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "license": "CC0"
+ },
+ "potato": {
+  "file": "img/potato.jpg",
+  "commons": "File:Solanum tuberosum Red Scarlett20170523 7825.jpg",
+  "author": "Bff",
+  "license": "CC BY-SA 4.0"
+ },
+ "carrot": {
+  "file": "img/carrot.jpg",
+  "commons": "File:Carrots at Ljubljana Central Market.JPG",
+  "author": "domdomegg",
+  "license": "CC BY 4.0"
+ },
+ "squash": {
+  "file": "img/squash.jpg",
+  "commons": "File:Cucurbita moschata Bell group \"Anco\" fruit cut open pulp and seeds.jpg",
+  "author": "Carina Quiñones",
+  "license": "CC BY 3.0"
+ },
+ "chayote": {
+  "file": "img/chayote.jpg",
+  "commons": "File:Sechium edule dsc03481.jpg",
+  "author": "David Monniaux",
+  "license": "CC BY-SA 3.0"
+ },
+ "broccoli": {
+  "file": "img/broccoli.jpg",
+  "commons": "File:Liat Portal for Foodie Disorder - Fresh Broccoli.jpg",
+  "author": "HaJunkiyada",
+  "license": "CC BY-SA 4.0"
+ },
+ "cauliflower": {
+  "file": "img/cauliflower.jpg",
+  "commons": "File:Liat Portal for Foodie Disorder - Cauliflower from SF farmers' market.jpg",
+  "author": "HaJunkiyada",
+  "license": "CC BY-SA 4.0"
+ },
+ "celery": {
+  "file": "img/celery.jpg",
+  "commons": "File:Celery (1).jpg",
+  "author": "Renee Comet (Photographer)",
+  "license": "Public domain"
+ },
+ "bell-pepper": {
+  "file": "img/bell-pepper.jpg",
+  "commons": "File:Green Bell Pepper.jpg",
+  "author": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0"
+ },
+ "upo": {
+  "file": "img/upo.jpg",
+  "commons": "File:Lagenaria siceraria baby fruit.jpeg",
+  "author": "TBhagat",
+  "license": "CC BY-SA 4.0"
+ },
+ "patola": {
+  "file": "img/patola.jpg",
+  "commons": "File:Starr-120606-7065-plant-Luffa acutangula-fruit-Laulima Farm Kipahulu.jpg",
+  "author": "Forest and Kim Starr",
+  "license": "CC BY 2.0"
+ },
+ "togue": {
+  "file": "img/togue.jpg",
+  "commons": "File:Mung bean sprouts 1.jpg",
+  "author": "chomjong",
+  "license": "CC BY 2.0"
+ },
+ "labanos": {
+  "file": "img/labanos.jpg",
+  "commons": "File:Daikon.Japan.jpg",
+  "author": "Chris 73",
+  "license": "CC BY-SA 3.0"
+ },
+ "corn": {
+  "file": "img/corn.jpg",
+  "commons": "File:Corn on the cob (sweet corn).jpg",
+  "author": "Nutrition, Food Safety",
+  "license": "CC0"
+ },
+ "garlic": {
+  "file": "img/garlic.jpg",
+  "commons": "File:Garlic Bulbs (Unsplash).jpg",
+  "author": "Matthew Pilachowski",
+  "license": "CC0"
+ },
+ "ginger": {
+  "file": "img/ginger.jpg",
+  "commons": "File:Ginger rhizomes.jpg",
+  "author": "Judethedeus",
+  "license": "CC0"
+ },
+ "onion": {
+  "file": "img/onion.jpg",
+  "commons": "File:Three whole red onions.jpg",
+  "author": "Anja",
+  "license": "CC BY-SA 4.0"
+ },
+ "scallion": {
+  "file": "img/scallion.jpg",
+  "commons": "File:CSA-Red-Spring-Onions.jpg",
+  "author": "Evan-Amos",
+  "license": "Public domain"
+ },
+ "pork-shoulder": {
+  "file": "img/pork-shoulder.jpg",
+  "commons": "File:HK food ingredient red meat frozen pork chop raw butt steak October 2021 SS2 011.jpg",
+  "author": "Presixlla MOON",
+  "license": "CC BY-SA 4.0"
+ },
+ "pork-ribs": {
+  "file": "img/pork-ribs.jpg",
+  "commons": "File:Raw pork spareribs.jpg",
+  "author": "Mendaliv",
+  "license": "Public domain"
+ },
+ "chicken": {
+  "file": "img/chicken.jpg",
+  "commons": "File:Whole raw chicken - Japan Dec 22 2019.jpeg",
+  "author": "Nesnad",
+  "license": "CC BY 4.0"
+ },
+ "egg": {
+  "file": "img/egg.jpg",
+  "commons": "File:6-Pack-Chicken-Eggs.jpg",
+  "author": "Evan-Amos",
+  "license": "Public domain"
+ },
+ "tilapia": {
+  "file": "img/tilapia.jpg",
+  "commons": "File:Tilapia fish for sale in Wakiso Daily Market.jpg",
+  "author": "Namwanje Sauyah",
+  "license": "CC0"
+ },
+ "bangus": {
+  "file": "img/bangus.jpg",
+  "commons": "File:Susu at Giant Hypermarket Kota Damansara 20230203 105744.jpg",
+  "author": "Wiki Farazi",
+  "license": "CC0"
+ },
+ "squid": {
+  "file": "img/squid.jpg",
+  "commons": "File:Squid at the market Malapascua.jpg",
+  "author": "Martin Michlmayr",
+  "license": "CC BY-SA 4.0"
+ },
+ "shrimp": {
+  "file": "img/shrimp.jpg",
+  "commons": "File:Liat Portal for Foodie Disorder - Fresh jumbo shrimp from San Francisco farmers market.jpg",
+  "author": "HaJunkiyada",
+  "license": "CC BY-SA 4.0"
+ },
+ "galunggong": {
+  "file": "img/galunggong.jpg",
+  "commons": "File:Decapterus macrosoma (FDA 198).jpg",
+  "author": "The U.S. Food and Drug Administration",
+  "license": "Public domain"
+ },
+ "tokwa": {
+  "file": "img/tokwa.jpg",
+  "commons": "File:초.jpg",
+  "author": "사랑",
+  "license": "Public domain"
+ }
+}

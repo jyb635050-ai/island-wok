@@ -1,0 +1,912 @@
+[
+ {
+  "id": "pechay",
+  "name": {
+   "zh": "小白菜",
+   "en": "Bok choy",
+   "tl": "Pechay"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Native Pechay 3-4 Small Bundles",
+   "price": 83.99
+  },
+  "tip": {
+   "zh": "本地 Pechay 就是国内的小白菜/青菜，叶子嫩、梗短。挑叶色翠绿、梗白挺直的，买回当天吃，放冰箱两天就蔫。",
+   "en": "Native pechay is the Philippine version of Chinese bok choy. Choose bright green leaves and firm white stems; it wilts within two days."
+  },
+  "photo": {
+   "file": "img/pechay.jpg",
+   "commons": "File:Brassica rapa chinensis 4610994.jpg",
+   "author": "Jon Sullivan",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "pechay-baguio",
+  "name": {
+   "zh": "大白菜",
+   "en": "Napa cabbage",
+   "tl": "Pechay Baguio"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Pechay Baguio, Local",
+   "price": 83.8
+  },
+  "tip": {
+   "zh": "Pechay Baguio 才是大白菜（黄芽白），别和普通 Pechay 搞混。挑包得紧实、拿着压手的，外层老叶剥掉不要。",
+   "en": "Pechay Baguio is napa cabbage, not the small native pechay. Pick a tight, heavy head and peel off the tough outer leaves."
+  },
+  "photo": {
+   "file": "img/pechay-baguio.jpg",
+   "commons": "File:Napa Cabbage.jpg",
+   "author": "SarKaLay စာကလေး",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "cabbage",
+  "name": {
+   "zh": "包菜",
+   "en": "Cabbage",
+   "tl": "Repolyo"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Cabbage (Scorpio), Local 750 gm - 1 kg/head",
+   "price": 107.82
+  },
+  "tip": {
+   "zh": "本地圆包菜，相当于国内的卷心菜。手撕包菜要挑叶片松一点、偏扁的；做汤、炖菜挑结实的。",
+   "en": "Local round cabbage. For hand-torn stir-fry choose a flatter, looser head; for soups and stews a firm one is fine."
+  },
+  "photo": {
+   "file": "img/cabbage.jpg",
+   "commons": "File:Cabbage on farm.jpg",
+   "author": "Yusuf Muhammed Thanni",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "kangkong",
+  "name": {
+   "zh": "空心菜",
+   "en": "Water spinach",
+   "tl": "Kangkong"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": null,
+  "tip": {
+   "zh": "Kangkong 就是空心菜（通菜），菜场按捆卖，很便宜。梗要能一掐就断，叶子不发黄；梗和叶分开下锅。",
+   "en": "Kangkong is water spinach, sold in cheap bundles. The stems should snap easily; cook stems first, then leaves."
+  },
+  "photo": {
+   "file": "img/kangkong.jpg",
+   "commons": "File:Ipomoea aquatica (water spinach), harvested stems and leaves (SaatPilot).jpg",
+   "author": "Steffen Bauer (www.saatpilot.de)",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "ampalaya",
+  "name": {
+   "zh": "苦瓜",
+   "en": "Bitter melon",
+   "tl": "Ampalaya"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Bitter Gourd (Ampalaya) 4-5 pcs/kg",
+   "price": 100.69
+  },
+  "tip": {
+   "zh": "本地苦瓜个头小、颜色深、比国内的更苦。去瓤后切片抓点盐腌 10 分钟再挤水，能去掉不少苦味。",
+   "en": "Philippine ampalaya is smaller, darker and more bitter than the Chinese kind. Salt the slices for 10 minutes and squeeze to tame the bitterness."
+  },
+  "photo": {
+   "file": "img/ampalaya.jpg",
+   "commons": "File:ကြက်ဟင်းခါးသီး Bitter Melon.jpg",
+   "author": "စာကလေး SarKaLay",
+   "license": "CC0"
+  }
+ },
+ {
+  "id": "eggplant",
+  "name": {
+   "zh": "茄子",
+   "en": "Eggplant",
+   "tl": "Talong"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Eggplant 3-4 Small Bundles",
+   "price": 103.18
+  },
+  "tip": {
+   "zh": "Talong 是细长紫茄子，和国内长茄子一样用。挑表皮发亮、蒂头新鲜的；切好泡盐水防氧化。",
+   "en": "Talong is the long purple eggplant, used just like Chinese long eggplant. Look for glossy skin; soak cut pieces in salted water."
+  },
+  "photo": {
+   "file": "img/eggplant.jpg",
+   "commons": "File:Eleven long purple eggplants.jpg",
+   "author": "JVRKPRASAD",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "sitaw",
+  "name": {
+   "zh": "豇豆",
+   "en": "Yardlong beans",
+   "tl": "Sitaw"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Pole Sitao 3-4 Small Bundles",
+   "price": 109.84
+  },
+  "tip": {
+   "zh": "Sitaw 就是长豇豆。挑豆粒不鼓、掐着脆的；豇豆一定要炒熟或焯熟，生的会引起不适。",
+   "en": "Sitaw are yardlong beans. Choose crisp pods without bulging seeds, and always cook them through."
+  },
+  "photo": {
+   "file": "img/sitaw.jpg",
+   "commons": "File:Long Bean.JPG",
+   "author": "David",
+   "license": "Public domain"
+  }
+ },
+ {
+  "id": "baguio-beans",
+  "name": {
+   "zh": "四季豆",
+   "en": "Green beans",
+   "tl": "Baguio beans"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Habichuelas/Baguio Beans, Local",
+   "price": 113.99
+  },
+  "tip": {
+   "zh": "Baguio beans（也叫 Habichuelas）就是四季豆。两头掐掉、撕去老筋；同样必须彻底做熟。",
+   "en": "Baguio beans (habichuelas) are green beans. Snap off the ends and strings, and cook them thoroughly."
+  },
+  "photo": {
+   "file": "img/baguio-beans.jpg",
+   "commons": "File:Green beans 169clue.jpg",
+   "author": "16:9clue",
+   "license": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "tomato",
+  "name": {
+   "zh": "番茄",
+   "en": "Tomato",
+   "tl": "Kamatis"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Tomato Ripe, 15-18 pcs/kg",
+   "price": 107.58
+  },
+  "tip": {
+   "zh": "本地番茄个小偏酸、汁少。做番茄炒蛋要挑熟透发软的，或者多放一两个，再加点白糖提鲜。",
+   "en": "Local tomatoes are small and tart. For Chinese tomato dishes pick very ripe ones, or use extra and add a little sugar."
+  },
+  "photo": {
+   "file": "img/tomato.jpg",
+   "commons": "File:Tomatoes at a market in Maracaibo.jpg",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "license": "CC0"
+  }
+ },
+ {
+  "id": "potato",
+  "name": {
+   "zh": "土豆",
+   "en": "Potato",
+   "tl": "Patatas"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "White Potato, Local Medium (10-12 pcs/kg)",
+   "price": 160.49
+  },
+  "tip": {
+   "zh": "本地土豆偏小，口感和国内黄心土豆接近。发芽、发绿的不要买；切丝后泡水洗掉淀粉才能炒得脆。",
+   "en": "Local potatoes are small and waxy-yellow. Avoid green or sprouting ones; rinse shredded potato to keep it crisp."
+  },
+  "photo": {
+   "file": "img/potato.jpg",
+   "commons": "File:Solanum tuberosum Red Scarlett20170523 7825.jpg",
+   "author": "Bff",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "carrot",
+  "name": {
+   "zh": "胡萝卜",
+   "en": "Carrot",
+   "tl": "Karot"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Carrots, Local Medium (8-10 pcs/kg)",
+   "price": 144.64
+  },
+  "tip": {
+   "zh": "多来自碧瑶高地，和国内胡萝卜一样。挑表皮光滑、不开裂的，冰箱能放一周。",
+   "en": "Mostly grown in the Baguio highlands and identical to Chinese carrots. Pick smooth, uncracked ones; they keep a week."
+  },
+  "photo": {
+   "file": "img/carrot.jpg",
+   "commons": "File:Carrots at Ljubljana Central Market.JPG",
+   "author": "domdomegg",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "squash",
+  "name": {
+   "zh": "南瓜",
+   "en": "Squash",
+   "tl": "Kalabasa"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Squash Flat-round and regularly ridged",
+   "price": 61.34
+  },
+  "tip": {
+   "zh": "Kalabasa 是扁圆的本地南瓜，粉甜，像国内的老南瓜。菜场常切块卖，挑瓤色橙黄、籽饱满的。",
+   "en": "Kalabasa is the flat, ridged local squash, sweet and starchy like Chinese pumpkin. Markets sell it in wedges; look for deep orange flesh."
+  },
+  "photo": {
+   "file": "img/squash.jpg",
+   "commons": "File:Cucurbita moschata Bell group \"Anco\" fruit cut open pulp and seeds.jpg",
+   "author": "Carina Quiñones",
+   "license": "CC BY 3.0"
+  }
+ },
+ {
+  "id": "chayote",
+  "name": {
+   "zh": "佛手瓜",
+   "en": "Chayote",
+   "tl": "Sayote"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Chayote, Local Medium (301-400 gm)",
+   "price": 50.64
+  },
+  "tip": {
+   "zh": "Sayote 就是佛手瓜，菜场最便宜的瓜之一。削皮时会出黏液，戴手套或抹点油；口感清脆，适合炒肉丝。",
+   "en": "Sayote is chayote, one of the cheapest market vegetables. Peeling releases a sticky sap, so oil your hands. Crisp and mild."
+  },
+  "photo": {
+   "file": "img/chayote.jpg",
+   "commons": "File:Sechium edule dsc03481.jpg",
+   "author": "David Monniaux",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "broccoli",
+  "name": {
+   "zh": "西兰花",
+   "en": "Broccoli",
+   "tl": "Brokoli"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Broccoli, Local Medium (8-10 cm diam./bunch hd)",
+   "price": 128.33
+  },
+  "tip": {
+   "zh": "本地西兰花花球较小，价格比进口的便宜。挑花蕾紧密、没有发黄的；掰小朵用淡盐水泡 10 分钟。",
+   "en": "Local broccoli heads are small but cheaper than imported ones. Choose tight green florets and soak them in salted water."
+  },
+  "photo": {
+   "file": "img/broccoli.jpg",
+   "commons": "File:Liat Portal for Foodie Disorder - Fresh Broccoli.jpg",
+   "author": "HaJunkiyada",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "cauliflower",
+  "name": {
+   "zh": "花菜",
+   "en": "Cauliflower",
+   "tl": "Koliplor"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Cauliflower, Local Medium (8-10 cm diam./bunch hd)",
+   "price": 212.93
+  },
+  "tip": {
+   "zh": "本地花菜比较紧实，做干锅花菜时掰成小朵、尽量撕开花梗，更容易炒干入味。",
+   "en": "Local cauliflower is fairly compact. For dry-pot style, break it into small florets so it browns and absorbs flavor."
+  },
+  "photo": {
+   "file": "img/cauliflower.jpg",
+   "commons": "File:Liat Portal for Foodie Disorder - Cauliflower from SF farmers' market.jpg",
+   "author": "HaJunkiyada",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "celery",
+  "name": {
+   "zh": "西芹",
+   "en": "Celery",
+   "tl": "Celery"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Celery, Local Medium (501-800 gm)",
+   "price": 187.06
+  },
+  "tip": {
+   "zh": "这是粗梗的西芹；菜场叫 Kintsay 的是细梗的中国芹菜，香味更冲，两种都能炒。西芹撕掉外层老筋再切。",
+   "en": "This is thick-stemmed Western celery; the thin kintsay sold nearby is Chinese celery. Peel the tough strings before slicing."
+  },
+  "photo": {
+   "file": "img/celery.jpg",
+   "commons": "File:Celery (1).jpg",
+   "author": "Renee Comet (Photographer)",
+   "license": "Public domain"
+  }
+ },
+ {
+  "id": "bell-pepper",
+  "name": {
+   "zh": "甜椒",
+   "en": "Bell pepper",
+   "tl": "Bell pepper"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Bell Pepper (Green), Local Medium (151-250 gm/pc)",
+   "price": 219.22
+  },
+  "tip": {
+   "zh": "本地青甜椒，就是国内的菜椒、灯笼椒，不辣。挑果肉厚、表皮发亮的。",
+   "en": "Local green bell pepper, the same as Chinese sweet pepper. Pick thick-walled, glossy ones."
+  },
+  "photo": {
+   "file": "img/bell-pepper.jpg",
+   "commons": "File:Green Bell Pepper.jpg",
+   "author": "Gaurav Dhwaj Khadka",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "upo",
+  "name": {
+   "zh": "瓠瓜",
+   "en": "Bottle gourd",
+   "tl": "Upo"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": null,
+  "tip": {
+   "zh": "Upo 是瓠瓜（葫芦瓜、蒲瓜），口感软嫩带甜，适合清炒和煮汤。挑表皮有细绒毛、指甲能掐进去的嫩瓜。",
+   "en": "Upo is bottle gourd, tender and mildly sweet, great in stir-fries and soups. Young ones have fine fuzz and soft skin."
+  },
+  "photo": {
+   "file": "img/upo.jpg",
+   "commons": "File:Lagenaria siceraria baby fruit.jpeg",
+   "author": "TBhagat",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "patola",
+  "name": {
+   "zh": "丝瓜",
+   "en": "Sponge gourd",
+   "tl": "Patola"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": null,
+  "tip": {
+   "zh": "Patola 就是有棱的丝瓜（棱角丝瓜）。削掉棱角硬皮即可，挑拿着沉、不发软的；切好马上下锅免得发黑。",
+   "en": "Patola is ridged sponge gourd. Peel just the ridges, choose heavy firm ones, and cook right after cutting so it does not darken."
+  },
+  "photo": {
+   "file": "img/patola.jpg",
+   "commons": "File:Starr-120606-7065-plant-Luffa acutangula-fruit-Laulima Farm Kipahulu.jpg",
+   "author": "Forest and Kim Starr",
+   "license": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "togue",
+  "name": {
+   "zh": "绿豆芽",
+   "en": "Mung bean sprouts",
+   "tl": "Togue"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": null,
+  "tip": {
+   "zh": "Togue 是绿豆芽，菜场和超市都有。买回当天吃；掐掉根须口感更好，大火快炒不出水。",
+   "en": "Togue are mung bean sprouts. Use them the same day, pinch off the roots if you have time, and stir-fry over high heat."
+  },
+  "photo": {
+   "file": "img/togue.jpg",
+   "commons": "File:Mung bean sprouts 1.jpg",
+   "author": "chomjong",
+   "license": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "labanos",
+  "name": {
+   "zh": "白萝卜",
+   "en": "White radish",
+   "tl": "Labanos"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": null,
+  "tip": {
+   "zh": "Labanos 是本地白萝卜，比国内的细小、辣味稍重。炖汤前先焯水能去掉辛辣气。",
+   "en": "Labanos is the local white radish, slimmer and a bit sharper than Chinese daikon. Blanch before stewing."
+  },
+  "photo": {
+   "file": "img/labanos.jpg",
+   "commons": "File:Daikon.Japan.jpg",
+   "author": "Chris 73",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "corn",
+  "name": {
+   "zh": "甜玉米",
+   "en": "Sweet corn",
+   "tl": "Mais"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Corn (Yellow) Cob, Sweet Corn",
+   "price": 92.73
+  },
+  "tip": {
+   "zh": "黄色甜玉米按棒卖，煲汤最好用。挑颗粒饱满、掐了冒浆的；白色糯玉米更适合直接煮。",
+   "en": "Yellow sweet corn on the cob, best for soups. Kernels should be plump and milky; the white glutinous kind is better just boiled."
+  },
+  "photo": {
+   "file": "img/corn.jpg",
+   "commons": "File:Corn on the cob (sweet corn).jpg",
+   "author": "Nutrition, Food Safety",
+   "license": "CC0"
+  }
+ },
+ {
+  "id": "garlic",
+  "name": {
+   "zh": "蒜",
+   "en": "Garlic",
+   "tl": "Bawang"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Garlic, Imported Whole, covered with outer skin, 3.0 cm and 3.9 cm in diam.",
+   "price": 150.3
+  },
+  "tip": {
+   "zh": "进口蒜（多是中国蒜）瓣大好剥，价格只有本地蒜的四成；本地蒜瓣小但更香。",
+   "en": "Imported garlic (mostly from China) has big easy-peel cloves at about 40 percent of the local price; native garlic is smaller but stronger."
+  },
+  "photo": {
+   "file": "img/garlic.jpg",
+   "commons": "File:Garlic Bulbs (Unsplash).jpg",
+   "author": "Matthew Pilachowski",
+   "license": "CC0"
+  }
+ },
+ {
+  "id": "ginger",
+  "name": {
+   "zh": "姜",
+   "en": "Ginger",
+   "tl": "Luya"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Ginger, Local Fresh, Loose, Medium (150-300 gm)",
+   "price": 182.43
+  },
+  "tip": {
+   "zh": "本地老姜辣味足，去腥效果好。挑表皮干爽、没发霉的，放冰箱用纸包着能存两周。",
+   "en": "Local ginger is pungent and great against fishy smells. Choose dry, mold-free pieces; wrapped in paper it keeps two weeks."
+  },
+  "photo": {
+   "file": "img/ginger.jpg",
+   "commons": "File:Ginger rhizomes.jpg",
+   "author": "Judethedeus",
+   "license": "CC0"
+  }
+ },
+ {
+  "id": "onion",
+  "name": {
+   "zh": "洋葱",
+   "en": "Onion",
+   "tl": "Sibuyas"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Red Onion, Local Medium (13-15 pcs/kg)",
+   "price": 145.88
+  },
+  "tip": {
+   "zh": "菲律宾最常见的是红皮洋葱，个小味冲，炒中国菜完全够用。买表皮干、不发软的。",
+   "en": "Red onions are the everyday onion in the Philippines, small and sharp. They work fine in Chinese dishes; choose dry firm bulbs."
+  },
+  "photo": {
+   "file": "img/onion.jpg",
+   "commons": "File:Three whole red onions.jpg",
+   "author": "Anja",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "scallion",
+  "name": {
+   "zh": "葱",
+   "en": "Spring onion",
+   "tl": "Dahon ng sibuyas"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": null,
+  "tip": {
+   "zh": "本地小香葱比国内大葱细很多，要做葱爆、京酱这类菜就多放一倍。挑葱叶挺直不发黄的。",
+   "en": "Local spring onions are much thinner than Chinese leeks, so double the amount for scallion-heavy dishes."
+  },
+  "photo": {
+   "file": "img/scallion.jpg",
+   "commons": "File:CSA-Red-Spring-Onions.jpg",
+   "author": "Evan-Amos",
+   "license": "Public domain"
+  }
+ },
+ {
+  "id": "green-chili",
+  "name": {
+   "zh": "尖椒",
+   "en": "Long green chili",
+   "tl": "Siling haba"
+  },
+  "cat": "veg",
+  "unit": "g",
+  "da": {
+   "name": "Chilli (Green), Local Haba/Panigang",
+   "price": 129.97
+  },
+  "tip": {
+   "zh": "Siling haba（也叫 siling pansigang）是长条青辣椒，微辣，很像国内的螺丝椒、青尖椒，做虎皮尖椒正合适。",
+   "en": "Siling haba is the long green chili used in sinigang. It is mildly hot, much like Chinese green pointed peppers."
+  },
+  "photo": null
+ },
+ {
+  "id": "pork-belly",
+  "name": {
+   "zh": "五花肉",
+   "en": "Pork belly",
+   "tl": "Liempo"
+  },
+  "cat": "meat",
+  "unit": "g",
+  "da": {
+   "name": "Belly (Liempo), Local Fresh or Chilled",
+   "price": 368.87
+  },
+  "tip": {
+   "zh": "Liempo 就是五花肉，本地冷鲜的带皮。挑肥瘦层次分明、皮薄的；可以让摊主帮忙切块或切片。",
+   "en": "Liempo is skin-on pork belly. Pick a piece with clear fat and lean layers; vendors will cut it for you."
+  },
+  "photo": null
+ },
+ {
+  "id": "pork-shoulder",
+  "name": {
+   "zh": "前腿肉",
+   "en": "Pork shoulder",
+   "tl": "Kasim"
+  },
+  "cat": "meat",
+  "unit": "g",
+  "da": {
+   "name": "Picnic Shoulder (Kasim), Local Fresh or Chilled",
+   "price": 311.87
+  },
+  "tip": {
+   "zh": "Kasim 是猪前腿肉，肥瘦适中，切丝切片都嫩，比里脊便宜。冻一下再切丝更容易切细。",
+   "en": "Kasim is pork shoulder, tender and cheaper than loin. Chill it in the freezer briefly for easier shredding."
+  },
+  "photo": {
+   "file": "img/pork-shoulder.jpg",
+   "commons": "File:HK food ingredient red meat frozen pork chop raw butt steak October 2021 SS2 011.jpg",
+   "author": "Presixlla MOON",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "ground-pork",
+  "name": {
+   "zh": "肉末",
+   "en": "Ground pork",
+   "tl": "Giniling na baboy"
+  },
+  "cat": "meat",
+  "unit": "g",
+  "da": null,
+  "tip": {
+   "zh": "Giniling 是绞肉，超市的偏瘦。做狮子头、酿苦瓜最好让摊主现绞七瘦三肥的。",
+   "en": "Giniling is ground pork; supermarket packs are lean. For meatballs ask the butcher to grind 70 percent lean, 30 percent fat."
+  },
+  "photo": null
+ },
+ {
+  "id": "pork-ribs",
+  "name": {
+   "zh": "排骨",
+   "en": "Pork ribs",
+   "tl": "Tadyang ng baboy"
+  },
+  "cat": "meat",
+  "unit": "g",
+  "da": null,
+  "tip": {
+   "zh": "跟摊主说 pork ribs 或 tadyang，让他用锯骨机剁成 3 厘米小段，做糖醋和蒸排骨都要小块。",
+   "en": "Ask for tadyang or pork ribs and have them sawed into 3 cm pieces, the size Chinese recipes need."
+  },
+  "photo": {
+   "file": "img/pork-ribs.jpg",
+   "commons": "File:Raw pork spareribs.jpg",
+   "author": "Mendaliv",
+   "license": "Public domain"
+  }
+ },
+ {
+  "id": "chicken",
+  "name": {
+   "zh": "整鸡",
+   "en": "Whole chicken",
+   "tl": "Buong manok"
+  },
+  "cat": "meat",
+  "unit": "g",
+  "da": {
+   "name": "Whole Chicken, Unbranded Fresh or Chilled, Unbranded",
+   "price": 200.16
+  },
+  "tip": {
+   "zh": "整只买最划算，本地肉鸡约 1–1.2 公斤一只。摊主可以帮你剁块；白切鸡要整只。",
+   "en": "Buying a whole chicken is cheapest; local broilers weigh about 1 to 1.2 kg. Vendors will chop it for you."
+  },
+  "photo": {
+   "file": "img/chicken.jpg",
+   "commons": "File:Whole raw chicken - Japan Dec 22 2019.jpeg",
+   "author": "Nesnad",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "beef",
+  "name": {
+   "zh": "牛腩",
+   "en": "Beef brisket",
+   "tl": "Punta y pecho"
+  },
+  "cat": "meat",
+  "unit": "g",
+  "da": {
+   "name": "Brisket (Punta y Pecho), Local Meat with Bones, Fresh or Chilled",
+   "price": 449.46
+  },
+  "tip": {
+   "zh": "Punta y pecho 是带骨牛胸腩，适合红烧、炖汤，需要炖 1.5 小时以上。快炒的牛肉别用它。",
+   "en": "Punta y pecho is bone-in beef brisket, ideal for braising and soups but needs at least 90 minutes. Do not use it for quick stir-fries."
+  },
+  "photo": null
+ },
+ {
+  "id": "egg",
+  "name": {
+   "zh": "鸡蛋",
+   "en": "Egg",
+   "tl": "Itlog"
+  },
+  "cat": "egg-tofu",
+  "unit": "pc",
+  "da": {
+   "name": "Chicken Egg (White, Medium) 56-60 grams/pc",
+   "price": 8.18
+  },
+  "tip": {
+   "zh": "超市和菜场都按个或按托（30 个）卖，Medium 号约 56–60 克，和国内普通鸡蛋差不多大。",
+   "en": "Eggs are sold singly or by the tray of 30. Medium size is 56 to 60 grams, about the same as a regular Chinese egg."
+  },
+  "photo": {
+   "file": "img/egg.jpg",
+   "commons": "File:6-Pack-Chicken-Eggs.jpg",
+   "author": "Evan-Amos",
+   "license": "Public domain"
+  }
+ },
+ {
+  "id": "tokwa",
+  "name": {
+   "zh": "豆腐",
+   "en": "Tofu",
+   "tl": "Tokwa"
+  },
+  "cat": "egg-tofu",
+  "unit": "g",
+  "da": null,
+  "tip": {
+   "zh": "Tokwa 是老豆腐（北豆腐），较硬较咸，用前在淡盐开水里焯 1 分钟去豆腥。想要嫩豆腐去华人超市买盒装的。",
+   "en": "Tokwa is firm tofu, denser than Chinese silken tofu. Blanch it in salted water for a minute; buy boxed soft tofu at Chinese groceries if needed."
+  },
+  "photo": {
+   "file": "img/tokwa.jpg",
+   "commons": "File:초.jpg",
+   "author": "사랑",
+   "license": "Public domain"
+  }
+ },
+ {
+  "id": "tilapia",
+  "name": {
+   "zh": "罗非鱼",
+   "en": "Tilapia",
+   "tl": "Tilapya"
+  },
+  "cat": "seafood",
+  "unit": "g",
+  "da": {
+   "name": "Tilapia Medium (5-6 pcs/kg), Fresh",
+   "price": 156.86
+  },
+  "tip": {
+   "zh": "淡水养殖，菜场很多还是活的。土腥味重的话去掉腹内黑膜，多用姜和料酒腌。",
+   "en": "Farmed freshwater fish, often sold alive. Remove the black belly lining and marinate with ginger to cut the muddy taste."
+  },
+  "photo": {
+   "file": "img/tilapia.jpg",
+   "commons": "File:Tilapia fish for sale in Wakiso Daily Market.jpg",
+   "author": "Namwanje Sauyah",
+   "license": "CC0"
+  }
+ },
+ {
+  "id": "bangus",
+  "name": {
+   "zh": "虱目鱼",
+   "en": "Milkfish",
+   "tl": "Bangus"
+  },
+  "cat": "seafood",
+  "unit": "g",
+  "da": {
+   "name": "Milkfish (Bangus) Medium (3-4 pcs/kg)",
+   "price": 242.99
+  },
+  "tip": {
+   "zh": "Bangus 是菲律宾国鱼，刺多但肉嫩，鱼腩最肥。超市有去刺的 boneless bangus，做蒸鱼最省事。",
+   "en": "Bangus is the national fish: bony but tender, with a rich belly. Boneless bangus from supermarkets is the easy choice."
+  },
+  "photo": {
+   "file": "img/bangus.jpg",
+   "commons": "File:Susu at Giant Hypermarket Kota Damansara 20230203 105744.jpg",
+   "author": "Wiki Farazi",
+   "license": "CC0"
+  }
+ },
+ {
+  "id": "squid",
+  "name": {
+   "zh": "鱿鱼",
+   "en": "Squid",
+   "tl": "Pusit"
+  },
+  "cat": "seafood",
+  "unit": "g",
+  "da": {
+   "name": "Squid (Pusit Bisaya), Local Medium, Fresh or Chilled",
+   "price": 495.9
+  },
+  "tip": {
+   "zh": "本地鲜鱿鱼，眼睛清亮、身体有弹性的新鲜。撕掉外膜、切花刀，焯水不超过 20 秒才不会老。",
+   "en": "Fresh local squid should have clear eyes and springy bodies. Peel the membrane, score it, and blanch no more than 20 seconds."
+  },
+  "photo": {
+   "file": "img/squid.jpg",
+   "commons": "File:Squid at the market Malapascua.jpg",
+   "author": "Martin Michlmayr",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "shrimp",
+  "name": {
+   "zh": "虾",
+   "en": "Shrimp",
+   "tl": "Hipon"
+  },
+  "cat": "seafood",
+  "unit": "g",
+  "da": null,
+  "tip": {
+   "zh": "Hipon 是海虾或基围虾，菜场按公斤卖。挑虾头不发黑、壳硬的；去虾线，剥虾仁约损耗一半重量。",
+   "en": "Hipon is sold by the kilo. Choose shrimp with firm shells and no black heads; peeling loses about half the weight."
+  },
+  "photo": {
+   "file": "img/shrimp.jpg",
+   "commons": "File:Liat Portal for Foodie Disorder - Fresh jumbo shrimp from San Francisco farmers market.jpg",
+   "author": "HaJunkiyada",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "galunggong",
+  "name": {
+   "zh": "巴浪鱼",
+   "en": "Round scad",
+   "tl": "Galunggong"
+  },
+  "cat": "seafood",
+  "unit": "g",
+  "da": {
+   "name": "Roundscad (Galunggong), Local Male, Medium (12-14 pcs/kg), Fresh or Chilled",
+   "price": 300.63
+  },
+  "tip": {
+   "zh": "Galunggong 就是福建、台湾说的巴浪鱼（蓝圆鲹），平价海鱼。鱼身擦干再煎不粘锅，适合红烧和干煎。",
+   "en": "Galunggong is round scad, a cheap everyday sea fish. Pat it dry before frying so it does not stick; good braised or pan-fried."
+  },
+  "photo": {
+   "file": "img/galunggong.jpg",
+   "commons": "File:Decapterus macrosoma (FDA 198).jpg",
+   "author": "The U.S. Food and Drug Administration",
+   "license": "Public domain"
+  }
+ }
+]

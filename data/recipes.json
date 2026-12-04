@@ -1,0 +1,4602 @@
+[
+ {
+  "id": "tomato-egg",
+  "name": {
+   "zh": "番茄炒蛋",
+   "en": "Tomato and egg stir-fry"
+  },
+  "style": "家常菜",
+  "servings": 2,
+  "time": 15,
+  "level": 1,
+  "main": [
+   {
+    "id": "tomato",
+    "qty": 350
+   },
+   {
+    "id": "egg",
+    "qty": 4
+   },
+   {
+    "id": "scallion",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "sugar",
+    "amt": 8
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 35
+   }
+  ],
+  "steps": [
+   {
+    "zh": "番茄顶部划十字，开水烫 30 秒去皮，切小块；葱切葱花。",
+    "en": "Score the tomato, blanch 30 seconds, peel and cut into chunks; chop the spring onion."
+   },
+   {
+    "zh": "鸡蛋打散，加 1 克盐搅匀。",
+    "en": "Beat the eggs with 1 g of the salt."
+   },
+   {
+    "zh": "锅里放 25 毫升食用油烧到冒烟，倒入蛋液，鼓起后划散，七成熟盛出。",
+    "en": "Heat 25 ml cooking oil until smoking, pour in the eggs, push into big curds and remove while still soft."
+   },
+   {
+    "zh": "补 10 毫升食用油，下番茄中火炒 2 分钟，压出汤汁。",
+    "en": "Add the remaining cooking oil and fry the tomato for 2 minutes, pressing to release juice."
+   },
+   {
+    "zh": "加剩下的盐和白糖，倒回鸡蛋翻匀，撒葱花出锅。",
+    "en": "Season with the rest of the salt and the sugar, return the eggs, toss and finish with spring onion."
+   }
+  ],
+  "idea": {
+   "zh": "本地番茄小而酸、汁少，所以比国内多放一点、先去皮再炒出汁；白糖是为了中和酸味。鸡蛋先炒嫩盛出、最后回锅，才嫩而不老。",
+   "en": "Philippine tomatoes are small and tart, so use more, peel them and cook them down; the sugar balances the acidity. Scramble the eggs separately and fold them back at the end so they stay soft."
+  }
+ },
+ {
+  "id": "mapo-tofu",
+  "name": {
+   "zh": "麻婆豆腐",
+   "en": "Mapo tofu"
+  },
+  "style": "川菜",
+  "servings": 3,
+  "time": 20,
+  "level": 2,
+  "main": [
+   {
+    "id": "tokwa",
+    "qty": 400
+   },
+   {
+    "id": "ground-pork",
+    "qty": 100
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   },
+   {
+    "id": "ginger",
+    "qty": 5
+   },
+   {
+    "id": "scallion",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "doubanjiang",
+    "amt": 25
+   },
+   {
+    "id": "douchi",
+    "amt": 8
+   },
+   {
+    "id": "sichuan-pepper",
+    "amt": 3
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "starch",
+    "amt": 8
+   },
+   {
+    "id": "chili-oil",
+    "amt": 10
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "豆腐切 2 厘米方块，放进加了一小撮盐的开水里焯 1 分钟捞出。",
+    "en": "Cut the tofu into 2 cm cubes and blanch for 1 minute in lightly salted boiling water."
+   },
+   {
+    "zh": "蒜、姜切末，豆豉剁碎，葱切葱花；花椒小火焙香后碾成粉。",
+    "en": "Mince the garlic and ginger, chop the fermented black beans and the spring onion; toast the Sichuan pepper and grind it."
+   },
+   {
+    "zh": "锅里放食用油，下肉末炒到出油变酥。",
+    "en": "Heat the cooking oil and fry the ground pork until crisp."
+   },
+   {
+    "zh": "加豆瓣酱、豆豉、蒜和姜，小火炒出红油。",
+    "en": "Add the doubanjiang, fermented black beans, garlic and ginger and fry on low heat until the oil turns red."
+   },
+   {
+    "zh": "加 200 毫升水和生抽，放豆腐轻推，小火煮 5 分钟入味。",
+    "en": "Add 200 ml water and the light soy sauce, slide in the tofu and simmer 5 minutes."
+   },
+   {
+    "zh": "淀粉加水调匀，分三次勾芡，淋红油，撒花椒粉和葱花。",
+    "en": "Thicken with the cornstarch slurry in three additions, drizzle chili oil and sprinkle the Sichuan pepper and spring onion."
+   }
+  ],
+  "idea": {
+   "zh": "Tokwa 是老豆腐，比川菜用的嫩豆腐硬，所以先焯水去豆腥、多煮几分钟让它吸汁；分三次勾芡，汁才能裹住硬一点的豆腐块。",
+   "en": "Tokwa is firmer than the silken tofu used in Sichuan, so blanch it first and simmer longer so it soaks up the sauce. Thickening in three stages helps the sauce cling to the firmer cubes."
+  }
+ },
+ {
+  "id": "hongshao-pork",
+  "name": {
+   "zh": "红烧肉",
+   "en": "Red-braised pork belly"
+  },
+  "style": "家常菜",
+  "servings": 4,
+  "time": 90,
+  "level": 2,
+  "main": [
+   {
+    "id": "pork-belly",
+    "qty": 600
+   },
+   {
+    "id": "ginger",
+    "qty": 15
+   },
+   {
+    "id": "scallion",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "rock-sugar",
+    "amt": 30
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 30
+   },
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "dark-soy",
+    "amt": 10
+   },
+   {
+    "id": "star-anise",
+    "amt": 2
+   },
+   {
+    "id": "cassia",
+    "amt": 3
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 10
+   }
+  ],
+  "steps": [
+   {
+    "zh": "五花肉切 3 厘米方块，冷水下锅加一半料酒焯水，撇沫后捞出洗净。",
+    "en": "Cut the pork belly into 3 cm cubes, blanch from cold water with half the Shaoxing wine, then rinse."
+   },
+   {
+    "zh": "锅里放少许食用油和冰糖，小火炒到冰糖化成枣红色。",
+    "en": "Melt the rock sugar in a little cooking oil over low heat until amber."
+   },
+   {
+    "zh": "下五花肉翻炒上色，加姜片、葱段、八角、桂皮。",
+    "en": "Add the pork belly and toss to coat, then add ginger, spring onion, star anise and cassia bark."
+   },
+   {
+    "zh": "烹入剩下的料酒，加生抽、老抽和没过肉的热水。",
+    "en": "Pour in the rest of the Shaoxing wine, the light soy sauce, dark soy sauce and hot water to cover."
+   },
+   {
+    "zh": "大火烧开转小火炖 60 分钟，最后加盐大火收汁到发亮。",
+    "en": "Simmer covered for 60 minutes, add the salt and reduce on high heat until glossy."
+   }
+  ],
+  "idea": {
+   "zh": "本地 Liempo 带皮、肥瘦分明，正适合红烧。家里带来的冰糖、老抽、八角桂皮是灵魂，缺一样都不像；焯水时加料酒能去掉冷冻猪肉的腥味。",
+   "en": "Skin-on liempo has the right fat-to-lean layers for red braising. The rock sugar, dark soy sauce, star anise and cassia brought from home are what make it taste right; the wine in the blanching water removes porky smells."
+  }
+ },
+ {
+  "id": "sour-spicy-potato",
+  "name": {
+   "zh": "酸辣土豆丝",
+   "en": "Hot and sour shredded potato"
+  },
+  "style": "川菜",
+  "servings": 3,
+  "time": 15,
+  "level": 1,
+  "main": [
+   {
+    "id": "potato",
+    "qty": 400
+   },
+   {
+    "id": "green-chili",
+    "qty": 50
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 15
+   },
+   {
+    "id": "dried-chili",
+    "amt": 6
+   },
+   {
+    "id": "sichuan-pepper",
+    "amt": 2
+   },
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 25
+   }
+  ],
+  "steps": [
+   {
+    "zh": "土豆去皮切细丝，泡冷水洗两遍，洗掉淀粉后沥干。",
+    "en": "Peel and finely shred the potato, rinse twice in cold water to remove starch, then drain."
+   },
+   {
+    "zh": "尖椒切丝，蒜切片，干辣椒剪段。",
+    "en": "Shred the long green chili, slice the garlic and snip the dried chili."
+   },
+   {
+    "zh": "锅里放食用油，小火炸香花椒后捞掉，再下干辣椒和蒜。",
+    "en": "Fry the Sichuan pepper in the cooking oil and remove it, then add the dried chili and garlic."
+   },
+   {
+    "zh": "转大火下土豆丝和尖椒丝，快炒 1 分钟。",
+    "en": "Turn to high heat, add the potato and chili and stir-fry 1 minute."
+   },
+   {
+    "zh": "沿锅边淋香醋，加盐，再炒 30 秒出锅。",
+    "en": "Splash the Chinkiang vinegar around the wok edge, add the salt and toss 30 seconds more."
+   }
+  ],
+  "idea": {
+   "zh": "本地土豆偏糯，切丝后一定要泡水洗掉淀粉才能炒得脆。用 siling haba 代替国内的青椒丝，辣度刚好；醋沿锅边淋下去，香味比直接倒在菜上浓。",
+   "en": "Local potatoes are waxy, so rinsing away the starch is essential for crunch. Siling haba stands in for Chinese green pepper with gentle heat, and vinegar hitting the hot wok edge smells far better."
+  }
+ },
+ {
+  "id": "steamed-tilapia",
+  "name": {
+   "zh": "清蒸罗非鱼",
+   "en": "Steamed tilapia with ginger and scallion"
+  },
+  "style": "粤菜",
+  "servings": 3,
+  "time": 25,
+  "level": 2,
+  "main": [
+   {
+    "id": "tilapia",
+    "qty": 600
+   },
+   {
+    "id": "ginger",
+    "qty": 20
+   },
+   {
+    "id": "scallion",
+    "qty": 30
+   }
+  ],
+  "season": [
+   {
+    "id": "fish-soy",
+    "amt": 30
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 15
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "罗非鱼刮鳞去内脏，撕掉腹内黑膜，两面各划三刀。",
+    "en": "Scale and gut the tilapia, remove the black belly lining and score both sides."
+   },
+   {
+    "zh": "鱼身抹盐和料酒，肚子里塞姜片，腌 10 分钟。",
+    "en": "Rub with the salt and Shaoxing wine, stuff ginger slices inside and rest 10 minutes."
+   },
+   {
+    "zh": "水开后上锅大火蒸 8 分钟，倒掉盘里的腥水。",
+    "en": "Steam over boiling water for 8 minutes and pour off the liquid."
+   },
+   {
+    "zh": "铺上葱丝和姜丝，淋蒸鱼豉油。",
+    "en": "Top with shredded spring onion and ginger and pour over the steamed fish soy sauce."
+   },
+   {
+    "zh": "食用油烧到冒烟，浇在葱姜丝上激出香味。",
+    "en": "Heat the cooking oil until smoking and pour it over the ginger and spring onion."
+   }
+  ],
+  "idea": {
+   "zh": "本地罗非鱼是淡水养殖，土腥味比国内鲈鱼重：撕掉黑膜、用姜和料酒腌、蒸完倒掉腥水，三步缺一不可。蒸鱼豉油是家里带来的，比本地酱油鲜甜。",
+   "en": "Farmed tilapia tastes muddier than sea bass, so removing the black lining, marinating with ginger and wine, and discarding the steaming liquid all matter. Steamed fish soy sauce from home is sweeter and fresher than local soy."
+  }
+ },
+ {
+  "id": "furu-kangkong",
+  "name": {
+   "zh": "腐乳空心菜",
+   "en": "Water spinach with fermented tofu"
+  },
+  "style": "粤菜",
+  "servings": 2,
+  "time": 10,
+  "level": 1,
+  "main": [
+   {
+    "id": "kangkong",
+    "qty": 400
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "fermented-tofu",
+    "amt": 20
+   },
+   {
+    "id": "sugar",
+    "amt": 3
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 5
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "空心菜摘成段，梗和叶分开放。",
+    "en": "Cut the water spinach into lengths and keep stems and leaves apart."
+   },
+   {
+    "zh": "腐乳加一点腐乳汁、白糖和料酒压成泥；蒜切末。",
+    "en": "Mash the fermented tofu with a little of its brine, the sugar and Shaoxing wine; mince the garlic."
+   },
+   {
+    "zh": "锅里放食用油，下蒜末和腐乳泥炒香。",
+    "en": "Fry the garlic and fermented tofu paste in the cooking oil."
+   },
+   {
+    "zh": "先下空心菜梗大火炒 30 秒，再下叶子炒到刚断生出锅。",
+    "en": "Add the stems for 30 seconds on high heat, then the leaves, and stop as soon as they wilt."
+   }
+  ],
+  "idea": {
+   "zh": "Kangkong 就是粤菜里的通菜，菜场一捆十几比索。腐乳本身够咸，所以不再放盐；梗比叶难熟，分开下锅才不会叶烂梗生。",
+   "en": "Kangkong is the Cantonese tong choy and costs a few pesos a bundle. Fermented tofu is salty enough, so no extra salt; stems go in before leaves so both finish together."
+  }
+ },
+ {
+  "id": "yuxiang-eggplant",
+  "name": {
+   "zh": "鱼香茄子",
+   "en": "Fish-fragrant eggplant"
+  },
+  "style": "川菜",
+  "servings": 3,
+  "time": 25,
+  "level": 2,
+  "main": [
+   {
+    "id": "eggplant",
+    "qty": 500
+   },
+   {
+    "id": "ground-pork",
+    "qty": 100
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   },
+   {
+    "id": "scallion",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "doubanjiang",
+    "amt": 20
+   },
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 15
+   },
+   {
+    "id": "sugar",
+    "amt": 15
+   },
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "starch",
+    "amt": 8
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 40
+   }
+  ],
+  "steps": [
+   {
+    "zh": "茄子切滚刀块，泡盐水 10 分钟后挤干。",
+    "en": "Cut the eggplant into wedges, soak in salted water 10 minutes and squeeze dry."
+   },
+   {
+    "zh": "香醋、白糖、生抽、淀粉加 60 毫升水调成鱼香汁。",
+    "en": "Mix the Chinkiang vinegar, sugar, light soy sauce and cornstarch with 60 ml water."
+   },
+   {
+    "zh": "锅里放食用油，中火把茄子煎到表面金黄变软，盛出。",
+    "en": "Fry the eggplant in the cooking oil until golden and soft, then remove."
+   },
+   {
+    "zh": "留底油炒肉末，加豆瓣酱、蒜末、姜末炒出红油。",
+    "en": "Fry the ground pork, then the doubanjiang, garlic and ginger until the oil turns red."
+   },
+   {
+    "zh": "倒回茄子，淋鱼香汁翻匀收浓，撒葱花。",
+    "en": "Return the eggplant, add the sauce, toss until thick and finish with spring onion."
+   }
+  ],
+  "idea": {
+   "zh": "Talong 细长皮薄，和国内长茄子一样吸油，所以先泡盐水再煎，能少吸一半油。鱼香味靠豆瓣酱、香醋、白糖三样平衡，家里的调料正好派上用场。",
+   "en": "Talong soaks up oil like Chinese long eggplant; salting first halves the oil it absorbs. The fish-fragrant flavor is a balance of doubanjiang, Chinkiang vinegar and sugar from your pantry."
+  }
+ },
+ {
+  "id": "dry-fried-beans",
+  "name": {
+   "zh": "干煸四季豆",
+   "en": "Dry-fried green beans"
+  },
+  "style": "川菜",
+  "servings": 3,
+  "time": 20,
+  "level": 2,
+  "main": [
+   {
+    "id": "baguio-beans",
+    "qty": 400
+   },
+   {
+    "id": "ground-pork",
+    "qty": 80
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "dried-chili",
+    "amt": 8
+   },
+   {
+    "id": "sichuan-pepper",
+    "amt": 3
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 40
+   }
+  ],
+  "steps": [
+   {
+    "zh": "四季豆掐头去尾撕筋，掰成段，彻底擦干。",
+    "en": "Trim and string the green beans, snap into lengths and dry thoroughly."
+   },
+   {
+    "zh": "锅里放食用油，中小火把四季豆煸到表皮起皱、完全熟透，盛出。",
+    "en": "Fry the green beans in the cooking oil over medium-low heat until blistered and fully cooked; remove."
+   },
+   {
+    "zh": "留底油下肉末炒干，加花椒、干辣椒、蒜末炒香。",
+    "en": "Fry the ground pork until dry, then add the Sichuan pepper, dried chili and garlic."
+   },
+   {
+    "zh": "倒回四季豆，加生抽和盐翻炒 1 分钟出锅。",
+    "en": "Return the beans, add the light soy sauce and salt and toss 1 minute."
+   }
+  ],
+  "idea": {
+   "zh": "Baguio beans 就是四季豆，没熟透会中毒，所以煸的时间宁长勿短、表皮起皱才算好。国内用芽菜提味，这里没有，就把肉末炒得更干更香来补。",
+   "en": "Baguio beans must be cooked completely, so fry until wrinkled. Chinese versions add preserved mustard greens; without them, frying the pork extra dry gives the savory crunch."
+  }
+ },
+ {
+  "id": "sesame-yardlong",
+  "name": {
+   "zh": "麻酱豇豆",
+   "en": "Yardlong beans with sesame sauce"
+  },
+  "style": "家常菜",
+  "servings": 2,
+  "time": 15,
+  "level": 1,
+  "main": [
+   {
+    "id": "sitaw",
+    "qty": 300
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "sesame-paste",
+    "amt": 25
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 10
+   },
+   {
+    "id": "sugar",
+    "amt": 3
+   },
+   {
+    "id": "sesame-oil",
+    "amt": 5
+   },
+   {
+    "id": "salt",
+    "amt": 1
+   }
+  ],
+  "steps": [
+   {
+    "zh": "豇豆切 6 厘米段，开水加盐煮 4 分钟到完全熟透。",
+    "en": "Cut the yardlong beans into 6 cm lengths and boil with the salt for 4 minutes until fully cooked."
+   },
+   {
+    "zh": "捞出过冰水，沥干后码盘。",
+    "en": "Plunge into ice water, drain and arrange on a plate."
+   },
+   {
+    "zh": "芝麻酱分次加 30 毫升温水搅开，再加生抽、香醋、白糖和蒜末。",
+    "en": "Loosen the sesame paste with 30 ml warm water, then stir in the light soy sauce, Chinkiang vinegar, sugar and minced garlic."
+   },
+   {
+    "zh": "把酱淋在豇豆上，最后滴香油。",
+    "en": "Pour the sauce over the beans and finish with the sesame oil."
+   }
+  ],
+  "idea": {
+   "zh": "天热没胃口时的凉菜。Sitaw 一捆很长，正好切段摆盘；芝麻酱在菲律宾很难买，是这道菜值得从家里带的原因。",
+   "en": "A cold dish for hot days. Long bundles of sitaw cut neatly into lengths, and the sesame paste you brought from home is the hard-to-find star here."
+  }
+ },
+ {
+  "id": "bittermelon-egg",
+  "name": {
+   "zh": "苦瓜炒蛋",
+   "en": "Bitter melon with egg"
+  },
+  "style": "家常菜",
+  "servings": 2,
+  "time": 15,
+  "level": 1,
+  "main": [
+   {
+    "id": "ampalaya",
+    "qty": 300
+   },
+   {
+    "id": "egg",
+    "qty": 3
+   },
+   {
+    "id": "garlic",
+    "qty": 5
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "sugar",
+    "amt": 3
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 25
+   }
+  ],
+  "steps": [
+   {
+    "zh": "苦瓜去瓤切薄片，加 2 克盐抓匀腌 10 分钟，挤掉水。",
+    "en": "Seed and thinly slice the bitter melon, toss with 2 g salt for 10 minutes, then squeeze out the water."
+   },
+   {
+    "zh": "鸡蛋打散；蒜切末。",
+    "en": "Beat the eggs and mince the garlic."
+   },
+   {
+    "zh": "锅里放一半食用油，炒熟鸡蛋盛出。",
+    "en": "Scramble the eggs in half the cooking oil and remove."
+   },
+   {
+    "zh": "再放剩下的食用油炒蒜末和苦瓜 2 分钟，加剩下的盐和白糖。",
+    "en": "Fry the garlic and bitter melon in the rest of the oil for 2 minutes, then add the remaining salt and the sugar."
+   },
+   {
+    "zh": "倒回鸡蛋翻匀出锅。",
+    "en": "Return the eggs and toss."
+   }
+  ],
+  "idea": {
+   "zh": "本地 ampalaya 比国内苦瓜更苦，盐腌挤水这一步不能省；一点白糖再压一压苦味。菲律宾人也有 ginisang ampalaya 加蛋，所以食材到处都买得到。",
+   "en": "Philippine ampalaya is more bitter than the Chinese kind, so do not skip salting and squeezing; a little sugar softens it further. Filipinos cook it with egg too, so it is everywhere."
+  }
+ },
+ {
+  "id": "chili-pork-shreds",
+  "name": {
+   "zh": "尖椒肉丝",
+   "en": "Shredded pork with green chili"
+  },
+  "style": "家常菜",
+  "servings": 2,
+  "time": 20,
+  "level": 1,
+  "main": [
+   {
+    "id": "pork-shoulder",
+    "qty": 250
+   },
+   {
+    "id": "green-chili",
+    "qty": 150
+   },
+   {
+    "id": "garlic",
+    "qty": 5
+   }
+  ],
+  "season": [
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 10
+   },
+   {
+    "id": "starch",
+    "amt": 6
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 30
+   }
+  ],
+  "steps": [
+   {
+    "zh": "前腿肉切细丝，加一半生抽、料酒和淀粉抓匀腌 10 分钟。",
+    "en": "Shred the pork shoulder and marinate with half the light soy sauce, the Shaoxing wine and cornstarch for 10 minutes."
+   },
+   {
+    "zh": "尖椒去籽切丝，蒜切片。",
+    "en": "Seed and shred the long green chili; slice the garlic."
+   },
+   {
+    "zh": "锅里放食用油，大火滑炒肉丝到变白盛出。",
+    "en": "Stir-fry the pork in the cooking oil over high heat until it turns white; remove."
+   },
+   {
+    "zh": "下蒜片和尖椒丝炒 1 分钟，加盐。",
+    "en": "Fry the garlic and chili for 1 minute and add the salt."
+   },
+   {
+    "zh": "倒回肉丝，加剩下的生抽，翻匀出锅。",
+    "en": "Return the pork, add the remaining light soy sauce and toss."
+   }
+  ],
+  "idea": {
+   "zh": "Kasim 是前腿肉，比里脊便宜又不柴，切丝前冻 20 分钟更好切。Siling haba 和国内青尖椒几乎一样，这是最接近家里味道的一道快手菜。",
+   "en": "Kasim is cheaper than loin and stays juicy; freeze it 20 minutes for easy shredding. Siling haba is almost identical to Chinese green peppers, making this one of the most homelike quick dishes."
+  }
+ },
+ {
+  "id": "tiger-skin-chili",
+  "name": {
+   "zh": "虎皮尖椒",
+   "en": "Blistered green chilies"
+  },
+  "style": "湘菜",
+  "servings": 3,
+  "time": 15,
+  "level": 1,
+  "main": [
+   {
+    "id": "green-chili",
+    "qty": 400
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 15
+   },
+   {
+    "id": "sugar",
+    "amt": 8
+   },
+   {
+    "id": "salt",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 30
+   }
+  ],
+  "steps": [
+   {
+    "zh": "尖椒去蒂，用刀背拍扁，去掉部分籽。",
+    "en": "Stem the long green chili, flatten with the back of a knife and shake out some seeds."
+   },
+   {
+    "zh": "生抽、香醋、白糖、盐加 30 毫升水调成汁；蒜切末。",
+    "en": "Mix the light soy sauce, Chinkiang vinegar, sugar and salt with 30 ml water; mince the garlic."
+   },
+   {
+    "zh": "锅不放油先干煸尖椒，压着锅面煎到两面起虎皮斑。",
+    "en": "Dry-fry the chilies in the wok, pressing them flat until blistered on both sides."
+   },
+   {
+    "zh": "加食用油和蒜末炒香，倒入调好的汁，收干出锅。",
+    "en": "Add the cooking oil and garlic, pour in the sauce and cook until it clings."
+   }
+  ],
+  "idea": {
+   "zh": "Siling haba 辣度温和、肉厚，很适合做虎皮。先干煸再放油，比直接油煎省油一半；酸甜汁里的香醋是家里带的，换本地醋要减量。",
+   "en": "Siling haba is mild and thick-walled, perfect for blistering. Dry-frying before adding oil halves the oil. If you swap in local cane vinegar, use less."
+  }
+ },
+ {
+  "id": "disanxian",
+  "name": {
+   "zh": "地三鲜",
+   "en": "Stir-fried eggplant, potato and pepper"
+  },
+  "style": "东北菜",
+  "servings": 3,
+  "time": 25,
+  "level": 2,
+  "main": [
+   {
+    "id": "eggplant",
+    "qty": 300
+   },
+   {
+    "id": "potato",
+    "qty": 200
+   },
+   {
+    "id": "bell-pepper",
+    "qty": 150
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "oyster-sauce",
+    "amt": 10
+   },
+   {
+    "id": "dark-soy",
+    "amt": 5
+   },
+   {
+    "id": "sugar",
+    "amt": 8
+   },
+   {
+    "id": "starch",
+    "amt": 8
+   },
+   {
+    "id": "salt",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 60
+   }
+  ],
+  "steps": [
+   {
+    "zh": "茄子、土豆切滚刀块，甜椒切块，蒜切末。",
+    "en": "Cut the eggplant and potato into wedges, the bell pepper into pieces, and mince the garlic."
+   },
+   {
+    "zh": "生抽、蚝油、老抽、白糖、淀粉、盐加 80 毫升水调成碗汁。",
+    "en": "Mix the light soy sauce, oyster sauce, dark soy sauce, sugar, cornstarch and salt with 80 ml water."
+   },
+   {
+    "zh": "锅里放食用油，先煎土豆到金黄熟透，再下茄子煎软，盛出。",
+    "en": "Fry the potato in the cooking oil until golden and cooked, then the eggplant until soft; remove."
+   },
+   {
+    "zh": "留底油炒香蒜末，下甜椒炒 30 秒。",
+    "en": "Fry the garlic, then the bell pepper for 30 seconds."
+   },
+   {
+    "zh": "倒回茄子、土豆，淋碗汁翻匀收浓。",
+    "en": "Return the eggplant and potato, add the sauce and toss until glossy."
+   }
+  ],
+  "idea": {
+   "zh": "东北地三鲜是土豆、茄子、青椒三样，在菲律宾全能在一个菜摊买齐。国内多是过油炸，这里改成少油煎，家里锅小也好做。",
+   "en": "The three treasures of northeast China are all sold at one Philippine vegetable stall. Instead of deep-frying, pan-fry with less oil, which suits a small home kitchen."
+  }
+ },
+ {
+  "id": "laziji",
+  "name": {
+   "zh": "辣子鸡",
+   "en": "Chongqing chili chicken"
+  },
+  "style": "川菜",
+  "servings": 3,
+  "time": 40,
+  "level": 3,
+  "main": [
+   {
+    "id": "chicken",
+    "qty": 500
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   },
+   {
+    "id": "ginger",
+    "qty": 15
+   },
+   {
+    "id": "scallion",
+    "qty": 20
+   }
+  ],
+  "season": [
+   {
+    "id": "dried-chili",
+    "amt": 40
+   },
+   {
+    "id": "sichuan-pepper",
+    "amt": 8
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 15
+   },
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "sugar",
+    "amt": 5
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 300
+   }
+  ],
+  "steps": [
+   {
+    "zh": "整鸡取一半斩成 2 厘米小块，加料酒、生抽、1 克盐腌 20 分钟。",
+    "en": "Chop half the whole chicken into 2 cm pieces and marinate with the Shaoxing wine, light soy sauce and 1 g salt for 20 minutes."
+   },
+   {
+    "zh": "干辣椒剪段去籽，蒜、姜切片，葱切段。",
+    "en": "Snip the dried chili and remove seeds; slice the garlic and ginger; cut the spring onion."
+   },
+   {
+    "zh": "食用油烧到六成热，下鸡块炸到金黄捞出，油升温后复炸 1 分钟。",
+    "en": "Deep-fry the chicken in the cooking oil until golden, then fry again 1 minute in hotter oil."
+   },
+   {
+    "zh": "倒出多余的油，留 30 毫升，小火炒香花椒、干辣椒、蒜和姜。",
+    "en": "Pour off all but 30 ml oil and fry the Sichuan pepper, dried chili, garlic and ginger on low heat."
+   },
+   {
+    "zh": "下鸡块和葱段，加剩下的盐和白糖翻炒到干香出锅。",
+    "en": "Add the chicken and spring onion, season with the remaining salt and the sugar, and toss until dry and fragrant."
+   }
+  ],
+  "idea": {
+   "zh": "本地整鸡便宜，剁小块炸两次才干香。辣子鸡吃的是干辣椒和花椒的香，这两样菲律宾基本买不到，正是家里调料柜的用武之地。炸过的油过滤后还能炒菜。",
+   "en": "A whole local chicken is cheap; small pieces fried twice get properly crisp. The dish is all about dried chili and Sichuan pepper, both nearly impossible to buy locally. Strain and reuse the frying oil."
+  }
+ },
+ {
+  "id": "braised-beef-potato",
+  "name": {
+   "zh": "土豆红烧牛腩",
+   "en": "Braised beef brisket with potatoes"
+  },
+  "style": "家常菜",
+  "servings": 4,
+  "time": 120,
+  "level": 2,
+  "main": [
+   {
+    "id": "beef",
+    "qty": 800
+   },
+   {
+    "id": "potato",
+    "qty": 300
+   },
+   {
+    "id": "carrot",
+    "qty": 200
+   },
+   {
+    "id": "ginger",
+    "qty": 15
+   },
+   {
+    "id": "scallion",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "doubanjiang",
+    "amt": 20
+   },
+   {
+    "id": "star-anise",
+    "amt": 2
+   },
+   {
+    "id": "cassia",
+    "amt": 3
+   },
+   {
+    "id": "bay-leaf",
+    "amt": 2
+   },
+   {
+    "id": "rock-sugar",
+    "amt": 15
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 30
+   },
+   {
+    "id": "light-soy",
+    "amt": 20
+   },
+   {
+    "id": "dark-soy",
+    "amt": 10
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "牛腩切 4 厘米块，冷水下锅焯水，撇沫后洗净。",
+    "en": "Cut the beef brisket into 4 cm pieces, blanch from cold water and rinse."
+   },
+   {
+    "zh": "土豆、胡萝卜切滚刀块；姜切片，葱切段。",
+    "en": "Cut the potato and carrot into chunks; slice the ginger and cut the spring onion."
+   },
+   {
+    "zh": "锅里放食用油炒化冰糖，下牛腩翻炒上色，加豆瓣酱炒香。",
+    "en": "Melt the rock sugar in the cooking oil, brown the beef, then fry in the doubanjiang."
+   },
+   {
+    "zh": "加姜、葱、八角、桂皮、香叶，烹入料酒，加生抽、老抽和没过肉的热水。",
+    "en": "Add ginger, spring onion, star anise, cassia bark and bay leaf, then the Shaoxing wine, light soy sauce, dark soy sauce and hot water to cover."
+   },
+   {
+    "zh": "小火炖 90 分钟到牛腩软烂。",
+    "en": "Simmer 90 minutes until the beef is tender."
+   },
+   {
+    "zh": "加土豆和胡萝卜再炖 20 分钟，大火收汁。",
+    "en": "Add the potato and carrot, simmer 20 minutes more and reduce the sauce."
+   }
+  ],
+  "idea": {
+   "zh": "Punta y pecho 带骨带筋，最适合长时间红烧；本地人常拿它做 nilaga 清汤，换成家里的豆瓣酱和香料，就变成下饭的红烧牛腩。土豆最后放才不会炖烂。",
+   "en": "Bone-in punta y pecho is made for long braising; Filipinos use it for nilaga soup. With doubanjiang and whole spices from home it becomes rice-friendly red-braised beef. Add the potato last so it holds its shape."
+  }
+ },
+ {
+  "id": "radish-beef",
+  "name": {
+   "zh": "萝卜炖牛腩",
+   "en": "Beef brisket and radish stew"
+  },
+  "style": "粤菜",
+  "servings": 4,
+  "time": 120,
+  "level": 2,
+  "main": [
+   {
+    "id": "beef",
+    "qty": 600
+   },
+   {
+    "id": "labanos",
+    "qty": 600
+   },
+   {
+    "id": "ginger",
+    "qty": 20
+   }
+  ],
+  "season": [
+   {
+    "id": "star-anise",
+    "amt": 2
+   },
+   {
+    "id": "cassia",
+    "amt": 3
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 20
+   },
+   {
+    "id": "salt",
+    "amt": 5
+   },
+   {
+    "id": "white-pepper",
+    "amt": 2
+   }
+  ],
+  "steps": [
+   {
+    "zh": "牛腩切块冷水下锅焯水，洗净。",
+    "en": "Blanch the beef brisket pieces from cold water and rinse."
+   },
+   {
+    "zh": "白萝卜去皮切滚刀块，开水焯 2 分钟去辛辣味。",
+    "en": "Peel and chunk the white radish, then blanch 2 minutes to remove sharpness."
+   },
+   {
+    "zh": "牛腩、姜片、八角、桂皮加料酒和 1.5 升水，小火炖 90 分钟。",
+    "en": "Simmer the beef with ginger, star anise, cassia bark, the Shaoxing wine and 1.5 L water for 90 minutes."
+   },
+   {
+    "zh": "下白萝卜再炖 25 分钟到透明软烂。",
+    "en": "Add the radish and simmer 25 minutes until translucent."
+   },
+   {
+    "zh": "加盐和白胡椒粉调味，连汤上桌。",
+    "en": "Season with the salt and white pepper and serve with the broth."
+   }
+  ],
+  "idea": {
+   "zh": "本地 labanos 比国内白萝卜细、辣，先焯水再炖就温和了。这是清汤做法，菲律宾人的 nilaga 也是牛腩炖汤，只是我们用八角桂皮换掉了胡椒粒和香蕉。",
+   "en": "Local labanos is slimmer and sharper than daikon; blanching mellows it. This clear-broth stew is close to Filipino nilaga, but star anise and cassia replace peppercorns and saba banana."
+  }
+ },
+ {
+  "id": "tomato-beef",
+  "name": {
+   "zh": "番茄牛腩",
+   "en": "Tomato beef brisket stew"
+  },
+  "style": "家常菜",
+  "servings": 4,
+  "time": 120,
+  "level": 2,
+  "main": [
+   {
+    "id": "beef",
+    "qty": 600
+   },
+   {
+    "id": "tomato",
+    "qty": 600
+   },
+   {
+    "id": "onion",
+    "qty": 150
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 5
+   },
+   {
+    "id": "sugar",
+    "amt": 15
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 20
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "牛腩切块焯水洗净；番茄去皮切块，洋葱切丝。",
+    "en": "Blanch the beef brisket and rinse; peel and chop the tomato; slice the onion."
+   },
+   {
+    "zh": "锅里放食用油炒软洋葱，下一半番茄炒成酱。",
+    "en": "Soften the onion in the cooking oil, then cook half the tomato into a paste."
+   },
+   {
+    "zh": "加牛腩、姜片、料酒、生抽和 1.2 升热水，小火炖 90 分钟。",
+    "en": "Add the beef, ginger, Shaoxing wine, light soy sauce and 1.2 L hot water and simmer 90 minutes."
+   },
+   {
+    "zh": "下剩下的番茄、盐和白糖再煮 15 分钟，汤汁浓稠即可。",
+    "en": "Add the remaining tomato, the salt and sugar and cook 15 minutes until thick."
+   }
+  ],
+  "idea": {
+   "zh": "番茄分两次放：先炒成酱打底，后放的保留果肉。本地番茄酸，白糖比国内多一点；不想用糖可以加一勺番茄酱（ketchup）。",
+   "en": "Add tomato twice: first cooked into a base, then fresh chunks for texture. Local tomatoes are tart, so a little more sugar helps; a spoon of ketchup also works."
+  }
+ },
+ {
+  "id": "cabbage-twice-cooked",
+  "name": {
+   "zh": "包菜回锅肉",
+   "en": "Twice-cooked pork with cabbage"
+  },
+  "style": "川菜",
+  "servings": 3,
+  "time": 40,
+  "level": 2,
+  "main": [
+   {
+    "id": "pork-belly",
+    "qty": 400
+   },
+   {
+    "id": "cabbage",
+    "qty": 300
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "doubanjiang",
+    "amt": 20
+   },
+   {
+    "id": "sweet-bean-sauce",
+    "amt": 10
+   },
+   {
+    "id": "douchi",
+    "amt": 5
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 10
+   },
+   {
+    "id": "sugar",
+    "amt": 3
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 10
+   }
+  ],
+  "steps": [
+   {
+    "zh": "五花肉整块冷水下锅，加姜片和料酒煮 20 分钟到筷子能扎透。",
+    "en": "Simmer the pork belly whole with ginger and the Shaoxing wine for 20 minutes."
+   },
+   {
+    "zh": "晾凉后切薄片；包菜手撕成片，蒜切片。",
+    "en": "Cool and slice thinly; tear the cabbage and slice the garlic."
+   },
+   {
+    "zh": "锅里放少许食用油，中火把肉片煸到出油卷边。",
+    "en": "Fry the pork slices in a little cooking oil until curled and the fat runs."
+   },
+   {
+    "zh": "拨到一边，下豆瓣酱、甜面酱、豆豉、蒜炒出红油。",
+    "en": "Push aside and fry the doubanjiang, sweet bean sauce, fermented black beans and garlic until red."
+   },
+   {
+    "zh": "下包菜大火翻炒 1 分钟，加白糖炒匀出锅。",
+    "en": "Add the cabbage, stir-fry 1 minute on high heat, add the sugar and serve."
+   }
+  ],
+  "idea": {
+   "zh": "国内回锅肉配蒜苗，菲律宾菜场很少见，四川人家常用包菜代替，甜脆还吸油。豆瓣酱加甜面酱的组合是回锅肉的味道核心，两样都从家里带。",
+   "en": "Sichuan cooks often swap the hard-to-find garlic shoots for cabbage, which turns sweet and soaks up the fat. Doubanjiang plus sweet bean sauce is the essential flavor, both from your pantry."
+  }
+ },
+ {
+  "id": "torn-cabbage",
+  "name": {
+   "zh": "手撕包菜",
+   "en": "Hand-torn cabbage"
+  },
+  "style": "湘菜",
+  "servings": 3,
+  "time": 15,
+  "level": 1,
+  "main": [
+   {
+    "id": "cabbage",
+    "qty": 500
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "dried-chili",
+    "amt": 6
+   },
+   {
+    "id": "sichuan-pepper",
+    "amt": 1
+   },
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 10
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "sugar",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 25
+   }
+  ],
+  "steps": [
+   {
+    "zh": "包菜用手撕成大片，梗和叶分开，洗净甩干。",
+    "en": "Tear the cabbage into large pieces, separating stems and leaves; wash and spin dry."
+   },
+   {
+    "zh": "蒜拍碎，干辣椒剪段。",
+    "en": "Crush the garlic and snip the dried chili."
+   },
+   {
+    "zh": "锅烧到冒烟，放食用油，炒香花椒、干辣椒和蒜。",
+    "en": "Heat the wok until smoking, add the cooking oil and fry the Sichuan pepper, dried chili and garlic."
+   },
+   {
+    "zh": "先下包菜梗炒 30 秒，再下叶子大火炒 1 分钟。",
+    "en": "Add the stems for 30 seconds, then the leaves for 1 minute on high heat."
+   },
+   {
+    "zh": "沿锅边淋香醋和生抽，加盐和白糖，翻匀出锅。",
+    "en": "Splash the Chinkiang vinegar and light soy sauce around the edge, add the salt and sugar and toss."
+   }
+  ],
+  "idea": {
+   "zh": "本地包菜结球紧，选偏扁、叶子松的那种炒出来更脆。手撕比刀切的断面粗糙，挂汁更多；整道菜要大火快炒，别盖锅盖。",
+   "en": "Local cabbage is tight; choose a flatter, looser head for crunch. Torn edges hold more sauce than cut ones. Keep the heat high and never cover the wok."
+  }
+ },
+ {
+  "id": "vinegar-napa",
+  "name": {
+   "zh": "醋溜白菜",
+   "en": "Vinegar-glazed napa cabbage"
+  },
+  "style": "鲁菜",
+  "servings": 3,
+  "time": 15,
+  "level": 1,
+  "main": [
+   {
+    "id": "pechay-baguio",
+    "qty": 500
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 20
+   },
+   {
+    "id": "sugar",
+    "amt": 8
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "starch",
+    "amt": 5
+   },
+   {
+    "id": "dried-chili",
+    "amt": 4
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "大白菜帮子斜刀片成薄片，叶子撕开。",
+    "en": "Slice the napa cabbage stems thinly on the bias and tear the leaves."
+   },
+   {
+    "zh": "香醋、白糖、生抽、盐、淀粉加 30 毫升水调成碗汁。",
+    "en": "Mix the Chinkiang vinegar, sugar, light soy sauce, salt and cornstarch with 30 ml water."
+   },
+   {
+    "zh": "锅里放食用油，炒香蒜末和干辣椒。",
+    "en": "Fry the garlic and dried chili in the cooking oil."
+   },
+   {
+    "zh": "先炒菜帮 1 分钟，再下菜叶，倒入碗汁大火翻匀出锅。",
+    "en": "Stir-fry the stems 1 minute, add the leaves and the sauce and toss on high heat."
+   }
+  ],
+  "idea": {
+   "zh": "Pechay Baguio 才是大白菜，菜帮厚，斜刀片薄才熟得快、出水少。碗汁提前调好一次倒入，整个过程不超过 3 分钟，白菜才脆。",
+   "en": "Pechay Baguio is napa cabbage; thin bias slices cook fast and release less water. Mixing the sauce ahead and adding it at once keeps the whole cook under 3 minutes."
+  }
+ },
+ {
+  "id": "napa-tofu-stew",
+  "name": {
+   "zh": "猪肉白菜炖豆腐",
+   "en": "Pork, napa cabbage and tofu stew"
+  },
+  "style": "东北菜",
+  "servings": 4,
+  "time": 40,
+  "level": 1,
+  "main": [
+   {
+    "id": "pechay-baguio",
+    "qty": 400
+   },
+   {
+    "id": "tokwa",
+    "qty": 300
+   },
+   {
+    "id": "pork-belly",
+    "qty": 150
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   },
+   {
+    "id": "scallion",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "star-anise",
+    "amt": 1
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "salt",
+    "amt": 4
+   },
+   {
+    "id": "white-pepper",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 10
+   }
+  ],
+  "steps": [
+   {
+    "zh": "五花肉切薄片，豆腐切厚片，大白菜切段，姜切片，葱切段。",
+    "en": "Slice the pork belly, cut the tofu into thick slices, chop the napa cabbage, slice the ginger and cut the spring onion."
+   },
+   {
+    "zh": "锅里放少许食用油煸五花肉出油，下姜、葱、八角炒香。",
+    "en": "Render the pork in a little cooking oil, then fry the ginger, spring onion and star anise."
+   },
+   {
+    "zh": "加生抽和 800 毫升热水，下豆腐小火炖 15 分钟。",
+    "en": "Add the light soy sauce and 800 ml hot water, add the tofu and simmer 15 minutes."
+   },
+   {
+    "zh": "下大白菜再炖 10 分钟，加盐和白胡椒粉。",
+    "en": "Add the cabbage, simmer 10 more minutes and season with the salt and white pepper."
+   }
+  ],
+  "idea": {
+   "zh": "东北的冬天炖菜，用大白菜和 tokwa 正合适：tokwa 结实不易碎，炖久了更吸汤。一锅连汤带菜，配米饭就是一顿。",
+   "en": "A northeastern winter stew. Firm tokwa holds together and soaks up the broth over a long simmer. One pot with rice makes a full meal."
+  }
+ },
+ {
+  "id": "oyster-bokchoy",
+  "name": {
+   "zh": "蚝油小白菜",
+   "en": "Bok choy in oyster sauce"
+  },
+  "style": "粤菜",
+  "servings": 2,
+  "time": 10,
+  "level": 1,
+  "main": [
+   {
+    "id": "pechay",
+    "qty": 400
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "oyster-sauce",
+    "amt": 15
+   },
+   {
+    "id": "light-soy",
+    "amt": 5
+   },
+   {
+    "id": "sugar",
+    "amt": 2
+   },
+   {
+    "id": "starch",
+    "amt": 3
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 15
+   }
+  ],
+  "steps": [
+   {
+    "zh": "小白菜对半切开，用水泡 5 分钟冲净根部泥沙。",
+    "en": "Halve the bok choy and soak 5 minutes to clean the base."
+   },
+   {
+    "zh": "开水加几滴食用油，烫小白菜 40 秒，捞出码盘。",
+    "en": "Blanch the bok choy for 40 seconds in boiling water with a few drops of cooking oil and arrange on a plate."
+   },
+   {
+    "zh": "锅里放剩下的食用油炒香蒜末，加蚝油、生抽、白糖和 50 毫升水。",
+    "en": "Fry the garlic in the remaining oil, then add the oyster sauce, light soy sauce, sugar and 50 ml water."
+   },
+   {
+    "zh": "淀粉调水勾薄芡，淋在菜上。",
+    "en": "Thicken with the cornstarch slurry and pour over the greens."
+   }
+  ],
+  "idea": {
+   "zh": "本地 Pechay 叶子大、梗短，和广东的小白菜很像。焯水时加油能让菜色更绿；蚝油在菲律宾超市就能买到，是一道不靠家里调料也能做的快手菜。",
+   "en": "Native pechay is very close to Cantonese baby bok choy. A few drops of oil in the blanching water keep it bright green. Oyster sauce is sold in every Philippine supermarket."
+  }
+ },
+ {
+  "id": "broccoli-shrimp",
+  "name": {
+   "zh": "西兰花炒虾仁",
+   "en": "Broccoli with shrimp"
+  },
+  "style": "家常菜",
+  "servings": 2,
+  "time": 20,
+  "level": 1,
+  "main": [
+   {
+    "id": "broccoli",
+    "qty": 300
+   },
+   {
+    "id": "shrimp",
+    "qty": 250
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   },
+   {
+    "id": "ginger",
+    "qty": 5
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 10
+   },
+   {
+    "id": "starch",
+    "amt": 5
+   },
+   {
+    "id": "white-pepper",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "虾去壳去虾线，加料酒、白胡椒粉、一半淀粉和 1 克盐抓匀。",
+    "en": "Peel and devein the shrimp; toss with the Shaoxing wine, white pepper, half the cornstarch and 1 g salt."
+   },
+   {
+    "zh": "西兰花掰小朵，开水加盐焯 1 分钟捞出。",
+    "en": "Break the broccoli into florets and blanch 1 minute in salted water."
+   },
+   {
+    "zh": "锅里放食用油，滑炒虾仁到变红盛出。",
+    "en": "Stir-fry the shrimp in the cooking oil until pink; remove."
+   },
+   {
+    "zh": "炒香蒜和姜，下西兰花和虾仁，加剩下的盐，淋少许水淀粉翻匀。",
+    "en": "Fry the garlic and ginger, add the broccoli and shrimp, the remaining salt and a little starch slurry, and toss."
+   }
+  ],
+  "idea": {
+   "zh": "菲律宾海边虾便宜，剥虾仁大约损耗一半重量，所以按带壳 250 克买。本地西兰花小朵，焯水时间比国内的短。",
+   "en": "Shrimp is affordable near the coast; peeling loses about half the weight, so buy 250 g shell-on. Local broccoli florets are small and need less blanching."
+  }
+ },
+ {
+  "id": "drypot-cauliflower",
+  "name": {
+   "zh": "干锅花菜",
+   "en": "Dry-pot cauliflower"
+  },
+  "style": "湘菜",
+  "servings": 3,
+  "time": 20,
+  "level": 2,
+  "main": [
+   {
+    "id": "cauliflower",
+    "qty": 500
+   },
+   {
+    "id": "pork-belly",
+    "qty": 100
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   },
+   {
+    "id": "green-chili",
+    "qty": 50
+   }
+  ],
+  "season": [
+   {
+    "id": "doubanjiang",
+    "amt": 10
+   },
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "dried-chili",
+    "amt": 6
+   },
+   {
+    "id": "salt",
+    "amt": 1
+   },
+   {
+    "id": "sugar",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 25
+   }
+  ],
+  "steps": [
+   {
+    "zh": "花菜掰成小朵，尽量撕开花梗，盐水泡 10 分钟后沥干。",
+    "en": "Break the cauliflower into small florets, soak in salted water 10 minutes and drain."
+   },
+   {
+    "zh": "五花肉切薄片，尖椒切圈，蒜切片，干辣椒剪段。",
+    "en": "Slice the pork belly, cut the long green chili into rings, slice the garlic and snip the dried chili."
+   },
+   {
+    "zh": "锅里放少许食用油，把五花肉煸到焦黄出油。",
+    "en": "Render the pork belly in a little cooking oil until browned."
+   },
+   {
+    "zh": "下豆瓣酱、蒜、干辣椒炒香，再下花菜大火煸 4 分钟到边缘焦黄。",
+    "en": "Fry the doubanjiang, garlic and dried chili, then the cauliflower on high heat for 4 minutes until charred at the edges."
+   },
+   {
+    "zh": "加尖椒、生抽、盐和白糖翻炒 1 分钟出锅。",
+    "en": "Add the chili, light soy sauce, salt and sugar and toss 1 minute."
+   }
+  ],
+  "idea": {
+   "zh": "干锅的关键是不加水、把花菜煸干，所以要撕小、沥干。本地花菜偏紧实，比国内的有机花菜更难入味，豆瓣酱和五花肉的油就是帮它入味的。",
+   "en": "Dry-pot means no added water, so florets must be small and dry. Compact local cauliflower absorbs flavor slowly; pork fat and doubanjiang do the work."
+  }
+ },
+ {
+  "id": "celery-squid",
+  "name": {
+   "zh": "西芹炒鱿鱼",
+   "en": "Squid with celery"
+  },
+  "style": "粤菜",
+  "servings": 2,
+  "time": 20,
+  "level": 2,
+  "main": [
+   {
+    "id": "squid",
+    "qty": 400
+   },
+   {
+    "id": "celery",
+    "qty": 200
+   },
+   {
+    "id": "carrot",
+    "qty": 50
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   },
+   {
+    "id": "ginger",
+    "qty": 5
+   }
+  ],
+  "season": [
+   {
+    "id": "shaoxing-wine",
+    "amt": 15
+   },
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "starch",
+    "amt": 5
+   },
+   {
+    "id": "white-pepper",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "鱿鱼撕去外膜，切十字花刀再切块。",
+    "en": "Peel the squid, score in a crosshatch and cut into pieces."
+   },
+   {
+    "zh": "西芹撕去老筋斜切段，胡萝卜切片。",
+    "en": "De-string the celery and slice on the bias; slice the carrot."
+   },
+   {
+    "zh": "开水加料酒，鱿鱼焯 15 秒卷起就捞出。",
+    "en": "Blanch the squid in water with the Shaoxing wine for 15 seconds until curled."
+   },
+   {
+    "zh": "锅里放食用油炒香蒜和姜，下西芹、胡萝卜炒 1 分钟。",
+    "en": "Fry the garlic and ginger in the cooking oil, then the celery and carrot for 1 minute."
+   },
+   {
+    "zh": "下鱿鱼，加盐和白胡椒粉，淋水淀粉大火翻匀出锅。",
+    "en": "Add the squid, the salt and white pepper and a cornstarch slurry, and toss on high heat."
+   }
+  ],
+  "idea": {
+   "zh": "本地 pusit 很新鲜，最怕炒老：焯水不超过 20 秒，回锅后 30 秒内出锅。西芹的清脆配鱿鱼的弹，是广东家常的配法。",
+   "en": "Fresh local pusit turns rubbery fast: blanch no more than 20 seconds and finish within 30 seconds back in the wok. Crisp celery with springy squid is a classic Cantonese pairing."
+  }
+ },
+ {
+  "id": "jiangbao-squid",
+  "name": {
+   "zh": "酱爆鱿鱼",
+   "en": "Squid in bean sauce"
+  },
+  "style": "鲁菜",
+  "servings": 2,
+  "time": 20,
+  "level": 2,
+  "main": [
+   {
+    "id": "squid",
+    "qty": 500
+   },
+   {
+    "id": "onion",
+    "qty": 100
+   },
+   {
+    "id": "bell-pepper",
+    "qty": 100
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "sweet-bean-sauce",
+    "amt": 15
+   },
+   {
+    "id": "doubanjiang",
+    "amt": 10
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 15
+   },
+   {
+    "id": "sugar",
+    "amt": 5
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 25
+   }
+  ],
+  "steps": [
+   {
+    "zh": "鱿鱼去膜切花刀切块，开水加一半料酒焯 15 秒捞出。",
+    "en": "Score and cut the squid and blanch 15 seconds with half the Shaoxing wine."
+   },
+   {
+    "zh": "洋葱、甜椒切块，蒜切片。",
+    "en": "Cut the onion and bell pepper into pieces and slice the garlic."
+   },
+   {
+    "zh": "锅里放食用油，小火炒香甜面酱和豆瓣酱。",
+    "en": "Fry the sweet bean sauce and doubanjiang in the cooking oil on low heat."
+   },
+   {
+    "zh": "下蒜、洋葱、甜椒大火炒 1 分钟。",
+    "en": "Add the garlic, onion and bell pepper and stir-fry 1 minute on high heat."
+   },
+   {
+    "zh": "下鱿鱼，加剩下的料酒和白糖，快速翻匀出锅。",
+    "en": "Add the squid, the remaining wine and the sugar and toss quickly."
+   }
+  ],
+  "idea": {
+   "zh": "酱爆是鲁菜的手法：先把酱小火炒出香味，再大火快炒主料。两种酱都够咸，不需要再放盐；本地红洋葱比白洋葱冲，炒软一点就甜了。",
+   "en": "Jiangbao is a Shandong technique: fry the bean sauces gently, then flash-fry the main ingredient. Both sauces are salty enough, so no salt; sharp red onions turn sweet once softened."
+  }
+ },
+ {
+  "id": "braised-roundscad",
+  "name": {
+   "zh": "红烧巴浪鱼",
+   "en": "Red-braised round scad"
+  },
+  "style": "闽菜",
+  "servings": 3,
+  "time": 30,
+  "level": 2,
+  "main": [
+   {
+    "id": "galunggong",
+    "qty": 600
+   },
+   {
+    "id": "ginger",
+    "qty": 15
+   },
+   {
+    "id": "scallion",
+    "qty": 20
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "shaoxing-wine",
+    "amt": 20
+   },
+   {
+    "id": "light-soy",
+    "amt": 20
+   },
+   {
+    "id": "dark-soy",
+    "amt": 8
+   },
+   {
+    "id": "sugar",
+    "amt": 10
+   },
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 10
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 60
+   }
+  ],
+  "steps": [
+   {
+    "zh": "巴浪鱼去鳞去内脏，洗净后用厨房纸彻底擦干，两面划刀。",
+    "en": "Clean the round scad, pat completely dry and score both sides."
+   },
+   {
+    "zh": "锅烧热放食用油，鱼下锅后别动，中火煎 3 分钟再翻面。",
+    "en": "Heat the cooking oil, add the fish and leave it 3 minutes before turning."
+   },
+   {
+    "zh": "两面金黄后加姜、蒜、葱段炒香。",
+    "en": "When both sides are golden add the ginger, garlic and spring onion."
+   },
+   {
+    "zh": "烹料酒和香醋，加生抽、老抽、白糖和 200 毫升热水。",
+    "en": "Add the Shaoxing wine and Chinkiang vinegar, then the light soy sauce, dark soy sauce, sugar and 200 ml hot water."
+   },
+   {
+    "zh": "中火烧 10 分钟，边烧边淋汤汁，收到汁浓。",
+    "en": "Braise 10 minutes, basting, until the sauce thickens."
+   }
+  ],
+  "idea": {
+   "zh": "Galunggong 就是闽南人熟悉的巴浪鱼，是菲律宾最平价的海鱼。擦干、热锅、不急着翻，是煎鱼不破皮的三个要点；醋能去腥还让鱼骨变软。",
+   "en": "Galunggong is the round scad Fujianese cooks know, and the cheapest sea fish in the Philippines. Dry fish, a hot pan and patience keep the skin intact; vinegar removes fishiness and softens bones."
+  }
+ },
+ {
+  "id": "douchi-bangus",
+  "name": {
+   "zh": "豆豉蒸虱目鱼腩",
+   "en": "Steamed milkfish belly with black beans"
+  },
+  "style": "粤菜",
+  "servings": 3,
+  "time": 25,
+  "level": 1,
+  "main": [
+   {
+    "id": "bangus",
+    "qty": 500
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   },
+   {
+    "id": "scallion",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "douchi",
+    "amt": 20
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "sugar",
+    "amt": 3
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 15
+   }
+  ],
+  "steps": [
+   {
+    "zh": "虱目鱼腩切成 3 厘米宽的块，码在盘里。",
+    "en": "Cut the milkfish belly into 3 cm strips and lay them on a plate."
+   },
+   {
+    "zh": "豆豉稍微冲洗剁碎，和蒜末、姜末、生抽、白糖、一半食用油拌匀。",
+    "en": "Rinse and chop the fermented black beans; mix with minced garlic, ginger, the light soy sauce, sugar and half the cooking oil."
+   },
+   {
+    "zh": "把豆豉酱铺在鱼上，水开后大火蒸 10 分钟。",
+    "en": "Spread the bean mixture over the fish and steam 10 minutes over boiling water."
+   },
+   {
+    "zh": "撒葱花，剩下的食用油烧热浇上。",
+    "en": "Scatter the spring onion and pour over the remaining hot oil."
+   }
+  ],
+  "idea": {
+   "zh": "Bangus 刺多，但鱼腩部分刺少肉肥，超市有现成的 boneless bangus belly。豆豉的咸香很配这种油润的鱼，粤式蒸法比本地的煎炸更清爽。",
+   "en": "Bangus is bony, but the belly is rich and nearly boneless; supermarkets sell it ready to cook. Salty fermented black beans suit the oily fish, and Cantonese steaming is lighter than frying."
+  }
+ },
+ {
+  "id": "boiled-fish",
+  "name": {
+   "zh": "水煮鱼",
+   "en": "Sichuan boiled fish"
+  },
+  "style": "川菜",
+  "servings": 4,
+  "time": 40,
+  "level": 3,
+  "main": [
+   {
+    "id": "tilapia",
+    "qty": 700
+   },
+   {
+    "id": "togue",
+    "qty": 200
+   },
+   {
+    "id": "garlic",
+    "qty": 20
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   },
+   {
+    "id": "scallion",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "doubanjiang",
+    "amt": 30
+   },
+   {
+    "id": "dried-chili",
+    "amt": 20
+   },
+   {
+    "id": "sichuan-pepper",
+    "amt": 8
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 15
+   },
+   {
+    "id": "starch",
+    "amt": 10
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "white-pepper",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 100
+   }
+  ],
+  "steps": [
+   {
+    "zh": "罗非鱼片下两面鱼肉，斜刀片成薄片，鱼骨剁块。",
+    "en": "Fillet the tilapia, slice the fillets thinly and chop the bones."
+   },
+   {
+    "zh": "鱼片加盐、料酒、白胡椒粉和淀粉抓匀腌 10 分钟。",
+    "en": "Marinate the slices with the salt, Shaoxing wine, white pepper and cornstarch for 10 minutes."
+   },
+   {
+    "zh": "绿豆芽焯熟铺在大碗底。",
+    "en": "Blanch the mung bean sprouts and line a large bowl with them."
+   },
+   {
+    "zh": "锅里放 30 毫升食用油，炒香豆瓣酱、姜、蒜，加 1 升水和鱼骨煮 8 分钟。",
+    "en": "Fry the doubanjiang, ginger and garlic in 30 ml of the cooking oil, add 1 L water and the fish bones and boil 8 minutes."
+   },
+   {
+    "zh": "捞出鱼骨放碗里，汤里逐片下鱼片，煮 1 分钟连汤倒进碗。",
+    "en": "Move the bones to the bowl, poach the slices 1 minute and pour everything over the sprouts."
+   },
+   {
+    "zh": "铺上干辣椒、花椒和葱，剩下的食用油烧到冒烟浇上去。",
+    "en": "Top with the dried chili, Sichuan pepper and spring onion and pour over the remaining smoking-hot oil."
+   }
+  ],
+  "idea": {
+   "zh": "国内用草鱼，这里用便宜的罗非鱼，肉质一样细嫩、刺少。淋油那一下是香味来源，干辣椒和花椒都是家里带的，比本地 siling labuyo 香而不冲。",
+   "en": "Cheap tilapia replaces grass carp with the same tender, low-bone flesh. The final splash of hot oil over dried chili and Sichuan pepper from home creates the aroma; local siling labuyo is hotter but less fragrant."
+  }
+ },
+ {
+  "id": "sweet-sour-ribs",
+  "name": {
+   "zh": "糖醋排骨",
+   "en": "Sweet and sour pork ribs"
+  },
+  "style": "苏浙菜",
+  "servings": 3,
+  "time": 50,
+  "level": 2,
+  "main": [
+   {
+    "id": "pork-ribs",
+    "qty": 600
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 40
+   },
+   {
+    "id": "sugar",
+    "amt": 40
+   },
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "dark-soy",
+    "amt": 5
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 15
+   },
+   {
+    "id": "salt",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 30
+   }
+  ],
+  "steps": [
+   {
+    "zh": "排骨剁 3 厘米小段，冷水下锅加姜片和一半料酒焯水，洗净沥干。",
+    "en": "Blanch the pork ribs, cut in 3 cm pieces, from cold water with ginger and half the Shaoxing wine; rinse and drain."
+   },
+   {
+    "zh": "锅里放食用油，把排骨煎到两面焦黄。",
+    "en": "Brown the ribs well in the cooking oil."
+   },
+   {
+    "zh": "加剩下的料酒、生抽、老抽、一半香醋、白糖、盐和没过排骨的热水。",
+    "en": "Add the rest of the wine, the light soy sauce, dark soy sauce, half the Chinkiang vinegar, the sugar, salt and hot water to cover."
+   },
+   {
+    "zh": "小火炖 30 分钟，开大火收汁。",
+    "en": "Simmer 30 minutes, then reduce on high heat."
+   },
+   {
+    "zh": "汁快干时倒入剩下的香醋，翻到排骨裹满亮汁。",
+    "en": "When nearly dry add the remaining vinegar and toss until glazed."
+   }
+  ],
+  "idea": {
+   "zh": "无锡、上海一带的做法，靠香醋和白糖收出亮汁，不用番茄酱。香醋分两次放：先放的炖进肉里，最后放的保留酸香。本地排骨要让摊主锯成小段。",
+   "en": "The Wuxi and Shanghai style uses Chinkiang vinegar and sugar for the glaze, no ketchup. Add vinegar twice: once to braise in, once at the end for aroma. Ask the butcher to saw the ribs small."
+  }
+ },
+ {
+  "id": "corn-rib-soup",
+  "name": {
+   "zh": "玉米排骨汤",
+   "en": "Pork rib and sweet corn soup"
+  },
+  "style": "粤菜",
+  "servings": 4,
+  "time": 90,
+  "level": 1,
+  "main": [
+   {
+    "id": "pork-ribs",
+    "qty": 500
+   },
+   {
+    "id": "corn",
+    "qty": 500
+   },
+   {
+    "id": "carrot",
+    "qty": 150
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 5
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 10
+   },
+   {
+    "id": "white-pepper",
+    "amt": 1
+   }
+  ],
+  "steps": [
+   {
+    "zh": "排骨冷水下锅加料酒焯水，洗净。",
+    "en": "Blanch the pork ribs from cold water with the Shaoxing wine and rinse."
+   },
+   {
+    "zh": "甜玉米切成 3 厘米段，胡萝卜切滚刀块，姜切片。",
+    "en": "Cut the sweet corn into 3 cm rounds, the carrot into chunks and slice the ginger."
+   },
+   {
+    "zh": "排骨、姜片加 2 升水，大火烧开转小火煲 50 分钟。",
+    "en": "Bring the ribs and ginger to a boil in 2 L water and simmer 50 minutes."
+   },
+   {
+    "zh": "下玉米和胡萝卜再煲 30 分钟。",
+    "en": "Add the corn and carrot and simmer 30 minutes more."
+   },
+   {
+    "zh": "出锅前加盐和白胡椒粉。",
+    "en": "Season with the salt and white pepper before serving."
+   }
+  ],
+  "idea": {
+   "zh": "广东人的家常老火汤。要用黄色甜玉米，白色的糯玉米煲不出甜味；盐最后放，排骨才不会紧。天热也可以煲好放冰箱，第二天更入味。",
+   "en": "An everyday Cantonese slow soup. Use yellow sweet corn, not the white glutinous kind, for sweetness. Salt at the end keeps the ribs tender; it tastes even better the next day."
+  }
+ },
+ {
+  "id": "loofah-egg-soup",
+  "name": {
+   "zh": "丝瓜蛋汤",
+   "en": "Sponge gourd and egg soup"
+  },
+  "style": "家常菜",
+  "servings": 3,
+  "time": 15,
+  "level": 1,
+  "main": [
+   {
+    "id": "patola",
+    "qty": 400
+   },
+   {
+    "id": "egg",
+    "qty": 2
+   },
+   {
+    "id": "scallion",
+    "qty": 5
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "chicken-powder",
+    "amt": 2
+   },
+   {
+    "id": "sesame-oil",
+    "amt": 3
+   },
+   {
+    "id": "white-pepper",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 10
+   }
+  ],
+  "steps": [
+   {
+    "zh": "丝瓜刨掉棱角硬皮，切滚刀块；鸡蛋打散。",
+    "en": "Peel the ridges off the sponge gourd and cut into chunks; beat the eggs."
+   },
+   {
+    "zh": "锅里放食用油，下丝瓜炒 1 分钟到变软。",
+    "en": "Stir-fry the gourd in the cooking oil for 1 minute until soft."
+   },
+   {
+    "zh": "加 800 毫升开水煮 3 分钟。",
+    "en": "Add 800 ml boiling water and cook 3 minutes."
+   },
+   {
+    "zh": "转小火，蛋液细细淋入，等 10 秒再推散成蛋花。",
+    "en": "Lower the heat, drizzle in the eggs, wait 10 seconds and stir into ribbons."
+   },
+   {
+    "zh": "加盐、鸡精、白胡椒粉，撒葱花，滴香油出锅。",
+    "en": "Season with the salt, chicken powder and white pepper, add spring onion and a few drops of sesame oil."
+   }
+  ],
+  "idea": {
+   "zh": "Patola 是有棱的丝瓜，只刨掉棱角就好，保留一点绿皮汤色更好看。丝瓜切好要立刻下锅，放久会发黑。十五分钟的快手汤，配任何菜都行。",
+   "en": "Patola only needs its ridges peeled; leaving some green skin keeps the soup pretty. Cook it right after cutting so it does not darken. A fifteen-minute soup that goes with anything."
+  }
+ },
+ {
+  "id": "upo-pork",
+  "name": {
+   "zh": "瓠瓜炒肉片",
+   "en": "Bottle gourd with sliced pork"
+  },
+  "style": "家常菜",
+  "servings": 3,
+  "time": 20,
+  "level": 1,
+  "main": [
+   {
+    "id": "upo",
+    "qty": 500
+   },
+   {
+    "id": "pork-shoulder",
+    "qty": 150
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 10
+   },
+   {
+    "id": "starch",
+    "amt": 5
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "瓠瓜去皮切薄片；前腿肉切片，加生抽、料酒、淀粉抓匀。",
+    "en": "Peel and thinly slice the bottle gourd; slice the pork shoulder and toss with the light soy sauce, Shaoxing wine and cornstarch."
+   },
+   {
+    "zh": "锅里放食用油，滑炒肉片到变白盛出。",
+    "en": "Stir-fry the pork in the cooking oil until white; remove."
+   },
+   {
+    "zh": "炒香蒜片，下瓠瓜炒 2 分钟，瓜片变透明。",
+    "en": "Fry the garlic, then the gourd for 2 minutes until translucent."
+   },
+   {
+    "zh": "倒回肉片，加盐翻匀出锅。",
+    "en": "Return the pork, add the salt and toss."
+   }
+  ],
+  "idea": {
+   "zh": "Upo 就是国内的瓠子、葫芦瓜，本地人用来煮 ginisang upo。它自己会出甜水，所以不放糖、少放水；嫩瓜皮薄，老了要削厚一点。",
+   "en": "Upo is the Chinese hulu gourd that Filipinos sauté as ginisang upo. It releases sweet juice, so no sugar or water is needed; peel older gourds more thickly."
+  }
+ },
+ {
+  "id": "upo-shrimp-soup",
+  "name": {
+   "zh": "瓠瓜鲜虾汤",
+   "en": "Bottle gourd and shrimp soup"
+  },
+  "style": "家常菜",
+  "servings": 3,
+  "time": 20,
+  "level": 1,
+  "main": [
+   {
+    "id": "upo",
+    "qty": 400
+   },
+   {
+    "id": "shrimp",
+    "qty": 150
+   },
+   {
+    "id": "ginger",
+    "qty": 5
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "white-pepper",
+    "amt": 1
+   },
+   {
+    "id": "sesame-oil",
+    "amt": 3
+   }
+  ],
+  "steps": [
+   {
+    "zh": "虾剪去虾须和虾枪，挑出虾线；瓠瓜去皮切条，姜切丝。",
+    "en": "Trim and devein the shrimp; peel the bottle gourd and cut into strips; shred the ginger."
+   },
+   {
+    "zh": "锅里加 800 毫升水和姜丝烧开，下瓠瓜煮 5 分钟。",
+    "en": "Boil 800 ml water with the ginger, add the gourd and cook 5 minutes."
+   },
+   {
+    "zh": "下虾煮 2 分钟到变红。",
+    "en": "Add the shrimp and cook 2 minutes until pink."
+   },
+   {
+    "zh": "加盐和白胡椒粉，滴香油出锅。",
+    "en": "Season with the salt and white pepper and finish with the sesame oil."
+   }
+  ],
+  "idea": {
+   "zh": "整只带壳的虾煮汤，虾壳就是汤底的鲜味来源，比放鸡精更自然。这道汤和菲律宾的 upo 汤很像，只是我们用姜和白胡椒代替了 patis。",
+   "en": "Shell-on shrimp give the broth its sweetness, better than any powder. It resembles Filipino upo soup, with ginger and white pepper instead of fish sauce."
+  }
+ },
+ {
+  "id": "vinegar-sprouts",
+  "name": {
+   "zh": "醋溜绿豆芽",
+   "en": "Vinegar-tossed mung bean sprouts"
+  },
+  "style": "家常菜",
+  "servings": 2,
+  "time": 10,
+  "level": 1,
+  "main": [
+   {
+    "id": "togue",
+    "qty": 400
+   },
+   {
+    "id": "scallion",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 10
+   },
+   {
+    "id": "dried-chili",
+    "amt": 3
+   },
+   {
+    "id": "sichuan-pepper",
+    "amt": 1
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 15
+   }
+  ],
+  "steps": [
+   {
+    "zh": "绿豆芽洗净沥干，有空就掐掉根须；葱切段。",
+    "en": "Wash and drain the mung bean sprouts, pinch off roots if you like; cut the spring onion."
+   },
+   {
+    "zh": "锅烧到冒烟放食用油，炸香花椒和干辣椒。",
+    "en": "Heat the wok until smoking, add the cooking oil and fry the Sichuan pepper and dried chili."
+   },
+   {
+    "zh": "下豆芽大火翻炒 40 秒。",
+    "en": "Add the sprouts and stir-fry 40 seconds on high heat."
+   },
+   {
+    "zh": "沿锅边淋香醋，加盐和葱段，翻匀立刻出锅。",
+    "en": "Splash the Chinkiang vinegar around the edge, add the salt and spring onion, toss and serve at once."
+   }
+  ],
+  "idea": {
+   "zh": "Togue 一包十几比索，是最省钱的炒菜。火要大、时间要短，一出水就软塌了；醋淋在锅边激出香味，豆芽也更脆。",
+   "en": "A bag of togue costs very little. High heat and under a minute keep it crisp; vinegar on the hot wok edge adds aroma and keeps the sprouts snappy."
+  }
+ },
+ {
+  "id": "chili-oil-radish",
+  "name": {
+   "zh": "红油萝卜丝",
+   "en": "Shredded radish in chili oil"
+  },
+  "style": "川菜",
+  "servings": 3,
+  "time": 25,
+  "level": 1,
+  "main": [
+   {
+    "id": "labanos",
+    "qty": 400
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 15
+   },
+   {
+    "id": "sugar",
+    "amt": 8
+   },
+   {
+    "id": "chili-oil",
+    "amt": 10
+   },
+   {
+    "id": "sesame-oil",
+    "amt": 3
+   }
+  ],
+  "steps": [
+   {
+    "zh": "白萝卜去皮切细丝，加盐抓匀腌 15 分钟。",
+    "en": "Peel and finely shred the white radish, toss with the salt and rest 15 minutes."
+   },
+   {
+    "zh": "挤干萝卜丝的水分，倒掉腌出的水。",
+    "en": "Squeeze out and discard the water."
+   },
+   {
+    "zh": "蒜切末，和香醋、白糖、红油、香油调匀。",
+    "en": "Mix the minced garlic with the Chinkiang vinegar, sugar, chili oil and sesame oil."
+   },
+   {
+    "zh": "把调料汁拌进萝卜丝，冷藏 10 分钟更入味。",
+    "en": "Toss the dressing through the radish and chill 10 minutes."
+   }
+  ],
+  "idea": {
+   "zh": "本地 labanos 带点辣，用盐腌出水正好去掉辛辣和一部分盐分，留下脆甜。凉菜下饭也下酒，冰箱里能放两天。",
+   "en": "Salting local labanos draws out its sharpness and much of the salt, leaving it crisp and sweet. A cold side that keeps two days in the fridge."
+  }
+ },
+ {
+  "id": "squash-ribs",
+  "name": {
+   "zh": "豉汁南瓜蒸排骨",
+   "en": "Steamed ribs with squash and black beans"
+  },
+  "style": "粤菜",
+  "servings": 3,
+  "time": 45,
+  "level": 2,
+  "main": [
+   {
+    "id": "squash",
+    "qty": 400
+   },
+   {
+    "id": "pork-ribs",
+    "qty": 300
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "douchi",
+    "amt": 15
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "oyster-sauce",
+    "amt": 10
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 10
+   },
+   {
+    "id": "starch",
+    "amt": 8
+   },
+   {
+    "id": "sugar",
+    "amt": 3
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 10
+   }
+  ],
+  "steps": [
+   {
+    "zh": "排骨剁小段，用清水泡 15 分钟去血水，沥干。",
+    "en": "Soak the small-cut pork ribs 15 minutes to remove blood and drain."
+   },
+   {
+    "zh": "豆豉剁碎，和蒜末、生抽、蚝油、料酒、白糖、淀粉、食用油一起拌进排骨，腌 20 分钟。",
+    "en": "Chop the fermented black beans and mix with minced garlic, the light soy sauce, oyster sauce, Shaoxing wine, sugar, cornstarch and cooking oil; marinate the ribs 20 minutes."
+   },
+   {
+    "zh": "南瓜去皮切 1.5 厘米厚片，铺在盘底。",
+    "en": "Peel the squash, cut into 1.5 cm slices and line the plate."
+   },
+   {
+    "zh": "排骨铺在南瓜上，水开后大火蒸 25 分钟。",
+    "en": "Lay the ribs on top and steam over boiling water for 25 minutes."
+   }
+  ],
+  "idea": {
+   "zh": "粤式茶楼的豉汁蒸排骨，底下垫本地 kalabasa：南瓜吸了排骨汁又粉又甜，一盘有肉有菜。排骨泡掉血水、淀粉锁汁，蒸出来才嫩。",
+   "en": "Dim sum black bean ribs steamed over local kalabasa, which soaks up the juices and turns sweet. Soaking out the blood and coating with starch keeps the ribs tender."
+  }
+ },
+ {
+  "id": "chayote-pork",
+  "name": {
+   "zh": "佛手瓜炒肉丝",
+   "en": "Chayote with shredded pork"
+  },
+  "style": "家常菜",
+  "servings": 3,
+  "time": 20,
+  "level": 1,
+  "main": [
+   {
+    "id": "chayote",
+    "qty": 400
+   },
+   {
+    "id": "pork-shoulder",
+    "qty": 150
+   },
+   {
+    "id": "carrot",
+    "qty": 50
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 10
+   },
+   {
+    "id": "starch",
+    "amt": 5
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "佛手瓜戴手套削皮去核切丝，胡萝卜切丝。",
+    "en": "Wearing gloves, peel and core the chayote and shred it with the carrot."
+   },
+   {
+    "zh": "前腿肉切丝，加生抽、料酒、淀粉抓匀。",
+    "en": "Shred the pork shoulder and toss with the light soy sauce, Shaoxing wine and cornstarch."
+   },
+   {
+    "zh": "锅里放食用油，滑炒肉丝到变色盛出。",
+    "en": "Stir-fry the pork in the cooking oil until it changes color; remove."
+   },
+   {
+    "zh": "炒香蒜末，下佛手瓜和胡萝卜大火炒 2 分钟，倒回肉丝，加盐出锅。",
+    "en": "Fry the garlic, add the chayote and carrot for 2 minutes on high heat, return the pork and add the salt."
+   }
+  ],
+  "idea": {
+   "zh": "Sayote 是菜场最便宜的瓜之一，口感像脆一点的西葫芦。削皮会出黏液，戴手套或手上抹油；切丝快炒保持脆，比本地炖汤的做法更下饭。",
+   "en": "Sayote is one of the cheapest market vegetables, like a crisper zucchini. Its sap is sticky, so wear gloves. Shredded and flash-fried, it is crunchier and more rice-friendly than in local soups."
+  }
+ },
+ {
+  "id": "dapanji",
+  "name": {
+   "zh": "大盘鸡",
+   "en": "Xinjiang big plate chicken"
+  },
+  "style": "西北菜",
+  "servings": 4,
+  "time": 60,
+  "level": 2,
+  "main": [
+   {
+    "id": "chicken",
+    "qty": 800
+   },
+   {
+    "id": "potato",
+    "qty": 400
+   },
+   {
+    "id": "bell-pepper",
+    "qty": 150
+   },
+   {
+    "id": "onion",
+    "qty": 100
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   },
+   {
+    "id": "ginger",
+    "qty": 15
+   },
+   {
+    "id": "scallion",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "doubanjiang",
+    "amt": 25
+   },
+   {
+    "id": "dried-chili",
+    "amt": 10
+   },
+   {
+    "id": "sichuan-pepper",
+    "amt": 5
+   },
+   {
+    "id": "star-anise",
+    "amt": 2
+   },
+   {
+    "id": "cassia",
+    "amt": 3
+   },
+   {
+    "id": "bay-leaf",
+    "amt": 2
+   },
+   {
+    "id": "light-soy",
+    "amt": 20
+   },
+   {
+    "id": "dark-soy",
+    "amt": 10
+   },
+   {
+    "id": "rock-sugar",
+    "amt": 15
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 20
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 40
+   }
+  ],
+  "steps": [
+   {
+    "zh": "整鸡剁成大块，冷水下锅焯水洗净。",
+    "en": "Chop the whole chicken into large pieces, blanch and rinse."
+   },
+   {
+    "zh": "土豆切大块，甜椒、洋葱切块，姜蒜切片，葱切段。",
+    "en": "Cut the potato into big chunks, the bell pepper and onion into pieces, slice the ginger and garlic and cut the spring onion."
+   },
+   {
+    "zh": "锅里放食用油炒化冰糖，下鸡块翻炒上色。",
+    "en": "Melt the rock sugar in the cooking oil and brown the chicken."
+   },
+   {
+    "zh": "加豆瓣酱、干辣椒、花椒、八角、桂皮、香叶和姜蒜炒香。",
+    "en": "Add the doubanjiang, dried chili, Sichuan pepper, star anise, cassia bark, bay leaf, ginger and garlic and fry."
+   },
+   {
+    "zh": "烹料酒，加生抽、老抽和 800 毫升热水，炖 20 分钟。",
+    "en": "Add the Shaoxing wine, light soy sauce, dark soy sauce and 800 ml hot water; braise 20 minutes."
+   },
+   {
+    "zh": "下土豆再炖 15 分钟，加洋葱、甜椒、葱和盐，收汁到浓稠。",
+    "en": "Add the potato for 15 minutes, then the onion, bell pepper, spring onion and salt, and reduce until thick."
+   }
+  ],
+  "idea": {
+   "zh": "新疆大盘鸡用一整只鸡，本地整鸡便宜，刚好一锅。香料全靠家里带的八角、桂皮、花椒和干辣椒；剩下的汤汁拌面或拌饭都香。",
+   "en": "Big plate chicken uses a whole bird, and local whole chickens are cheap. The spices all come from your pantry; leftover sauce is wonderful over noodles or rice."
+  }
+ },
+ {
+  "id": "white-cut-chicken",
+  "name": {
+   "zh": "白切鸡",
+   "en": "White-cut chicken with ginger-scallion oil"
+  },
+  "style": "粤菜",
+  "servings": 4,
+  "time": 60,
+  "level": 2,
+  "main": [
+   {
+    "id": "chicken",
+    "qty": 1000
+   },
+   {
+    "id": "ginger",
+    "qty": 30
+   },
+   {
+    "id": "scallion",
+    "qty": 30
+   }
+  ],
+  "season": [
+   {
+    "id": "shaoxing-wine",
+    "amt": 20
+   },
+   {
+    "id": "salt",
+    "amt": 6
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 40
+   }
+  ],
+  "steps": [
+   {
+    "zh": "整鸡洗净，锅里烧一大锅水，放姜片、葱段和料酒。",
+    "en": "Rinse the whole chicken; bring a large pot of water to a boil with ginger slices, spring onion and the Shaoxing wine."
+   },
+   {
+    "zh": "提着鸡脖子把鸡浸入沸水再提起，重复三次让鸡皮收紧。",
+    "en": "Dip the chicken into the boiling water and lift it out three times to tighten the skin."
+   },
+   {
+    "zh": "整只放入，水再开后转最小火，盖盖浸 25 分钟。",
+    "en": "Submerge it, return to a boil, turn to the lowest heat, cover and poach 25 minutes."
+   },
+   {
+    "zh": "捞出立刻泡冰水 10 分钟，皮才会爽脆。",
+    "en": "Plunge into ice water for 10 minutes for springy skin."
+   },
+   {
+    "zh": "姜和葱剁成蓉，加盐，食用油烧到冒烟浇上做蘸料；鸡斩件装盘。",
+    "en": "Mince more ginger and spring onion with the salt, pour over smoking-hot cooking oil for the dip, and chop the chicken."
+   }
+  ],
+  "idea": {
+   "zh": "本地肉鸡一只 1 公斤左右，浸 25 分钟刚好熟。白切鸡靠的是鸡本身和姜葱蘸料，不需要什么难买的调料，是在菲律宾最容易做出家乡味的粤菜之一。",
+   "en": "A local broiler of about 1 kg cooks perfectly in 25 minutes. White-cut chicken relies on the bird and the ginger-scallion dip, so it is one of the easiest Cantonese tastes of home to make here."
+  }
+ },
+ {
+  "id": "three-cup-chicken",
+  "name": {
+   "zh": "三杯鸡",
+   "en": "Three-cup chicken"
+  },
+  "style": "闽菜",
+  "servings": 3,
+  "time": 35,
+  "level": 2,
+  "main": [
+   {
+    "id": "chicken",
+    "qty": 600
+   },
+   {
+    "id": "garlic",
+    "qty": 30
+   },
+   {
+    "id": "ginger",
+    "qty": 30
+   }
+  ],
+  "season": [
+   {
+    "id": "sesame-oil",
+    "amt": 30
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 45
+   },
+   {
+    "id": "light-soy",
+    "amt": 30
+   },
+   {
+    "id": "rock-sugar",
+    "amt": 15
+   }
+  ],
+  "steps": [
+   {
+    "zh": "整鸡取一半剁成小块，擦干。",
+    "en": "Chop half the whole chicken into small pieces and pat dry."
+   },
+   {
+    "zh": "砂锅或铁锅放香油，小火把姜片和整瓣蒜煸到焦黄。",
+    "en": "Fry the ginger slices and whole garlic cloves in the sesame oil on low heat until golden."
+   },
+   {
+    "zh": "下鸡块中火煎到表面金黄。",
+    "en": "Add the chicken and brown it."
+   },
+   {
+    "zh": "加冰糖、生抽和料酒，盖盖小火焖 15 分钟。",
+    "en": "Add the rock sugar, light soy sauce and Shaoxing wine, cover and braise 15 minutes."
+   },
+   {
+    "zh": "开盖大火收汁，到汤汁黏稠裹住鸡块。",
+    "en": "Uncover and reduce on high heat until the sauce coats the chicken."
+   }
+  ],
+  "idea": {
+   "zh": "三杯指香油、米酒、酱油各一杯，是闽台菜。国内常放九层塔，菲律宾菜场的 balanoy（罗勒）可以最后撒一把，没有也不影响；关键是冰糖和料酒。",
+   "en": "Three cups means sesame oil, rice wine and soy sauce, a Fujian-Taiwanese classic. Local balanoy basil can stand in for Thai basil at the end if you have it; the rock sugar and wine matter most."
+  }
+ },
+ {
+  "id": "tomato-egg-soup",
+  "name": {
+   "zh": "番茄蛋汤",
+   "en": "Tomato egg drop soup"
+  },
+  "style": "家常菜",
+  "servings": 3,
+  "time": 15,
+  "level": 1,
+  "main": [
+   {
+    "id": "tomato",
+    "qty": 250
+   },
+   {
+    "id": "egg",
+    "qty": 2
+   },
+   {
+    "id": "scallion",
+    "qty": 5
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "starch",
+    "amt": 5
+   },
+   {
+    "id": "sesame-oil",
+    "amt": 3
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 10
+   }
+  ],
+  "steps": [
+   {
+    "zh": "番茄去皮切小块，鸡蛋打散，葱切葱花。",
+    "en": "Peel and dice the tomato, beat the eggs and chop the spring onion."
+   },
+   {
+    "zh": "锅里放食用油，把番茄炒出红汤。",
+    "en": "Fry the tomato in the cooking oil until it collapses into a red sauce."
+   },
+   {
+    "zh": "加 800 毫升开水煮 3 分钟，加盐，淀粉调水勾薄芡。",
+    "en": "Add 800 ml boiling water, cook 3 minutes, add the salt and thicken lightly with the cornstarch slurry."
+   },
+   {
+    "zh": "关小火淋入蛋液，撒葱花，滴香油。",
+    "en": "Lower the heat, drizzle in the eggs, add spring onion and sesame oil."
+   }
+  ],
+  "idea": {
+   "zh": "先把番茄炒出汁再加水，汤才红才浓；本地番茄酸，可以多放一个。薄芡让蛋花浮起来，是国内食堂那个味道。",
+   "en": "Cook the tomato down before adding water for a red, rich broth; use an extra local tomato because they are small. A light starch slurry keeps the egg ribbons floating."
+  }
+ },
+ {
+  "id": "steamed-egg",
+  "name": {
+   "zh": "鸡蛋羹",
+   "en": "Silky steamed egg custard"
+  },
+  "style": "家常菜",
+  "servings": 2,
+  "time": 20,
+  "level": 1,
+  "main": [
+   {
+    "id": "egg",
+    "qty": 3
+   },
+   {
+    "id": "scallion",
+    "qty": 5
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 1.5
+   },
+   {
+    "id": "light-soy",
+    "amt": 5
+   },
+   {
+    "id": "sesame-oil",
+    "amt": 3
+   }
+  ],
+  "steps": [
+   {
+    "zh": "鸡蛋打散，加盐，再加 1.5 倍蛋液体积的温水搅匀。",
+    "en": "Beat the eggs with the salt and 1.5 times their volume of warm water."
+   },
+   {
+    "zh": "用筛子过滤掉泡沫，碗口盖保鲜膜扎几个孔。",
+    "en": "Strain out the foam and cover the bowl with pierced cling film."
+   },
+   {
+    "zh": "水开后中小火蒸 10 分钟，关火焖 2 分钟。",
+    "en": "Steam over medium-low heat for 10 minutes and rest 2 minutes."
+   },
+   {
+    "zh": "淋生抽和香油，撒葱花。",
+    "en": "Finish with the light soy sauce, sesame oil and spring onion."
+   }
+  ],
+  "idea": {
+   "zh": "菲律宾鸡蛋 Medium 号和国内普通鸡蛋差不多大，按 1:1.5 加水就不会错。过滤和盖保鲜膜是蒸出镜面没有蜂窝的关键，给孩子或胃口不好时吃。",
+   "en": "A medium Philippine egg matches a regular Chinese egg, so the 1 to 1.5 water ratio works. Straining and covering give a smooth mirror surface; good for kids or an upset stomach."
+  }
+ },
+ {
+  "id": "lu-rou",
+  "name": {
+   "zh": "闽台卤肉",
+   "en": "Fujian-Taiwanese braised minced pork"
+  },
+  "style": "闽菜",
+  "servings": 4,
+  "time": 80,
+  "level": 2,
+  "main": [
+   {
+    "id": "pork-belly",
+    "qty": 500
+   },
+   {
+    "id": "egg",
+    "qty": 4
+   },
+   {
+    "id": "garlic",
+    "qty": 20
+   },
+   {
+    "id": "onion",
+    "qty": 50
+   }
+  ],
+  "season": [
+   {
+    "id": "dark-soy",
+    "amt": 15
+   },
+   {
+    "id": "light-soy",
+    "amt": 20
+   },
+   {
+    "id": "rock-sugar",
+    "amt": 20
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 20
+   },
+   {
+    "id": "five-spice",
+    "amt": 2
+   },
+   {
+    "id": "star-anise",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 15
+   }
+  ],
+  "steps": [
+   {
+    "zh": "鸡蛋煮 8 分钟剥壳；五花肉切成小指粗的丁。",
+    "en": "Hard-boil the eggs for 8 minutes and peel; dice the pork belly into small cubes."
+   },
+   {
+    "zh": "锅里放食用油，小火把洋葱碎炸到金黄酥脆，捞出做油葱酥。",
+    "en": "Fry the chopped onion slowly in the cooking oil until crisp and golden for fried shallots; remove."
+   },
+   {
+    "zh": "用这锅油煸五花肉丁到出油，加蒜末和冰糖炒到上色。",
+    "en": "Render the pork in that oil, add minced garlic and the rock sugar and cook until colored."
+   },
+   {
+    "zh": "加料酒、生抽、老抽、五香粉、八角、油葱酥和没过肉的热水，放入鸡蛋。",
+    "en": "Add the Shaoxing wine, light soy sauce, dark soy sauce, five-spice powder, star anise, the fried onion and hot water to cover, then the eggs."
+   },
+   {
+    "zh": "小火炖 50 分钟到汤汁浓稠，浇在米饭上。",
+    "en": "Simmer 50 minutes until thick and spoon over rice."
+   }
+  ],
+  "idea": {
+   "zh": "卤肉饭的灵魂是油葱酥，台湾用红葱头，菲律宾的红洋葱小而冲，切碎慢炸效果很接近。五花肉切丁不绞，才有咬劲；卤蛋一起炖，一锅出两样。",
+   "en": "Fried shallots are the soul of lu rou; small, sharp Philippine red onions fried slowly come very close. Dice rather than grind the pork for bite, and braise eggs in the same pot."
+  }
+ },
+ {
+  "id": "yuxiang-pork",
+  "name": {
+   "zh": "鱼香肉丝",
+   "en": "Fish-fragrant shredded pork"
+  },
+  "style": "川菜",
+  "servings": 2,
+  "time": 25,
+  "level": 2,
+  "main": [
+   {
+    "id": "pork-shoulder",
+    "qty": 250
+   },
+   {
+    "id": "carrot",
+    "qty": 80
+   },
+   {
+    "id": "bell-pepper",
+    "qty": 80
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   },
+   {
+    "id": "scallion",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "doubanjiang",
+    "amt": 15
+   },
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 15
+   },
+   {
+    "id": "sugar",
+    "amt": 15
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 10
+   },
+   {
+    "id": "starch",
+    "amt": 10
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 30
+   }
+  ],
+  "steps": [
+   {
+    "zh": "前腿肉切丝，加料酒和一半淀粉抓匀；胡萝卜、甜椒切丝。",
+    "en": "Shred the pork shoulder and toss with the Shaoxing wine and half the cornstarch; shred the carrot and bell pepper."
+   },
+   {
+    "zh": "香醋、白糖、生抽、剩下的淀粉加 40 毫升水调成鱼香汁。",
+    "en": "Mix the Chinkiang vinegar, sugar, light soy sauce and the rest of the starch with 40 ml water."
+   },
+   {
+    "zh": "锅里放食用油滑炒肉丝盛出。",
+    "en": "Stir-fry the pork in the cooking oil and remove."
+   },
+   {
+    "zh": "炒香豆瓣酱、姜蒜末，下胡萝卜和甜椒炒 1 分钟。",
+    "en": "Fry the doubanjiang, ginger and garlic, then the carrot and bell pepper for 1 minute."
+   },
+   {
+    "zh": "倒回肉丝和鱼香汁，大火翻匀，撒葱花。",
+    "en": "Return the pork with the sauce, toss on high heat and add spring onion."
+   }
+  ],
+  "idea": {
+   "zh": "国内配木耳和笋丝，菲律宾不好买，用胡萝卜和甜椒代替，颜色和脆度都够。鱼香汁糖醋比例 1:1，按家里口味微调。",
+   "en": "Wood ear and bamboo shoots are hard to find, so carrot and bell pepper replace them for color and crunch. Keep sugar and vinegar about one to one and adjust to taste."
+  }
+ },
+ {
+  "id": "jingjiang-pork",
+  "name": {
+   "zh": "京酱肉丝",
+   "en": "Peking shredded pork in sweet bean sauce"
+  },
+  "style": "鲁菜",
+  "servings": 2,
+  "time": 20,
+  "level": 2,
+  "main": [
+   {
+    "id": "pork-shoulder",
+    "qty": 300
+   },
+   {
+    "id": "scallion",
+    "qty": 80
+   }
+  ],
+  "season": [
+   {
+    "id": "sweet-bean-sauce",
+    "amt": 30
+   },
+   {
+    "id": "sugar",
+    "amt": 8
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 10
+   },
+   {
+    "id": "light-soy",
+    "amt": 5
+   },
+   {
+    "id": "starch",
+    "amt": 6
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 25
+   }
+  ],
+  "steps": [
+   {
+    "zh": "前腿肉切丝，加料酒、生抽、淀粉抓匀腌 10 分钟。",
+    "en": "Shred the pork shoulder and marinate with the Shaoxing wine, light soy sauce and cornstarch for 10 minutes."
+   },
+   {
+    "zh": "葱切细丝铺在盘底。",
+    "en": "Finely shred the spring onion and spread it on the plate."
+   },
+   {
+    "zh": "锅里放食用油滑炒肉丝到变白盛出。",
+    "en": "Stir-fry the pork in the cooking oil until white; remove."
+   },
+   {
+    "zh": "留底油小火炒甜面酱和白糖，加 30 毫升水炒到冒泡发亮。",
+    "en": "Fry the sweet bean sauce and sugar gently with 30 ml water until glossy."
+   },
+   {
+    "zh": "倒回肉丝裹匀酱汁，盛在葱丝上。",
+    "en": "Return the pork, coat with sauce and pile it on the onion."
+   }
+  ],
+  "idea": {
+   "zh": "北京用大葱白，本地小香葱细，就多放一倍、只用葱白和浅绿部分。甜面酱是灵魂，菲律宾几乎买不到，家里带的一定留给这道菜。可以用生菜叶包着吃。",
+   "en": "Beijing uses thick leeks; local spring onions are thin, so double them and use the white parts. Sweet bean sauce is nearly impossible to buy here. Try wrapping it in lettuce leaves."
+  }
+ },
+ {
+  "id": "hot-sour-soup",
+  "name": {
+   "zh": "酸辣汤",
+   "en": "Hot and sour soup"
+  },
+  "style": "家常菜",
+  "servings": 4,
+  "time": 20,
+  "level": 1,
+  "main": [
+   {
+    "id": "tokwa",
+    "qty": 150
+   },
+   {
+    "id": "egg",
+    "qty": 1
+   },
+   {
+    "id": "carrot",
+    "qty": 50
+   },
+   {
+    "id": "ground-pork",
+    "qty": 50
+   }
+  ],
+  "season": [
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 30
+   },
+   {
+    "id": "white-pepper",
+    "amt": 3
+   },
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "dark-soy",
+    "amt": 5
+   },
+   {
+    "id": "starch",
+    "amt": 20
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "sesame-oil",
+    "amt": 5
+   },
+   {
+    "id": "chili-oil",
+    "amt": 5
+   }
+  ],
+  "steps": [
+   {
+    "zh": "豆腐、胡萝卜切细丝；鸡蛋打散。",
+    "en": "Cut the tofu and carrot into thin strips and beat the egg."
+   },
+   {
+    "zh": "1 升水烧开，下肉末划散，再下豆腐丝和胡萝卜丝煮 3 分钟。",
+    "en": "Bring 1 L water to a boil, add the ground pork, then the tofu and carrot for 3 minutes."
+   },
+   {
+    "zh": "加生抽、老抽、盐，淀粉加水调匀勾芡。",
+    "en": "Add the light soy sauce, dark soy sauce and salt, then thicken with the cornstarch slurry."
+   },
+   {
+    "zh": "淋入蛋液成蛋花，关火。",
+    "en": "Drizzle in the egg and turn off the heat."
+   },
+   {
+    "zh": "关火后再加香醋和白胡椒粉，最后淋香油和红油。",
+    "en": "Off the heat stir in the Chinkiang vinegar and white pepper, then the sesame oil and chili oil."
+   }
+  ],
+  "idea": {
+   "zh": "酸辣汤的酸来自香醋、辣来自白胡椒，两样都要关火后放，煮久就跑味了。国内还放木耳和笋，这里用胡萝卜和 tokwa 也很满足。",
+   "en": "Sourness comes from Chinkiang vinegar and heat from white pepper; add both off the heat or they fade. Carrot and tokwa replace the wood ear and bamboo shoots."
+  }
+ },
+ {
+  "id": "hunan-pork",
+  "name": {
+   "zh": "辣椒炒肉",
+   "en": "Hunan pork with green chili"
+  },
+  "style": "湘菜",
+  "servings": 2,
+  "time": 20,
+  "level": 2,
+  "main": [
+   {
+    "id": "pork-belly",
+    "qty": 300
+   },
+   {
+    "id": "green-chili",
+    "qty": 200
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "douchi",
+    "amt": 10
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "dark-soy",
+    "amt": 3
+   },
+   {
+    "id": "salt",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "五花肉肥瘦分开切薄片；尖椒斜切圈，蒜切片。",
+    "en": "Slice the pork belly, separating fat and lean; slice the long green chili and garlic."
+   },
+   {
+    "zh": "锅不放油干煸尖椒到起皱，加一半盐盛出。",
+    "en": "Dry-fry the chili until wrinkled, add half the salt and remove."
+   },
+   {
+    "zh": "放少许食用油，先煸肥肉出油，再下瘦肉炒到微焦。",
+    "en": "Add a little cooking oil, render the fat slices, then brown the lean slices."
+   },
+   {
+    "zh": "下豆豉和蒜片炒香，加生抽和老抽。",
+    "en": "Add the fermented black beans and garlic, then the light soy sauce and dark soy sauce."
+   },
+   {
+    "zh": "倒回尖椒，加剩下的盐大火翻炒 30 秒出锅。",
+    "en": "Return the chili with the remaining salt and toss 30 seconds on high heat."
+   }
+  ],
+  "idea": {
+   "zh": "湖南人最想念的小炒肉。Siling haba 的辣度比湖南螺丝椒温和，怕辣的正好；能吃辣的再加两根 siling labuyo。辣椒先干煸，香味和锅气才出得来。",
+   "en": "The stir-fry Hunan people miss most. Siling haba is milder than Hunan peppers; add a couple of siling labuyo for more heat. Dry-frying the chilies first brings out the smoky aroma."
+  }
+ },
+ {
+  "id": "scallion-tofu",
+  "name": {
+   "zh": "葱烧豆腐",
+   "en": "Scallion-braised tofu"
+  },
+  "style": "鲁菜",
+  "servings": 3,
+  "time": 25,
+  "level": 1,
+  "main": [
+   {
+    "id": "tokwa",
+    "qty": 400
+   },
+   {
+    "id": "scallion",
+    "qty": 60
+   }
+  ],
+  "season": [
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "dark-soy",
+    "amt": 5
+   },
+   {
+    "id": "oyster-sauce",
+    "amt": 10
+   },
+   {
+    "id": "sugar",
+    "amt": 5
+   },
+   {
+    "id": "starch",
+    "amt": 5
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 30
+   }
+  ],
+  "steps": [
+   {
+    "zh": "豆腐切 1 厘米厚片，用厨房纸吸干；葱切段，葱白葱叶分开。",
+    "en": "Slice the tofu 1 cm thick and pat dry; cut the spring onion, separating whites and greens."
+   },
+   {
+    "zh": "锅里放食用油，把豆腐煎到两面金黄盛出。",
+    "en": "Pan-fry the tofu in the cooking oil until golden on both sides; remove."
+   },
+   {
+    "zh": "留底油小火煸葱白到焦黄出香。",
+    "en": "Fry the white parts of the onion slowly until browned."
+   },
+   {
+    "zh": "加生抽、老抽、蚝油、白糖和 150 毫升水，放回豆腐小火烧 8 分钟。",
+    "en": "Add the light soy sauce, dark soy sauce, oyster sauce, sugar and 150 ml water; braise the tofu 8 minutes."
+   },
+   {
+    "zh": "淀粉调水勾芡，撒葱叶出锅。",
+    "en": "Thicken with the cornstarch slurry and add the green parts."
+   }
+  ],
+  "idea": {
+   "zh": "鲁菜葱烧的关键是把葱煸出焦香。Tokwa 是老豆腐，煎过不容易碎，正适合葱烧；本地葱细，所以用量给得多。",
+   "en": "Shandong scallion braising depends on frying the onion until browned and fragrant. Firm tokwa holds together after frying; local onions are thin, so use plenty."
+  }
+ },
+ {
+  "id": "homestyle-tofu",
+  "name": {
+   "zh": "家常豆腐",
+   "en": "Home-style tofu"
+  },
+  "style": "川菜",
+  "servings": 3,
+  "time": 25,
+  "level": 2,
+  "main": [
+   {
+    "id": "tokwa",
+    "qty": 400
+   },
+   {
+    "id": "pork-belly",
+    "qty": 100
+   },
+   {
+    "id": "green-chili",
+    "qty": 50
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "doubanjiang",
+    "amt": 15
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "sugar",
+    "amt": 3
+   },
+   {
+    "id": "starch",
+    "amt": 5
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 40
+   }
+  ],
+  "steps": [
+   {
+    "zh": "豆腐切三角厚片，用食用油煎到两面金黄盛出。",
+    "en": "Cut the tofu into thick triangles and fry in the cooking oil until golden; remove."
+   },
+   {
+    "zh": "五花肉切薄片，尖椒切块，蒜切片。",
+    "en": "Slice the pork belly, cut the long green chili and slice the garlic."
+   },
+   {
+    "zh": "煸五花肉出油，下豆瓣酱和蒜炒出红油。",
+    "en": "Render the pork, then fry the doubanjiang and garlic until red."
+   },
+   {
+    "zh": "放回豆腐，加生抽、白糖和 120 毫升水烧 5 分钟。",
+    "en": "Return the tofu with the light soy sauce, sugar and 120 ml water and braise 5 minutes."
+   },
+   {
+    "zh": "下尖椒，淀粉调水勾芡翻匀出锅。",
+    "en": "Add the chili, thicken with the cornstarch slurry and toss."
+   }
+  ],
+  "idea": {
+   "zh": "川菜馆的家常豆腐要先煎后烧，tokwa 本来就硬，煎完外皮起壳更吸汁。豆瓣酱提供咸香，所以不需要再放盐。",
+   "en": "Restaurant home-style tofu is fried, then braised; firm tokwa forms a skin that drinks up the sauce. Doubanjiang supplies the salt, so none is added."
+  }
+ },
+ {
+  "id": "braised-prawns",
+  "name": {
+   "zh": "油焖大虾",
+   "en": "Oil-braised prawns"
+  },
+  "style": "鲁菜",
+  "servings": 3,
+  "time": 25,
+  "level": 2,
+  "main": [
+   {
+    "id": "shrimp",
+    "qty": 500
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   },
+   {
+    "id": "scallion",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "sugar",
+    "amt": 15
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 15
+   },
+   {
+    "id": "light-soy",
+    "amt": 10
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 40
+   }
+  ],
+  "steps": [
+   {
+    "zh": "虾剪去虾须、虾枪，从背部剪开挑出虾线，保留虾头。",
+    "en": "Trim the shrimp, cut along the back to remove the vein and keep the heads."
+   },
+   {
+    "zh": "锅里放食用油，下姜片和葱段炸香捞出。",
+    "en": "Fry the ginger and spring onion in the cooking oil and remove."
+   },
+   {
+    "zh": "下虾中火煎，用铲子压虾头，压出红色虾油。",
+    "en": "Fry the shrimp, pressing the heads to release red shrimp oil."
+   },
+   {
+    "zh": "烹料酒，加生抽、白糖、盐和 80 毫升水，盖盖焖 3 分钟。",
+    "en": "Add the Shaoxing wine, light soy sauce, sugar, salt and 80 ml water; cover and braise 3 minutes."
+   },
+   {
+    "zh": "开盖大火收汁，到汤汁红亮。",
+    "en": "Uncover and reduce until glossy red."
+   }
+  ],
+  "idea": {
+   "zh": "油焖大虾的红和香都来自虾头里的虾黄，所以一定要买带头的整虾、并且用铲子压出来。菲律宾的海虾新鲜便宜，比国内做起来还划算。",
+   "en": "The red color and flavor come from the shrimp heads, so buy whole shrimp and press the heads. Philippine sea shrimp are fresh and affordable, cheaper than back home."
+  }
+ },
+ {
+  "id": "blanched-shrimp",
+  "name": {
+   "zh": "白灼虾",
+   "en": "Cantonese poached shrimp"
+  },
+  "style": "粤菜",
+  "servings": 3,
+  "time": 15,
+  "level": 1,
+  "main": [
+   {
+    "id": "shrimp",
+    "qty": 500
+   },
+   {
+    "id": "ginger",
+    "qty": 15
+   },
+   {
+    "id": "scallion",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "shaoxing-wine",
+    "amt": 15
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "fish-soy",
+    "amt": 20
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 10
+   }
+  ],
+  "steps": [
+   {
+    "zh": "虾洗净剪去虾须；姜一半切片、一半切丝，葱切段和葱丝。",
+    "en": "Rinse and trim the shrimp; slice half the ginger and shred the rest; cut the spring onion."
+   },
+   {
+    "zh": "锅里加 1.5 升水、姜片、葱段、料酒和盐烧开。",
+    "en": "Boil 1.5 L water with the ginger slices, spring onion, Shaoxing wine and salt."
+   },
+   {
+    "zh": "下虾，水再开后煮 1 分钟，虾身弯曲变红就捞出。",
+    "en": "Add the shrimp and cook 1 minute after the water returns to a boil, until pink and curled."
+   },
+   {
+    "zh": "蒸鱼豉油倒在小碟里放上姜丝葱丝，食用油烧热浇上做蘸料。",
+    "en": "Put the steamed fish soy sauce in a dish with shredded ginger and onion and pour hot cooking oil over it as a dip."
+   }
+  ],
+  "idea": {
+   "zh": "新鲜的虾最适合白灼，吃的是原味。菲律宾海边城市的虾常常是当天捕的，挑头不发黑、壳硬的就行；蘸料用家里的蒸鱼豉油。",
+   "en": "Very fresh shrimp suit plain poaching best. Coastal Philippine markets often sell same-day catch; choose firm shells and clean heads, and dip in steamed fish soy sauce from home."
+  }
+ },
+ {
+  "id": "borscht",
+  "name": {
+   "zh": "上海罗宋汤",
+   "en": "Shanghai-style borscht"
+  },
+  "style": "苏浙菜",
+  "servings": 4,
+  "time": 90,
+  "level": 2,
+  "main": [
+   {
+    "id": "beef",
+    "qty": 400
+   },
+   {
+    "id": "cabbage",
+    "qty": 200
+   },
+   {
+    "id": "tomato",
+    "qty": 300
+   },
+   {
+    "id": "potato",
+    "qty": 200
+   },
+   {
+    "id": "carrot",
+    "qty": 100
+   },
+   {
+    "id": "onion",
+    "qty": 100
+   },
+   {
+    "id": "celery",
+    "qty": 50
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 5
+   },
+   {
+    "id": "sugar",
+    "amt": 15
+   },
+   {
+    "id": "bay-leaf",
+    "amt": 2
+   },
+   {
+    "id": "white-pepper",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "牛腩切块焯水，加香叶和 1.5 升水炖 60 分钟。",
+    "en": "Blanch the beef brisket and simmer with the bay leaf in 1.5 L water for 60 minutes."
+   },
+   {
+    "zh": "洋葱、西芹、胡萝卜、土豆切丁，番茄去皮切块，包菜切片。",
+    "en": "Dice the onion, celery, carrot and potato; peel and chop the tomato; slice the cabbage."
+   },
+   {
+    "zh": "锅里放食用油炒软洋葱，下番茄炒成酱。",
+    "en": "Soften the onion in the cooking oil and cook the tomato into a paste."
+   },
+   {
+    "zh": "把番茄酱、土豆、胡萝卜、西芹倒进牛肉汤里炖 20 分钟。",
+    "en": "Add the tomato paste, potato, carrot and celery to the beef broth and simmer 20 minutes."
+   },
+   {
+    "zh": "下包菜再煮 10 分钟，加盐、白糖和白胡椒粉。",
+    "en": "Add the cabbage for 10 minutes and season with the salt, sugar and white pepper."
+   }
+  ],
+  "idea": {
+   "zh": "上海人家的罗宋汤不用甜菜，靠番茄炒出红色和酸甜，菲律宾的菜摊上这些菜一样不缺。土豆炖烂后汤会自然变稠，不用面粉。",
+   "en": "Shanghai borscht skips beetroot and gets its color from fried-down tomatoes, all easy to find at a Philippine stall. Potatoes thicken the soup naturally, no flour needed."
+  }
+ },
+ {
+  "id": "lions-head",
+  "name": {
+   "zh": "红烧狮子头",
+   "en": "Braised lion head meatballs"
+  },
+  "style": "苏浙菜",
+  "servings": 4,
+  "time": 60,
+  "level": 3,
+  "main": [
+   {
+    "id": "ground-pork",
+    "qty": 500
+   },
+   {
+    "id": "pechay-baguio",
+    "qty": 300
+   },
+   {
+    "id": "egg",
+    "qty": 1
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   },
+   {
+    "id": "scallion",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "shaoxing-wine",
+    "amt": 15
+   },
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "dark-soy",
+    "amt": 5
+   },
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "starch",
+    "amt": 15
+   },
+   {
+    "id": "sugar",
+    "amt": 5
+   },
+   {
+    "id": "white-pepper",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 60
+   }
+  ],
+  "steps": [
+   {
+    "zh": "葱姜加 50 毫升水泡成葱姜水。",
+    "en": "Soak the ginger and spring onion in 50 ml water."
+   },
+   {
+    "zh": "肉末加鸡蛋、盐、料酒、白胡椒粉、淀粉，分次加葱姜水，顺一个方向搅到起胶。",
+    "en": "Mix the ground pork with the egg, salt, Shaoxing wine, white pepper and cornstarch, adding the onion-ginger water gradually and stirring one way until sticky."
+   },
+   {
+    "zh": "团成四个大丸子，在两手间摔打几下排出空气。",
+    "en": "Shape four large balls, tossing between your palms to remove air."
+   },
+   {
+    "zh": "锅里放食用油，把丸子煎到表面定型金黄。",
+    "en": "Fry the meatballs in the cooking oil until set and golden."
+   },
+   {
+    "zh": "加生抽、老抽、白糖和 600 毫升热水，小火炖 30 分钟。",
+    "en": "Add the light soy sauce, dark soy sauce, sugar and 600 ml hot water and simmer 30 minutes."
+   },
+   {
+    "zh": "大白菜铺进锅里再炖 10 分钟。",
+    "en": "Tuck in the napa cabbage and simmer 10 more minutes."
+   }
+  ],
+  "idea": {
+   "zh": "扬州狮子头要肥瘦三七开的肉末，超市的 giniling 偏瘦，最好让摊主现绞带肥的。大白菜垫锅吸收肉汁，比肉还好吃。",
+   "en": "Yangzhou meatballs need about 30 percent fat; supermarket giniling is lean, so ask a butcher to grind fattier pork. The napa cabbage soaks up the juices and steals the show."
+  }
+ },
+ {
+  "id": "guobaorou",
+  "name": {
+   "zh": "锅包肉",
+   "en": "Guobaorou crispy sweet and sour pork"
+  },
+  "style": "东北菜",
+  "servings": 3,
+  "time": 40,
+  "level": 3,
+  "main": [
+   {
+    "id": "pork-shoulder",
+    "qty": 400
+   },
+   {
+    "id": "carrot",
+    "qty": 30
+   },
+   {
+    "id": "scallion",
+    "qty": 10
+   },
+   {
+    "id": "ginger",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "starch",
+    "amt": 80
+   },
+   {
+    "id": "sugar",
+    "amt": 40
+   },
+   {
+    "id": "chinkiang-vinegar",
+    "amt": 30
+   },
+   {
+    "id": "salt",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 800
+   }
+  ],
+  "steps": [
+   {
+    "zh": "前腿肉切 5 毫米厚的大片，加 1 克盐腌 10 分钟。",
+    "en": "Cut the pork shoulder into 5 mm slices and salt with 1 g of the salt for 10 minutes."
+   },
+   {
+    "zh": "淀粉加 70 毫升水泡成湿淀粉，把肉片裹上厚厚一层。",
+    "en": "Mix the cornstarch with 70 ml water into a thick batter and coat the slices."
+   },
+   {
+    "zh": "食用油烧到六成热炸肉片到定型，捞出升高油温再复炸到金黄酥脆。",
+    "en": "Deep-fry in the cooking oil until set, then again in hotter oil until golden and crisp."
+   },
+   {
+    "zh": "白糖、香醋、剩下的盐加 30 毫升水调汁；胡萝卜、葱、姜切丝。",
+    "en": "Mix the sugar, Chinkiang vinegar and remaining salt with 30 ml water; shred the carrot, spring onion and ginger."
+   },
+   {
+    "zh": "锅留少许油炒香胡萝卜、葱、姜丝，倒入汁熬到冒大泡，下肉片快速翻匀。",
+    "en": "Fry the vegetables briefly, boil the sauce until it bubbles, add the pork and toss fast."
+   }
+  ],
+  "idea": {
+   "zh": "哈尔滨老式锅包肉用白醋，菲律宾超市的甘蔗醋也能代替，用香醋颜色深一点但更香。炸油用 800 毫升是为了能浸过肉片，炸完过滤可重复用。",
+   "en": "Old Harbin guobaorou uses white vinegar; local cane vinegar works too, while Chinkiang vinegar is darker but more fragrant. The 800 ml of oil is for deep-frying and can be strained and reused."
+  }
+ },
+ {
+  "id": "dongbei-stew",
+  "name": {
+   "zh": "东北乱炖",
+   "en": "Northeastern vegetable and pork stew"
+  },
+  "style": "东北菜",
+  "servings": 4,
+  "time": 50,
+  "level": 1,
+  "main": [
+   {
+    "id": "pork-belly",
+    "qty": 300
+   },
+   {
+    "id": "potato",
+    "qty": 200
+   },
+   {
+    "id": "eggplant",
+    "qty": 200
+   },
+   {
+    "id": "sitaw",
+    "qty": 150
+   },
+   {
+    "id": "corn",
+    "qty": 200
+   },
+   {
+    "id": "tomato",
+    "qty": 150
+   }
+  ],
+  "season": [
+   {
+    "id": "doubanjiang",
+    "amt": 15
+   },
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "star-anise",
+    "amt": 1
+   },
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 20
+   }
+  ],
+  "steps": [
+   {
+    "zh": "五花肉切片，土豆、茄子切块，豇豆切段，甜玉米切小段，番茄切块。",
+    "en": "Slice the pork belly; chunk the potato and eggplant; cut the yardlong beans and sweet corn; chop the tomato."
+   },
+   {
+    "zh": "锅里放食用油煸五花肉出油，下八角和豆瓣酱炒香。",
+    "en": "Render the pork in the cooking oil, then fry the star anise and doubanjiang."
+   },
+   {
+    "zh": "下豇豆和土豆炒 2 分钟，加生抽和 700 毫升热水。",
+    "en": "Add the beans and potato for 2 minutes, then the light soy sauce and 700 ml hot water."
+   },
+   {
+    "zh": "放玉米炖 15 分钟，再下茄子和番茄炖 10 分钟。",
+    "en": "Add the corn and simmer 15 minutes, then the eggplant and tomato for 10 minutes."
+   },
+   {
+    "zh": "确认豇豆完全熟透，加盐出锅。",
+    "en": "Make sure the beans are fully cooked, then season with the salt."
+   }
+  ],
+  "idea": {
+   "zh": "东北用的是大酱，这里拿豆瓣酱代替，咸鲜够但少了点豆香。乱炖就是把菜场买的剩菜一锅炖，土豆茄子豇豆玉米番茄，在菲律宾一个菜摊就买齐。",
+   "en": "Northeastern cooks use dajiang soybean paste; doubanjiang is a close stand-in. This stew is for using up market vegetables, and every one of them is at a single Philippine stall."
+  }
+ },
+ {
+  "id": "bokchoy-meatball-soup",
+  "name": {
+   "zh": "小白菜丸子汤",
+   "en": "Pork meatball and bok choy soup"
+  },
+  "style": "家常菜",
+  "servings": 4,
+  "time": 30,
+  "level": 1,
+  "main": [
+   {
+    "id": "pechay",
+    "qty": 300
+   },
+   {
+    "id": "ground-pork",
+    "qty": 250
+   },
+   {
+    "id": "ginger",
+    "qty": 5
+   },
+   {
+    "id": "scallion",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "salt",
+    "amt": 4
+   },
+   {
+    "id": "white-pepper",
+    "amt": 1
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 10
+   },
+   {
+    "id": "starch",
+    "amt": 10
+   },
+   {
+    "id": "sesame-oil",
+    "amt": 3
+   },
+   {
+    "id": "light-soy",
+    "amt": 5
+   }
+  ],
+  "steps": [
+   {
+    "zh": "姜、葱切末，和肉末、料酒、生抽、淀粉、1 克盐拌匀，顺一个方向搅上劲。",
+    "en": "Mix the ground pork with minced ginger and spring onion, the Shaoxing wine, light soy sauce, cornstarch and 1 g salt, stirring one way until sticky."
+   },
+   {
+    "zh": "1.2 升水烧到微开，用虎口挤出丸子下锅，小火煮 8 分钟。",
+    "en": "Bring 1.2 L water to a simmer, squeeze meatballs into it and poach 8 minutes."
+   },
+   {
+    "zh": "撇去浮沫，下小白菜煮 2 分钟。",
+    "en": "Skim the foam and add the bok choy for 2 minutes."
+   },
+   {
+    "zh": "加剩下的盐和白胡椒粉，滴香油出锅。",
+    "en": "Season with the rest of the salt and the white pepper and finish with sesame oil."
+   }
+  ],
+  "idea": {
+   "zh": "最家常的一碗汤，丸子用小火煮才嫩，水大开会把丸子冲散。本地 Pechay 下锅两分钟就好，煮久就黄了。",
+   "en": "The homiest soup: keep the water at a gentle simmer so the meatballs stay tender and whole. Native pechay needs only two minutes or it turns yellow."
+  }
+ },
+ {
+  "id": "stuffed-bittermelon",
+  "name": {
+   "zh": "苦瓜酿肉",
+   "en": "Stuffed bitter melon"
+  },
+  "style": "粤菜",
+  "servings": 3,
+  "time": 45,
+  "level": 2,
+  "main": [
+   {
+    "id": "ampalaya",
+    "qty": 500
+   },
+   {
+    "id": "ground-pork",
+    "qty": 250
+   },
+   {
+    "id": "garlic",
+    "qty": 10
+   }
+  ],
+  "season": [
+   {
+    "id": "douchi",
+    "amt": 10
+   },
+   {
+    "id": "light-soy",
+    "amt": 15
+   },
+   {
+    "id": "oyster-sauce",
+    "amt": 10
+   },
+   {
+    "id": "starch",
+    "amt": 10
+   },
+   {
+    "id": "salt",
+    "amt": 1
+   },
+   {
+    "id": "sugar",
+    "amt": 3
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 5
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 15
+   }
+  ],
+  "steps": [
+   {
+    "zh": "苦瓜切 3 厘米厚的圈，挖掉瓤，开水焯 1 分钟去苦味。",
+    "en": "Cut the bitter melon into 3 cm rings, scoop out the seeds and blanch 1 minute."
+   },
+   {
+    "zh": "肉末加盐、料酒、一半生抽和一半淀粉搅上劲。",
+    "en": "Mix the ground pork with the salt, Shaoxing wine, half the light soy sauce and half the cornstarch."
+   },
+   {
+    "zh": "苦瓜圈内侧抹一点淀粉，把肉馅填满压实。",
+    "en": "Dust the inside of each ring with starch and pack in the filling."
+   },
+   {
+    "zh": "锅里放食用油把两面煎黄，加豆豉、蒜末、蚝油、剩下的生抽、白糖和 200 毫升水，焖 15 分钟。",
+    "en": "Brown both sides in the cooking oil, then add the fermented black beans, garlic, oyster sauce, remaining light soy sauce, sugar and 200 ml water; braise 15 minutes."
+   },
+   {
+    "zh": "剩下的淀粉调水勾芡，淋在苦瓜上。",
+    "en": "Thicken with the rest of the starch and pour over."
+   }
+  ],
+  "idea": {
+   "zh": "客家酿苦瓜。本地 ampalaya 细长，切圈正好一口一个；先焯水去掉一部分苦味，肉馅的油和豆豉的咸香再中和剩下的苦。",
+   "en": "Hakka stuffed bitter melon. Slim local ampalaya makes bite-size rings; blanching removes some bitterness, and the pork fat and black beans balance the rest."
+  }
+ },
+ {
+  "id": "salt-pepper-squid",
+  "name": {
+   "zh": "椒盐鱿鱼",
+   "en": "Salt and pepper squid"
+  },
+  "style": "粤菜",
+  "servings": 2,
+  "time": 25,
+  "level": 2,
+  "main": [
+   {
+    "id": "squid",
+    "qty": 400
+   },
+   {
+    "id": "garlic",
+    "qty": 15
+   },
+   {
+    "id": "green-chili",
+    "qty": 30
+   }
+  ],
+  "season": [
+   {
+    "id": "starch",
+    "amt": 40
+   },
+   {
+    "id": "salt",
+    "amt": 3
+   },
+   {
+    "id": "white-pepper",
+    "amt": 2
+   },
+   {
+    "id": "sichuan-pepper",
+    "amt": 2
+   },
+   {
+    "id": "five-spice",
+    "amt": 1
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 500
+   }
+  ],
+  "steps": [
+   {
+    "zh": "鱿鱼去膜切圈或切条，用厨房纸彻底吸干。",
+    "en": "Peel the squid, cut into rings or strips and pat completely dry."
+   },
+   {
+    "zh": "花椒炒香碾碎，和盐、白胡椒粉、五香粉混成椒盐。",
+    "en": "Toast and grind the Sichuan pepper and mix with the salt, white pepper and five-spice powder."
+   },
+   {
+    "zh": "鱿鱼裹上淀粉，抖掉多余的粉。",
+    "en": "Coat the squid with the cornstarch and shake off the excess."
+   },
+   {
+    "zh": "食用油烧到七成热，下鱿鱼炸 1 分钟到浅金黄捞出。",
+    "en": "Deep-fry in hot cooking oil for 1 minute until pale golden."
+   },
+   {
+    "zh": "锅留少许油炒香蒜末和尖椒碎，下鱿鱼撒椒盐翻匀。",
+    "en": "Fry the garlic and chopped long green chili in a little oil, add the squid and toss with the spiced salt."
+   }
+  ],
+  "idea": {
+   "zh": "本地也有 calamares 炸鱿鱼圈，但裹的是面糊；粤式椒盐只裹薄淀粉，更脆更香。花椒和五香粉让椒盐有家乡味，炸油过滤后还能再用。",
+   "en": "Filipino calamares uses a batter; Cantonese salt and pepper squid has only a thin starch coat for extra crunch. Sichuan pepper and five-spice make the seasoning taste like home."
+  }
+ },
+ {
+  "id": "shanghai-smoked-fish",
+  "name": {
+   "zh": "上海熏鱼",
+   "en": "Shanghai-style sweet soy fried fish"
+  },
+  "style": "苏浙菜",
+  "servings": 4,
+  "time": 60,
+  "level": 3,
+  "main": [
+   {
+    "id": "tilapia",
+    "qty": 700
+   },
+   {
+    "id": "ginger",
+    "qty": 15
+   },
+   {
+    "id": "scallion",
+    "qty": 15
+   }
+  ],
+  "season": [
+   {
+    "id": "light-soy",
+    "amt": 30
+   },
+   {
+    "id": "dark-soy",
+    "amt": 10
+   },
+   {
+    "id": "shaoxing-wine",
+    "amt": 30
+   },
+   {
+    "id": "sugar",
+    "amt": 40
+   },
+   {
+    "id": "five-spice",
+    "amt": 2
+   },
+   {
+    "id": "star-anise",
+    "amt": 2
+   },
+   {
+    "id": "cassia",
+    "amt": 2
+   },
+   {
+    "id": "cooking-oil",
+    "amt": 500
+   }
+  ],
+  "steps": [
+   {
+    "zh": "罗非鱼去头尾，横切成 1.5 厘米厚的鱼块。",
+    "en": "Remove the tilapia head and tail and cut across into 1.5 cm steaks."
+   },
+   {
+    "zh": "鱼块加姜片、葱段、料酒和一半生抽腌 30 分钟，取出擦干。",
+    "en": "Marinate with ginger, spring onion, the Shaoxing wine and half the light soy sauce for 30 minutes; pat dry."
+   },
+   {
+    "zh": "剩下的生抽、老抽、白糖、五香粉、八角、桂皮加 200 毫升水煮成卤汁，晾凉。",
+    "en": "Boil the remaining light soy sauce, dark soy sauce, sugar, five-spice powder, star anise and cassia bark with 200 ml water; cool."
+   },
+   {
+    "zh": "食用油烧热，鱼块炸到外壳焦脆深黄。",
+    "en": "Deep-fry the fish in the cooking oil until deep golden and crisp."
+   },
+   {
+    "zh": "趁热把鱼块浸入凉卤汁 2 分钟，捞出摆盘。",
+    "en": "Dip the hot fish into the cool sauce for 2 minutes and drain."
+   }
+  ],
+  "idea": {
+   "zh": "上海熏鱼并不烟熏，是炸后浸甜卤。国内用草鱼，罗非鱼肉质相近、刺更少；热鱼进冷卤是它外脆里入味的诀窍，冷吃热吃都行，冰箱能放三天。",
+   "en": "Shanghai smoked fish is not smoked at all: it is fried and soaked in sweet soy. Tilapia replaces grass carp with fewer bones. Hot fish into cool sauce gives the crisp-yet-seasoned texture; it keeps three days."
+  }
+ }
+]

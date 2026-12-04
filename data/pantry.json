@@ -1,0 +1,327 @@
+[
+ {
+  "id": "salt",
+  "name": {
+   "zh": "盐",
+   "en": "Salt"
+  },
+  "unit": "g",
+  "cn": false,
+  "saltPct": 100,
+  "alt": null
+ },
+ {
+  "id": "light-soy",
+  "name": {
+   "zh": "生抽",
+   "en": "Light soy sauce"
+  },
+  "unit": "ml",
+  "cn": false,
+  "saltPct": 16,
+  "alt": null
+ },
+ {
+  "id": "dark-soy",
+  "name": {
+   "zh": "老抽",
+   "en": "Dark soy sauce"
+  },
+  "unit": "ml",
+  "cn": true,
+  "saltPct": 14,
+  "alt": {
+   "zh": "用本地酱油加一点焦糖色或红糖代替上色",
+   "en": "Local soy sauce plus a little brown sugar for color"
+  }
+ },
+ {
+  "id": "oyster-sauce",
+  "name": {
+   "zh": "蚝油",
+   "en": "Oyster sauce"
+  },
+  "unit": "g",
+  "cn": false,
+  "saltPct": 11,
+  "alt": null
+ },
+ {
+  "id": "doubanjiang",
+  "name": {
+   "zh": "豆瓣酱",
+   "en": "Doubanjiang"
+  },
+  "unit": "g",
+  "cn": true,
+  "saltPct": 17,
+  "alt": {
+   "zh": "华人超市找郫县豆瓣；实在没有用韩国辣酱加点豆豉",
+   "en": "Look in Chinese groceries; otherwise gochujang with a few fermented black beans"
+  }
+ },
+ {
+  "id": "shaoxing-wine",
+  "name": {
+   "zh": "料酒",
+   "en": "Shaoxing wine"
+  },
+  "unit": "ml",
+  "cn": true,
+  "saltPct": 1.5,
+  "alt": {
+   "zh": "用少量米酒或干白葡萄酒，或干脆多放姜",
+   "en": "A splash of rice wine or dry white wine, or simply more ginger"
+  }
+ },
+ {
+  "id": "chinkiang-vinegar",
+  "name": {
+   "zh": "香醋",
+   "en": "Chinkiang vinegar"
+  },
+  "unit": "ml",
+  "cn": true,
+  "saltPct": 1,
+  "alt": {
+   "zh": "本地 Datu Puti 甘蔗醋酸味更冲，用量减三分之一",
+   "en": "Local cane vinegar is sharper; use a third less"
+  }
+ },
+ {
+  "id": "sichuan-pepper",
+  "name": {
+   "zh": "花椒",
+   "en": "Sichuan pepper"
+  },
+  "unit": "g",
+  "cn": true,
+  "saltPct": 0,
+  "alt": null
+ },
+ {
+  "id": "star-anise",
+  "name": {
+   "zh": "八角",
+   "en": "Star anise"
+  },
+  "unit": "pc",
+  "cn": true,
+  "saltPct": 0,
+  "alt": {
+   "zh": "部分超市香料区有 Star anise 小包装",
+   "en": "Some supermarkets sell small packs in the spice aisle"
+  }
+ },
+ {
+  "id": "dried-chili",
+  "name": {
+   "zh": "干辣椒",
+   "en": "Dried chili"
+  },
+  "unit": "pc",
+  "cn": true,
+  "saltPct": 0,
+  "alt": {
+   "zh": "本地 siling labuyo 晒干或用辣椒碎代替",
+   "en": "Dried siling labuyo or chili flakes"
+  }
+ },
+ {
+  "id": "douchi",
+  "name": {
+   "zh": "豆豉",
+   "en": "Fermented black beans"
+  },
+  "unit": "g",
+  "cn": true,
+  "saltPct": 12,
+  "alt": {
+   "zh": "华人超市罐装阳江豆豉",
+   "en": "Canned black beans from Chinese groceries"
+  }
+ },
+ {
+  "id": "rock-sugar",
+  "name": {
+   "zh": "冰糖",
+   "en": "Rock sugar"
+  },
+  "unit": "g",
+  "cn": true,
+  "saltPct": 0,
+  "alt": {
+   "zh": "用等量白糖代替，光泽稍差",
+   "en": "Use the same weight of white sugar"
+  }
+ },
+ {
+  "id": "five-spice",
+  "name": {
+   "zh": "五香粉",
+   "en": "Five-spice powder"
+  },
+  "unit": "g",
+  "cn": true,
+  "saltPct": 0,
+  "alt": null
+ },
+ {
+  "id": "sesame-oil",
+  "name": {
+   "zh": "香油",
+   "en": "Sesame oil"
+  },
+  "unit": "ml",
+  "cn": false,
+  "saltPct": 0,
+  "alt": null
+ },
+ {
+  "id": "chili-oil",
+  "name": {
+   "zh": "红油",
+   "en": "Chili oil"
+  },
+  "unit": "ml",
+  "cn": true,
+  "saltPct": 0,
+  "alt": {
+   "zh": "本地 chili garlic oil 也能用，但蒜味更重",
+   "en": "Local chili garlic oil works, with more garlic flavor"
+  }
+ },
+ {
+  "id": "cassia",
+  "name": {
+   "zh": "桂皮",
+   "en": "Cassia bark"
+  },
+  "unit": "g",
+  "cn": true,
+  "saltPct": 0,
+  "alt": {
+   "zh": "超市的肉桂棒（cinnamon stick）可代替，用量减半",
+   "en": "Use half the amount of a cinnamon stick"
+  }
+ },
+ {
+  "id": "bay-leaf",
+  "name": {
+   "zh": "香叶",
+   "en": "Bay leaf"
+  },
+  "unit": "pc",
+  "cn": false,
+  "saltPct": 0,
+  "alt": null
+ },
+ {
+  "id": "white-pepper",
+  "name": {
+   "zh": "白胡椒粉",
+   "en": "White pepper"
+  },
+  "unit": "g",
+  "cn": false,
+  "saltPct": 0,
+  "alt": null
+ },
+ {
+  "id": "starch",
+  "name": {
+   "zh": "淀粉",
+   "en": "Cornstarch"
+  },
+  "unit": "g",
+  "cn": false,
+  "saltPct": 0,
+  "alt": null
+ },
+ {
+  "id": "chicken-powder",
+  "name": {
+   "zh": "鸡精",
+   "en": "Chicken powder"
+  },
+  "unit": "g",
+  "cn": false,
+  "saltPct": 45,
+  "alt": null
+ },
+ {
+  "id": "sweet-bean-sauce",
+  "name": {
+   "zh": "甜面酱",
+   "en": "Sweet bean sauce"
+  },
+  "unit": "g",
+  "cn": true,
+  "saltPct": 7,
+  "alt": {
+   "zh": "用海鲜酱 hoisin sauce 代替，偏甜",
+   "en": "Hoisin sauce, slightly sweeter"
+  }
+ },
+ {
+  "id": "fermented-tofu",
+  "name": {
+   "zh": "腐乳",
+   "en": "Fermented tofu"
+  },
+  "unit": "g",
+  "cn": true,
+  "saltPct": 7,
+  "alt": null
+ },
+ {
+  "id": "sesame-paste",
+  "name": {
+   "zh": "芝麻酱",
+   "en": "Sesame paste"
+  },
+  "unit": "g",
+  "cn": true,
+  "saltPct": 0,
+  "alt": {
+   "zh": "花生酱加香油调稀代替",
+   "en": "Peanut butter thinned with sesame oil"
+  }
+ },
+ {
+  "id": "fish-soy",
+  "name": {
+   "zh": "蒸鱼豉油",
+   "en": "Steamed fish soy sauce"
+  },
+  "unit": "ml",
+  "cn": true,
+  "saltPct": 13,
+  "alt": {
+   "zh": "生抽加少许白糖和热水调匀",
+   "en": "Light soy sauce with a pinch of sugar and hot water"
+  }
+ },
+ {
+  "id": "sugar",
+  "name": {
+   "zh": "白糖",
+   "en": "Sugar"
+  },
+  "unit": "g",
+  "cn": false,
+  "saltPct": 0,
+  "alt": null
+ },
+ {
+  "id": "cooking-oil",
+  "name": {
+   "zh": "食用油",
+   "en": "Cooking oil"
+  },
+  "unit": "ml",
+  "cn": false,
+  "saltPct": 0,
+  "alt": null
+ }
+]

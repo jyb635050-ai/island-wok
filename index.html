@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>岛厨 Island Wok</title>
+<meta name="description" content="用菲律宾菜场买得到的菜，做家里的中国味道。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='36' r='22' fill='%23ff6b2c'/%3E%3Crect x='10' y='30' width='44' height='6' rx='3' fill='%231d1d1f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  // 先定主题与语言，避免闪烁（没存过偏好一律浅色、中文）
+  try {
+    document.documentElement.dataset.theme = localStorage.getItem('wok.theme') === 'dark' ? 'dark' : 'light';
+    if (localStorage.getItem('wok.lang') === 'en') document.documentElement.lang = 'en';
+  } catch (e) {}
+</script>
+</head>
+<body>
+<nav data-testid="nav" class="nav" aria-label="main">
+  <div class="nav-inner">
+    <a class="brand" href="#/" data-t="brand"></a>
+    <div class="nav-links">
+      <a href="#/" data-goto="cook" data-t="navCook"></a>
+      <a href="#/" data-goto="pantry-sec" data-t="navPantry"></a>
+      <a href="#/" data-goto="recipes" data-t="navRecipes"></a>
+      <a href="#/" data-goto="about" data-t="navAbout"></a>
+    </div>
+    <div class="nav-tools">
+      <button data-testid="lang" class="tool" id="langBtn" type="button"></button>
+      <button data-testid="theme" class="tool" id="themeBtn" type="button" aria-label="theme">
+        <svg class="ico sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        <svg class="ico moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        <span id="themeLabel"></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main id="home">
+  <header class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <figure class="float f1" data-parallax="0.55" aria-hidden="true"><img src="img/card/kangkong.jpg" alt=""></figure>
+    <figure class="float f2" data-parallax="0.3" aria-hidden="true"><img src="img/card/tomato.jpg" alt=""></figure>
+    <figure class="float f3" data-parallax="0.42" aria-hidden="true"><img src="img/card/ampalaya.jpg" alt=""></figure>
+    <figure class="float f4" data-parallax="0.2" aria-hidden="true"><img src="img/card/squid.jpg" alt=""></figure>
+    <div class="hero-text">
+      <p class="eyebrow" data-t="eyebrow"></p>
+      <h1 data-testid="hero-title" data-t="hero"></h1>
+      <p class="lede" data-t="lede"></p>
+      <a class="cta" href="#/" data-goto="cook" data-t="cta"></a>
+    </div>
+  </header>
+
+  <section class="how">
+    <div class="how-item"><span class="num">1</span><h3 data-t="how1"></h3><p data-t="how1p"></p></div>
+    <div class="how-item"><span class="num">2</span><h3 data-t="how2"></h3><p data-t="how2p"></p></div>
+    <div class="how-item"><span class="num">3</span><h3 data-t="how3"></h3><p data-t="how3p"></p></div>
+  </section>
+
+  <section class="block" id="cook">
+    <h2 data-t="pickTitle"></h2>
+    <p class="sub" data-t="pickSub"></p>
+    <div class="search-row">
+      <input data-testid="search" id="search" type="search" autocomplete="off">
+      <button data-testid="clear" id="clear" class="ghost" type="button" data-t="clear"></button>
+    </div>
+    <div id="chips"></div>
+  </section>
+
+  <section class="block" id="pantry-sec">
+    <h2 data-t="pantryTitle"></h2>
+    <p class="sub" data-t="pantrySub"></p>
+    <div id="pantry" class="pantry"></div>
+    <button data-testid="only-mine" id="onlyMine" class="switch" type="button" aria-pressed="false"><span class="knob"></span><span data-t="onlyMine"></span></button>
+  </section>
+
+  <section class="block" id="recipes">
+    <div class="grid-head"><h2 data-t="recipesTitle"></h2><p class="count" id="count"></p></div>
+    <div id="grid" class="grid"></div>
+    <p class="empty" id="empty" hidden data-t="empty"></p>
+  </section>
+
+  <footer class="foot" id="about">
+    <h3 data-t="aboutTitle"></h3>
+    <p data-t="about1"></p>
+    <p><span data-t="about2"></span> <a id="daLinkFoot" target="_blank" rel="noopener" data-t="daLink"></a></p>
+    <p data-t="about3"></p>
+  </footer>
+</main>
+
+<section id="view" hidden></section>
+<script src="js/app.js"></script>
+</body>
+</html>
