@@ -8,7 +8,13 @@
   "unit": "g",
   "cn": false,
   "saltPct": 100,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/salt.jpg",
+   "commons": "File:Table salt with salt shaker V1.jpg",
+   "author": "Poyraz 72",
+   "license": "CC BY-SA 4.0"
+  }
  },
  {
   "id": "light-soy",
@@ -19,7 +25,13 @@
   "unit": "ml",
   "cn": false,
   "saltPct": 16,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/light-soy.jpg",
+   "commons": "File:LEE KUM KEE LIGHT SOY SAUCE BIG BOTTLE CHINA VERSION.jpg",
+   "author": "Dinkun Chen",
+   "license": "CC BY-SA 4.0"
+  }
  },
  {
   "id": "dark-soy",
@@ -33,6 +45,12 @@
   "alt": {
    "zh": "用本地酱油加一点焦糖色或红糖代替上色",
    "en": "Local soy sauce plus a little brown sugar for color"
+  },
+  "photo": {
+   "file": "img/season/dark-soy.jpg",
+   "commons": "File:Dark soy sauce.png",
+   "author": "Maumivi",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -44,7 +62,13 @@
   "unit": "g",
   "cn": false,
   "saltPct": 11,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/oyster-sauce.jpg",
+   "commons": "File:OysterSauce2.jpg",
+   "author": "Gossipguy",
+   "license": "CC BY-SA 3.0"
+  }
  },
  {
   "id": "doubanjiang",
@@ -58,6 +82,12 @@
   "alt": {
    "zh": "华人超市找郫县豆瓣；实在没有用韩国辣酱加点豆豉",
    "en": "Look in Chinese groceries; otherwise gochujang with a few fermented black beans"
+  },
+  "photo": {
+   "file": "img/season/doubanjiang.jpg",
+   "commons": "File:Juan-cheng Doubanjiang.jpg",
+   "author": "Zzzzzjessica",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -72,6 +102,12 @@
   "alt": {
    "zh": "用少量米酒或干白葡萄酒，或干脆多放姜",
    "en": "A splash of rice wine or dry white wine, or simply more ginger"
+  },
+  "photo": {
+   "file": "img/season/shaoxing-wine.jpg",
+   "commons": "File:Shaoxing cooking rice wine by renbucholz.jpg",
+   "author": "renbucholz",
+   "license": "CC BY-SA 2.0"
   }
  },
  {
@@ -86,6 +122,12 @@
   "alt": {
    "zh": "本地 Datu Puti 甘蔗醋酸味更冲，用量减三分之一",
    "en": "Local cane vinegar is sharper; use a third less"
+  },
+  "photo": {
+   "file": "img/season/chinkiang-vinegar.jpg",
+   "commons": "File:Label of a bottle of Chinkiang vinegar.jpg",
+   "author": "Wastrel Way",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -97,7 +139,13 @@
   "unit": "g",
   "cn": true,
   "saltPct": 0,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/sichuan-pepper.jpg",
+   "commons": "File:Sichuan pepper.jpg",
+   "author": "Matt K",
+   "license": "CC BY-SA 4.0"
+  }
  },
  {
   "id": "star-anise",
@@ -111,6 +159,12 @@
   "alt": {
    "zh": "部分超市香料区有 Star anise 小包装",
    "en": "Some supermarkets sell small packs in the spice aisle"
+  },
+  "photo": {
+   "file": "img/season/star-anise.jpg",
+   "commons": "File:Dried Star Anise Fruit Seeds.jpg",
+   "author": "Sanjay Acharya",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -125,6 +179,12 @@
   "alt": {
    "zh": "本地 siling labuyo 晒干或用辣椒碎代替",
    "en": "Dried siling labuyo or chili flakes"
+  },
+  "photo": {
+   "file": "img/season/dried-chili.jpg",
+   "commons": "File:Dried Capsicum annuum-Red Chilli Pepper on Nanglo.jpg",
+   "author": "Sabina Bajracharya",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -139,6 +199,12 @@
   "alt": {
    "zh": "华人超市罐装阳江豆豉",
    "en": "Canned black beans from Chinese groceries"
+  },
+  "photo": {
+   "file": "img/season/douchi.jpg",
+   "commons": "File:2015 1012 Preserved black beans douchi close-up.jpg",
+   "author": "Takeaway",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -153,6 +219,12 @@
   "alt": {
    "zh": "用等量白糖代替，光泽稍差",
    "en": "Use the same weight of white sugar"
+  },
+  "photo": {
+   "file": "img/season/rock-sugar.jpg",
+   "commons": "File:Guangxi old rock candy.jpg",
+   "author": "Fumikas Sagisavas",
+   "license": "CC0"
   }
  },
  {
@@ -164,7 +236,13 @@
   "unit": "g",
   "cn": true,
   "saltPct": 0,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/five-spice.jpg",
+   "commons": "File:Five spices detailed.jpg",
+   "author": "Tim Sackton",
+   "license": "CC BY-SA 2.0"
+  }
  },
  {
   "id": "sesame-oil",
@@ -175,7 +253,13 @@
   "unit": "ml",
   "cn": false,
   "saltPct": 0,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/sesame-oil.jpg",
+   "commons": "File:Sesame oil.jpg",
+   "author": "Mariko GODA",
+   "license": "CC BY-SA 3.0"
+  }
  },
  {
   "id": "chili-oil",
@@ -189,6 +273,12 @@
   "alt": {
    "zh": "本地 chili garlic oil 也能用，但蒜味更重",
    "en": "Local chili garlic oil works, with more garlic flavor"
+  },
+  "photo": {
+   "file": "img/season/chili-oil.jpg",
+   "commons": "File:Chinese homemade chili oil made with cooking oil and dried chili peppers.jpg",
+   "author": "Suginami",
+   "license": "CC0"
   }
  },
  {
@@ -203,6 +293,12 @@
   "alt": {
    "zh": "超市的肉桂棒（cinnamon stick）可代替，用量减半",
    "en": "Use half the amount of a cinnamon stick"
+  },
+  "photo": {
+   "file": "img/season/cassia.jpg",
+   "commons": "File:Cassia bark 1.jpg",
+   "author": "Miansari66",
+   "license": "Public domain"
   }
  },
  {
@@ -214,7 +310,13 @@
   "unit": "pc",
   "cn": false,
   "saltPct": 0,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/bay-leaf.jpg",
+   "commons": "File:Dried bay leaves.jpg",
+   "author": "Mauro Cateb",
+   "license": "CC BY-SA 4.0"
+  }
  },
  {
   "id": "white-pepper",
@@ -225,7 +327,13 @@
   "unit": "g",
   "cn": false,
   "saltPct": 0,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/white-pepper.jpg",
+   "commons": "File:White pepper (ground).jpg",
+   "author": "Susan Slater",
+   "license": "CC BY-SA 4.0"
+  }
  },
  {
   "id": "starch",
@@ -236,7 +344,13 @@
   "unit": "g",
   "cn": false,
   "saltPct": 0,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/starch.jpg",
+   "commons": "File:Cornstarch mixed with water.jpg",
+   "author": "Picasa author kalaya",
+   "license": "CC BY-SA 3.0"
+  }
  },
  {
   "id": "chicken-powder",
@@ -247,7 +361,13 @@
   "unit": "g",
   "cn": false,
   "saltPct": 45,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/chicken-powder.jpg",
+   "commons": "File:Granulated chicken bouillon 1.jpg",
+   "author": "Anna Frodesiak",
+   "license": "CC0"
+  }
  },
  {
   "id": "sweet-bean-sauce",
@@ -261,7 +381,8 @@
   "alt": {
    "zh": "用海鲜酱 hoisin sauce 代替，偏甜",
    "en": "Hoisin sauce, slightly sweeter"
-  }
+  },
+  "photo": null
  },
  {
   "id": "fermented-tofu",
@@ -272,7 +393,13 @@
   "unit": "g",
   "cn": true,
   "saltPct": 7,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/fermented-tofu.jpg",
+   "commons": "File:Fermented bean curd in bowl (20220219181233).jpg",
+   "author": "N509FZ",
+   "license": "CC BY-SA 4.0"
+  }
  },
  {
   "id": "sesame-paste",
@@ -286,6 +413,12 @@
   "alt": {
    "zh": "花生酱加香油调稀代替",
    "en": "Peanut butter thinned with sesame oil"
+  },
+  "photo": {
+   "file": "img/season/sesame-paste.jpg",
+   "commons": "File:Sesame paste.jpg",
+   "author": "Fumikas Sagisavas",
+   "license": "CC0"
   }
  },
  {
@@ -300,7 +433,8 @@
   "alt": {
    "zh": "生抽加少许白糖和热水调匀",
    "en": "Light soy sauce with a pinch of sugar and hot water"
-  }
+  },
+  "photo": null
  },
  {
   "id": "sugar",
@@ -311,7 +445,13 @@
   "unit": "g",
   "cn": false,
   "saltPct": 0,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/sugar.jpg",
+   "commons": "File:Bowl of white sugar without background.jpg",
+   "author": "Douglas P Perkins",
+   "license": "CC BY 3.0"
+  }
  },
  {
   "id": "cooking-oil",
@@ -322,6 +462,12 @@
   "unit": "ml",
   "cn": false,
   "saltPct": 0,
-  "alt": null
+  "alt": null,
+  "photo": {
+   "file": "img/season/cooking-oil.jpg",
+   "commons": "File:Peanut oil bottle.jpg",
+   "author": "Adam Engelhart",
+   "license": "CC BY-SA 2.0"
+  }
  }
 ]

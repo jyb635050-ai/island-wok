@@ -11,7 +11,9 @@
       recipesTitle: '菜谱', count: (n) => `共 ${n} 道`, empty: '没有符合条件的菜，换几样食材试试。',
       aboutTitle: '数据从哪来', about1: '食材选自菲律宾菜场和超市常见、做中国菜用得上的品种；菲律宾语叫法按菜场习惯写。',
       about2: '参考价格来自菲律宾农业部（DA）Bantay Presyo 马尼拉都会区市场 2026-11-23～29 周均价，只算主料，调料是家里带的不计；价格会变，仅供参考。', daLink: 'DA 价格表（PDF）',
-      about3: '食材照片来自 Wikimedia Commons，作者与许可写在各食材页。',
+      about3: '食材、成品菜和调料照片都来自 Wikimedia Commons，是别人拍的示意图，不是照本站菜谱做的；作者与许可见各页和「照片来源」。', credits: '照片来源',
+      creditsSub: '本站所有照片都来自 Wikimedia Commons，按各自的许可使用。点 Wikimedia Commons 链接可看原图与完整许可。', secIng: '食材', secDish: '成品菜', secSeason: '调料',
+      ingPhoto: '主料照片', dishNote: '成品示意图，非按本菜谱实拍', mainPhoto: '暂无成品图，这是主料照片。',
       cat: { veg: '蔬菜', meat: '肉', seafood: '海鲜河鲜', 'egg-tofu': '蛋和豆腐', other: '其他' },
       style: { 川菜: '川菜', 粤菜: '粤菜', 湘菜: '湘菜', 鲁菜: '鲁菜', 苏浙菜: '苏浙菜', 东北菜: '东北菜', 西北菜: '西北菜', 闽菜: '闽菜', 家常菜: '家常菜' },
       level: ['', '容易', '中等', '要点功夫'], min: '分钟', serv: '人份', unit: { g: '克', ml: '毫升', pc: '个' },
@@ -30,7 +32,9 @@
       recipesTitle: 'Recipes', count: (n) => `${n} dishes`, empty: 'No dish matches. Try other ingredients.',
       aboutTitle: 'Where the data comes from', about1: 'Ingredients are everyday items from Philippine wet markets and supermarkets that suit Chinese cooking; Filipino names follow market usage.',
       about2: 'Reference prices are the Department of Agriculture (DA) Bantay Presyo weekly averages for Metro Manila markets, November 23 to 29, 2026. Only main ingredients are counted; prices change, so treat them as a guide.', daLink: 'DA price list (PDF)',
-      about3: 'Ingredient photos come from Wikimedia Commons; authors and licenses are on each ingredient page.',
+      about3: 'Ingredient, dish and pantry photos all come from Wikimedia Commons. They are illustrations taken by others, not made from these recipes; authors and licenses are on each page and under Photo credits.', credits: 'Photo credits',
+      creditsSub: 'Every photo on this site comes from Wikimedia Commons and is used under its own license. Follow a Wikimedia Commons link to see the original and the full license.', secIng: 'Ingredients', secDish: 'Dishes', secSeason: 'Pantry',
+      ingPhoto: 'Main ingredient', dishNote: 'illustration, not cooked from this recipe', mainPhoto: 'No dish photo yet; this shows the main ingredient. ',
       cat: { veg: 'Vegetables', meat: 'Meat', seafood: 'Fish and seafood', 'egg-tofu': 'Eggs and tofu', other: 'Other' },
       style: { 川菜: 'Sichuan', 粤菜: 'Cantonese', 湘菜: 'Hunan', 鲁菜: 'Shandong', 苏浙菜: 'Jiangsu and Zhejiang', 东北菜: 'Northeastern', 西北菜: 'Northwestern', 闽菜: 'Fujian', 家常菜: 'Home-style' },
       level: ['', 'Easy', 'Medium', 'Takes practice'], min: 'min', serv: 'servings', unit: { g: 'g', ml: 'ml', pc: 'pc' },
@@ -60,10 +64,13 @@
   const fmt = (v) => (v < 10 ? String(Math.round(v * 10) / 10) : String(Math.round(v)));
   const cost = (r) => r.main.reduce((c, m) => { const i = iById[m.id]; return i.da ? c + (i.unit === 'pc' ? m.qty * i.da.price : (m.qty / 1000) * i.da.price) : c; }, 0);
   const AROMA = new Set(['garlic', 'ginger', 'scallion', 'onion']);
-  const photoOf = (r) => { const m = r.main.find((x) => !AROMA.has(x.id) && iById[x.id].photo); return m ? iById[m.id].photo.file.replace('img/', 'img/card/') : null; };
   const grams = (m) => (iById[m.id].unit === 'pc' ? m.qty * 55 : m.qty);
   const coverage = (r) => { const tot = r.main.reduce((a, m) => a + grams(m), 0); return r.main.filter((m) => iById[m.id].da).reduce((a, m) => a + grams(m), 0) / tot; };
   const ph0 = (r) => `<div class="ph-type"><span>${esc(nm(r))}</span></div>`;
+  const ingPhotoOf = (r) => { const m = r.main.find((x) => !AROMA.has(x.id) && iById[x.id].photo); return m ? iById[m.id].photo : null; };
+  const commonsUrl = (ph) => `https://commons.wikimedia.org/wiki/${encodeURIComponent(ph.commons.replace(/ /g, '_'))}`;
+  const credit = (ph, extra) => `${t('photoBy')}: ${esc(ph.author)} · ${esc(ph.license)} · <a href="${commonsUrl(ph)}" target="_blank" rel="noopener">Wikimedia Commons</a>${extra ? ` · ${extra}` : ''}`;
+  const sThumb = (p) => (p.photo ? `<img class="s-thumb" src="img/season/thumb/${p.id}.jpg" alt="" loading="lazy" width="24" height="24">` : '');
 
   /* ---------- 外框：语言、主题 ---------- */
   function applyChrome() {
@@ -88,11 +95,13 @@
         <button type="button" class="chip" data-testid="ing-chip" data-id="${i.id}" aria-pressed="${st.sel.has(i.id)}">
           ${i.photo ? `<img src="${i.photo.file.replace('img/', 'img/thumb/')}" alt="" loading="lazy" width="30" height="30">` : '<span class="dot"></span>'}${esc(nm(i))}</button>`).join('')}
       </div>`).join('');
-    $('#pantry').innerHTML = P.map((p) => `<button type="button" class="pill" data-testid="pantry-item" data-id="${p.id}" aria-pressed="${!st.off.has(p.id)}">${esc(nm(p))}</button>`).join('');
+    $('#pantry').innerHTML = P.map((p) => `<button type="button" class="pill" data-testid="pantry-item" data-id="${p.id}" aria-pressed="${!st.off.has(p.id)}">${sThumb(p)}${esc(nm(p))}</button>`).join('');
     $('#grid').innerHTML = R.map((r) => {
-      const ph = photoOf(r); const c = cost(r);
+      const ip = ingPhotoOf(r); const c = cost(r);
+      const pic = r.photo ? `<img src="img/dish/card/${r.id}.jpg" alt="" loading="lazy" width="640" height="440">`
+        : ip ? `<img src="${ip.file.replace('img/', 'img/card/')}" alt="" loading="lazy" width="640" height="440"><span class="ph-note">${t('ingPhoto')}</span>` : ph0(r);
       return `<article class="card" data-testid="recipe-card" data-id="${r.id}" tabindex="0" role="link">
-        <div class="ph">${ph ? `<img src="${ph}" alt="" loading="lazy" width="640" height="440">` : ph0(r)}</div>
+        <div class="ph">${pic}</div>
         <div class="bd"><span class="tag">${esc(t('style')[r.style])}</span><h3>${esc(nm(r))}</h3>
         <p class="mains">${r.main.map((m) => esc(nm(iById[m.id]))).join(' · ')}</p>
         <div class="meta"><span>${r.time} ${t('min')}</span><span>${t('level')[r.level]}</span>${coverage(r) >= 0.8 ? `<span>≈ ₱${Math.round(c)}</span>` : ''}</div></div>
@@ -122,14 +131,15 @@
   /* ---------- 菜谱页 ---------- */
   function renderRecipe(r) {
     const s = st.serv[r.id] || r.servings; const k = s / r.servings;
-    const u = t('unit'); const ph = photoOf(r); const c = cost(r);
+    const u = t('unit'); const ip = ingPhotoOf(r); const c = cost(r);
     const priced = r.main.filter((m) => iById[m.id].da).length;
     const unpriced = r.main.filter((m) => !iById[m.id].da).map((m) => nm(iById[m.id]));
     const amt = (id, v, unit) => `<span class="amt" data-testid="amt" data-id="${id}">${fmt(v * k)} ${u[unit]}</span>`;
     return `<article class="fade-in" data-testid="detail" data-id="${r.id}">
       <button type="button" class="back" data-testid="close">‹ ${t('back')}</button>
       <div class="d-hero">
-        <div class="ph">${ph ? `<img src="${ph.replace('img/card/', 'img/')}" alt="">` : ph0(r)}</div>
+        <div>${r.photo ? `<div class="ph"><img src="${r.photo.file}" alt="${esc(r.name.en)}"></div><p class="credit">${credit(r.photo, t('dishNote'))}</p>`
+          : ip ? `<div class="ph"><img src="${ip.file}" alt=""><span class="ph-note">${t('ingPhoto')}</span></div><p class="credit">${t('mainPhoto')}${credit(ip)}</p>` : `<div class="ph">${ph0(r)}</div>`}</div>
         <div>
           <span class="tag">${esc(t('style')[r.style])}</span>
           <h1 class="d-title" data-testid="d-name">${esc(nm(r))}</h1>
@@ -141,7 +151,7 @@
       </div>
       <div class="cols">
         <section class="panel"><h2>${t('main')}</h2><ul class="rows">${r.main.map((m) => { const i = iById[m.id]; return `<li><span class="nm"><a href="#/i/${i.id}">${esc(nm(i))}</a><small>${t('market')} ${esc(i.name.tl)}</small></span>${amt(i.id, m.qty, i.unit)}</li>`; }).join('')}</ul></section>
-        <section class="panel"><h2>${t('season')}</h2><ul class="rows">${r.season.map((x) => { const p = pById[x.id]; return `<li><span class="nm">${esc(nm(p))}${p.cn ? `<span class="badge">${t('hard')}</span>` : ''}${p.alt ? `<small>${t('alt')}: ${esc(p.alt[st.lang])}</small>` : ''}</span>${amt(p.id, x.amt, p.unit)}</li>`; }).join('')}</ul></section>
+        <section class="panel"><h2>${t('season')}</h2><ul class="rows">${r.season.map((x) => { const p = pById[x.id]; return `<li>${sThumb(p)}<span class="nm">${esc(nm(p))}${p.cn ? `<span class="badge">${t('hard')}</span>` : ''}${p.alt ? `<small>${t('alt')}: ${esc(p.alt[st.lang])}</small>` : ''}</span>${amt(p.id, x.amt, p.unit)}</li>`; }).join('')}</ul></section>
       </div>
       <section class="panel" style="margin-top:24px"><h2>${t('steps')}</h2><ol class="steps">${r.steps.map((x) => `<li data-testid="step">${esc(x[st.lang])}</li>`).join('')}</ol></section>
       <section class="idea"><h2>${t('idea')}</h2><p data-testid="d-idea">${esc(r.idea[st.lang])}</p></section>
@@ -156,7 +166,7 @@
       <button type="button" class="back" data-testid="close">‹ ${t('back')}</button>
       <div class="d-hero">
         <div>${ph ? `<div class="ph"><img data-testid="d-photo" fetchpriority="high" src="${ph.file}" alt="${esc(i.name.en)}"></div>
-          <p class="credit" data-testid="d-credit">${t('photoBy')}: ${esc(ph.author)} · ${esc(ph.license)} · <a href="https://commons.wikimedia.org/wiki/${encodeURIComponent(ph.commons.replace(/ /g, '_'))}" target="_blank" rel="noopener">Wikimedia Commons</a></p>`
+          <p class="credit" data-testid="d-credit">${credit(ph)}</p>`
           : '<div class="ph"></div>'}</div>
         <div>
           <span class="tag">${t('cat')[i.cat]}</span>
@@ -167,6 +177,17 @@
         </div>
       </div>
       <section class="panel"><h2>${t('usedIn')}</h2><ul class="used">${used.map((r) => `<li><a data-testid="ing-recipe" data-id="${r.id}" href="#/r/${r.id}">${esc(nm(r))}</a></li>`).join('')}</ul></section>
+    </article>`;
+  }
+
+  /* ---------- 照片来源 ---------- */
+  function renderCredits() {
+    const sec = (title, list) => `<section class="panel" style="margin-top:24px"><h2>${title}</h2><ul class="credits">${list.filter((x) => x.photo).map((x) =>
+      `<li><img src="${x.photo.file}" alt="" loading="lazy" width="56" height="56"><span><b>${esc(nm(x))}</b><br>${esc(x.photo.author)} · ${esc(x.photo.license)} · <a href="${commonsUrl(x.photo)}" target="_blank" rel="noopener">Wikimedia Commons</a></span></li>`).join('')}</ul></section>`;
+    return `<article class="fade-in" id="credits-page">
+      <button type="button" class="back" data-testid="close">‹ ${t('back')}</button>
+      <h1 class="d-title">${t('credits')}</h1><p class="sub">${t('creditsSub')}</p>
+      ${sec(t('secDish'), R)}${sec(t('secSeason'), P)}${sec(t('secIng'), I)}
     </article>`;
   }
 
@@ -186,6 +207,12 @@
     const m = hash.match(/^#\/(r|i)\/([a-z0-9-]+)$/);
     const view = $('#view'); const home = $('#home');
     const o = m && (m[1] === 'r' ? rById[m[2]] : iById[m[2]]);
+    if (hash === '#/credits') {
+      if (current === 'home') st.homeY = window.scrollY;
+      view.innerHTML = renderCredits(); view.hidden = false; home.hidden = true; current = hash;
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      return;
+    }
     if (o) {
       const show = () => {
         if (location.hash !== hash) return;

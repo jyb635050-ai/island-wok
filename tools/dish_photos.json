@@ -1,0 +1,278 @@
+{
+ "tomato-egg": {
+  "file": "img/dish/tomato-egg.jpg",
+  "commons": "File:Hunan cuisine, stir-fried tomato with eggs.jpg",
+  "author": "Huangdan2060",
+  "license": "CC BY 3.0"
+ },
+ "mapo-tofu": {
+  "file": "img/dish/mapo-tofu.jpg",
+  "commons": "File:Authentic Mapo Tofu.jpg",
+  "author": "Sichuanfoodlover",
+  "license": "CC BY-SA 4.0"
+ },
+ "hongshao-pork": {
+  "file": "img/dish/hongshao-pork.jpg",
+  "commons": "File:Red braised pork (20141106191221).JPG",
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0"
+ },
+ "steamed-tilapia": {
+  "file": "img/dish/steamed-tilapia.jpg",
+  "commons": "File:Ginger Scallion Red Perch (50-366) (25058329532).jpg",
+  "author": "Tim Sackton from Somerville, MA",
+  "license": "CC BY-SA 2.0"
+ },
+ "furu-kangkong": {
+  "file": "img/dish/furu-kangkong.jpg",
+  "commons": "File:Stir Fried Morning Glory with Salted Bean Curd Sauce in Chilli - Good Friends 2023-09-06.jpg",
+  "author": "Andy Li",
+  "license": "CC0"
+ },
+ "yuxiang-eggplant": {
+  "file": "img/dish/yuxiang-eggplant.jpg",
+  "commons": "File:Yuxiangqiezi.jpg",
+  "author": "Ewan-M of Flickr",
+  "license": "CC BY-SA 2.0"
+ },
+ "dry-fried-beans": {
+  "file": "img/dish/dry-fried-beans.jpg",
+  "commons": "File:Sichuan-style-dried fried Green Beans with Minced Pork - Aberdeen Seafood, Brighton 2026-07-19.jpg",
+  "author": "Andy Li",
+  "license": "CC0"
+ },
+ "chili-pork-shreds": {
+  "file": "img/dish/chili-pork-shreds.jpg",
+  "commons": "File:Green pepper steak (青椒肉絲) (26880875325).jpg",
+  "author": "pelican from Tokyo, Japan",
+  "license": "CC BY-SA 2.0"
+ },
+ "disanxian": {
+  "file": "img/dish/disanxian.jpg",
+  "commons": "File:지삼선.jpg",
+  "author": "Paularis",
+  "license": "CC BY 4.0"
+ },
+ "laziji": {
+  "file": "img/dish/laziji.jpg",
+  "commons": "File:Laziji 辣子鸡.jpg",
+  "author": "Suginami",
+  "license": "CC0"
+ },
+ "braised-beef-potato": {
+  "file": "img/dish/braised-beef-potato.jpg",
+  "commons": "File:土豆烧牛肉.jpg",
+  "author": "xyzx124",
+  "license": "CC BY-SA 4.0"
+ },
+ "radish-beef": {
+  "file": "img/dish/radish-beef.jpg",
+  "commons": "File:Beef Brisket & White Radish in Broth.jpg",
+  "author": "Ceeseven",
+  "license": "CC BY-SA 4.0"
+ },
+ "cabbage-twice-cooked": {
+  "file": "img/dish/cabbage-twice-cooked.jpg",
+  "commons": "File:Twice-cooked Pork 回锅肉 (1648213963).jpg",
+  "author": "Alpha from Melbourne, Australia",
+  "license": "CC BY-SA 2.0"
+ },
+ "napa-tofu-stew": {
+  "file": "img/dish/napa-tofu-stew.jpg",
+  "commons": "File:Napa Cabbage & Tofu soup (白菜豆腐湯).jpg",
+  "author": "NeoBatfreak",
+  "license": "CC BY-SA 4.0"
+ },
+ "broccoli-shrimp": {
+  "file": "img/dish/broccoli-shrimp.jpg",
+  "commons": "File:HK SWH 西灣河 Sai Wan Ho SKW 筲箕灣道 33 Shau Kei Wan Road shop 麗灣大廈 Lai Wan Building 海寶漁港 Ocean Treasure Seafood Restaurant diner food 西蘭花大蝦仁 Stir-fry broccoli with peeled shrimp March 2026 N13P 03.jpg",
+  "author": "TOMW maowu LOU ShaSha",
+  "license": "CC0"
+ },
+ "braised-roundscad": {
+  "file": "img/dish/braised-roundscad.jpg",
+  "commons": "File:Red-braised perch on Z99 (20260107182918).jpg",
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0"
+ },
+ "douchi-bangus": {
+  "file": "img/dish/douchi-bangus.jpg",
+  "commons": "File:Douchi Fish.jpg",
+  "author": "Waiwong",
+  "license": "CC BY-SA 3.0"
+ },
+ "boiled-fish": {
+  "file": "img/dish/boiled-fish.jpg",
+  "commons": "File:Shuizhuyu at Hamarkand Silk Road Cuisine, Beiqinglu (20230121154615).jpg",
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0"
+ },
+ "sweet-sour-ribs": {
+  "file": "img/dish/sweet-sour-ribs.jpg",
+  "commons": "File:Tángcù páigǔ.jpg",
+  "author": "Lim Ashley",
+  "license": "CC BY 2.0"
+ },
+ "squash-ribs": {
+  "file": "img/dish/squash-ribs.jpg",
+  "commons": "File:Food 豉汁蒸排骨, 新葡苑, Shin Pu Yuan, 台北 (21531923392).jpg",
+  "author": "bryan... from Taipei, Taiwan",
+  "license": "CC BY-SA 2.0"
+ },
+ "dapanji": {
+  "file": "img/dish/dapanji.jpg",
+  "commons": "File:Dapanji Uyghur Style.jpg",
+  "author": "Mizu basyo",
+  "license": "CC BY-SA 3.0"
+ },
+ "white-cut-chicken": {
+  "file": "img/dish/white-cut-chicken.jpg",
+  "commons": "File:BeiQieJi-WhiteCutChicken.jpg",
+  "author": "Sjschen",
+  "license": "CC BY-SA 3.0"
+ },
+ "three-cup-chicken": {
+  "file": "img/dish/three-cup-chicken.jpg",
+  "commons": "File:Three Cup Chicken in Clay Pot.jpg",
+  "author": "Ceeseven",
+  "license": "CC BY-SA 4.0"
+ },
+ "tomato-egg-soup": {
+  "file": "img/dish/tomato-egg-soup.jpg",
+  "commons": "File:Tomato and egg soup.jpg",
+  "author": "NNU-10-HanRongrong",
+  "license": "CC BY 3.0"
+ },
+ "steamed-egg": {
+  "file": "img/dish/steamed-egg.jpg",
+  "commons": "File:蒸水蛋 - 基隆茶餐廳.jpg",
+  "author": "Andy Li",
+  "license": "CC0"
+ },
+ "lu-rou": {
+  "file": "img/dish/lu-rou.jpg",
+  "commons": "File:Lurou fan(Taiwanese cuisine).jpg",
+  "author": "Jzest",
+  "license": "CC BY-SA 2.5"
+ },
+ "yuxiang-pork": {
+  "file": "img/dish/yuxiang-pork.jpg",
+  "commons": "File:川菜鱼香肉丝.jpg",
+  "author": "Liuxingy",
+  "license": "CC BY-SA 4.0"
+ },
+ "jingjiang-pork": {
+  "file": "img/dish/jingjiang-pork.jpg",
+  "commons": "File:京酱肉丝.jpg",
+  "author": "Дмитрий Журавлев (dejur)",
+  "license": "CC BY-SA 3.0"
+ },
+ "hot-sour-soup": {
+  "file": "img/dish/hot-sour-soup.jpg",
+  "commons": "File:Hot-and-Sour-Soup-Bowl.jpg",
+  "author": "Evan-Amos",
+  "license": "Public domain"
+ },
+ "hunan-pork": {
+  "file": "img/dish/hunan-pork.jpg",
+  "commons": "File:Lajiao Chaorou at Xiangzhongyuan Hunan Cuisine, Beijing (20240131171407).jpg",
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0"
+ },
+ "homestyle-tofu": {
+  "file": "img/dish/homestyle-tofu.jpg",
+  "commons": "File:Hunan cuisine, Fried Tofu, Home Style.jpg",
+  "author": "Huangdan2060",
+  "license": "CC BY 3.0"
+ },
+ "braised-prawns": {
+  "file": "img/dish/braised-prawns.jpg",
+  "commons": "File:中国家常菜-油焖大虾.jpg",
+  "author": "Zsllong",
+  "license": "CC BY-SA 4.0"
+ },
+ "blanched-shrimp": {
+  "file": "img/dish/blanched-shrimp.jpg",
+  "commons": "File:Canto white boiled shrimp.jpg",
+  "author": "Alpha",
+  "license": "CC BY-SA 2.0"
+ },
+ "guobaorou": {
+  "file": "img/dish/guobaorou.jpg",
+  "commons": "File:Guobaorou at Zhenbutong, Changchun (20220826174428).jpg",
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0"
+ },
+ "bokchoy-meatball-soup": {
+  "file": "img/dish/bokchoy-meatball-soup.jpg",
+  "commons": "File:白菜粉条丸子汤 Cabbage vermicelli meatball soup-Col sopa de albóndigas vermicelli (14703418288).jpg",
+  "author": "Kun Bao",
+  "license": "CC BY 2.0"
+ },
+ "stuffed-bittermelon": {
+  "file": "img/dish/stuffed-bittermelon.jpg",
+  "commons": "File:Bitter melon soup stuffed with pork.jpg",
+  "author": "HungryHuy",
+  "license": "CC BY 2.0"
+ },
+ "salt-pepper-squid": {
+  "file": "img/dish/salt-pepper-squid.jpg",
+  "commons": "File:HK Sai Ying Pun Pokfulam Road 鴻興茶餐廳 Hung Hing Restaurant food 椒鹽魷魚 salt and pepper squid Aug 2016 DSC.jpg",
+  "author": "Moakeyaucheea",
+  "license": "CC BY-SA 4.0"
+ },
+ "shanghai-smoked-fish": {
+  "file": "img/dish/shanghai-smoked-fish.jpg",
+  "commons": "File:Deep-fried fish fillets with sweet soy sauce (2).jpg",
+  "author": "Fumikas Sagisavas",
+  "license": "CC0"
+ },
+ "sour-spicy-potato": {
+  "file": "img/dish/sour-spicy-potato.jpg",
+  "commons": "File:Taste of Beijing, Soho, London (4363975792).jpg",
+  "author": "Ewan Munro from London, UK",
+  "license": "CC BY-SA 2.0"
+ },
+ "bittermelon-egg": {
+  "file": "img/dish/bittermelon-egg.jpg",
+  "commons": "File:Sautéed bitter gourd with egg 02.jpg",
+  "author": "FBenjr123",
+  "license": "CC BY-SA 4.0"
+ },
+ "torn-cabbage": {
+  "file": "img/dish/torn-cabbage.jpg",
+  "commons": "File:Stir Fried Cabbage and Bacon 培根高丽菜.jpg",
+  "author": "Christopher",
+  "license": "CC BY 2.0"
+ },
+ "celery-squid": {
+  "file": "img/dish/celery-squid.jpg",
+  "commons": "File:Stir fried squid.jpg",
+  "author": "Thang Nguyen",
+  "license": "CC BY-SA 2.0"
+ },
+ "chayote-pork": {
+  "file": "img/dish/chayote-pork.jpg",
+  "commons": "File:Sautéed chayote okra chicken luncheon meat 05.jpg",
+  "author": "FBenjr123",
+  "license": "CC BY-SA 4.0"
+ },
+ "scallion-tofu": {
+  "file": "img/dish/scallion-tofu.jpg",
+  "commons": "File:Dubu-mu-jorim 1.jpg",
+  "author": "lazy fri13th",
+  "license": "CC BY 2.0"
+ },
+ "borscht": {
+  "file": "img/dish/borscht.jpg",
+  "commons": "File:Shanghai-style borscht at Deda Western Restaurant (20191114173345).jpg",
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0"
+ },
+ "lions-head": {
+  "file": "img/dish/lions-head.jpg",
+  "commons": "File:Lions head meatballs in brown sauce.jpg",
+  "author": "Jpatokal",
+  "license": "CC BY-SA 4.0"
+ }
+}

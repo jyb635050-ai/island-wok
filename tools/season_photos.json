@@ -1,0 +1,146 @@
+{
+ "salt": {
+  "file": "img/season/salt.jpg",
+  "commons": "File:Table salt with salt shaker V1.jpg",
+  "author": "Poyraz 72",
+  "license": "CC BY-SA 4.0"
+ },
+ "light-soy": {
+  "file": "img/season/light-soy.jpg",
+  "commons": "File:LEE KUM KEE LIGHT SOY SAUCE BIG BOTTLE CHINA VERSION.jpg",
+  "author": "Dinkun Chen",
+  "license": "CC BY-SA 4.0"
+ },
+ "dark-soy": {
+  "file": "img/season/dark-soy.jpg",
+  "commons": "File:Dark soy sauce.png",
+  "author": "Maumivi",
+  "license": "CC BY-SA 4.0"
+ },
+ "oyster-sauce": {
+  "file": "img/season/oyster-sauce.jpg",
+  "commons": "File:OysterSauce2.jpg",
+  "author": "Gossipguy",
+  "license": "CC BY-SA 3.0"
+ },
+ "doubanjiang": {
+  "file": "img/season/doubanjiang.jpg",
+  "commons": "File:Juan-cheng Doubanjiang.jpg",
+  "author": "Zzzzzjessica",
+  "license": "CC BY-SA 4.0"
+ },
+ "shaoxing-wine": {
+  "file": "img/season/shaoxing-wine.jpg",
+  "commons": "File:Shaoxing cooking rice wine by renbucholz.jpg",
+  "author": "renbucholz",
+  "license": "CC BY-SA 2.0"
+ },
+ "chinkiang-vinegar": {
+  "file": "img/season/chinkiang-vinegar.jpg",
+  "commons": "File:Label of a bottle of Chinkiang vinegar.jpg",
+  "author": "Wastrel Way",
+  "license": "CC BY-SA 4.0"
+ },
+ "sichuan-pepper": {
+  "file": "img/season/sichuan-pepper.jpg",
+  "commons": "File:Sichuan pepper.jpg",
+  "author": "Matt K",
+  "license": "CC BY-SA 4.0"
+ },
+ "star-anise": {
+  "file": "img/season/star-anise.jpg",
+  "commons": "File:Dried Star Anise Fruit Seeds.jpg",
+  "author": "Sanjay Acharya",
+  "license": "CC BY-SA 4.0"
+ },
+ "dried-chili": {
+  "file": "img/season/dried-chili.jpg",
+  "commons": "File:Dried Capsicum annuum-Red Chilli Pepper on Nanglo.jpg",
+  "author": "Sabina Bajracharya",
+  "license": "CC BY-SA 4.0"
+ },
+ "douchi": {
+  "file": "img/season/douchi.jpg",
+  "commons": "File:2015 1012 Preserved black beans douchi close-up.jpg",
+  "author": "Takeaway",
+  "license": "CC BY-SA 4.0"
+ },
+ "rock-sugar": {
+  "file": "img/season/rock-sugar.jpg",
+  "commons": "File:Guangxi old rock candy.jpg",
+  "author": "Fumikas Sagisavas",
+  "license": "CC0"
+ },
+ "five-spice": {
+  "file": "img/season/five-spice.jpg",
+  "commons": "File:Five spices detailed.jpg",
+  "author": "Tim Sackton",
+  "license": "CC BY-SA 2.0"
+ },
+ "sesame-oil": {
+  "file": "img/season/sesame-oil.jpg",
+  "commons": "File:Sesame oil.jpg",
+  "author": "Mariko GODA",
+  "license": "CC BY-SA 3.0"
+ },
+ "chili-oil": {
+  "file": "img/season/chili-oil.jpg",
+  "commons": "File:Chinese homemade chili oil made with cooking oil and dried chili peppers.jpg",
+  "author": "Suginami",
+  "license": "CC0"
+ },
+ "cassia": {
+  "file": "img/season/cassia.jpg",
+  "commons": "File:Cassia bark 1.jpg",
+  "author": "Miansari66",
+  "license": "Public domain"
+ },
+ "bay-leaf": {
+  "file": "img/season/bay-leaf.jpg",
+  "commons": "File:Dried bay leaves.jpg",
+  "author": "Mauro Cateb",
+  "license": "CC BY-SA 4.0"
+ },
+ "white-pepper": {
+  "file": "img/season/white-pepper.jpg",
+  "commons": "File:White pepper (ground).jpg",
+  "author": "Susan Slater",
+  "license": "CC BY-SA 4.0"
+ },
+ "chicken-powder": {
+  "file": "img/season/chicken-powder.jpg",
+  "commons": "File:Granulated chicken bouillon 1.jpg",
+  "author": "Anna Frodesiak",
+  "license": "CC0"
+ },
+ "fermented-tofu": {
+  "file": "img/season/fermented-tofu.jpg",
+  "commons": "File:Fermented bean curd in bowl (20220219181233).jpg",
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0"
+ },
+ "sesame-paste": {
+  "file": "img/season/sesame-paste.jpg",
+  "commons": "File:Sesame paste.jpg",
+  "author": "Fumikas Sagisavas",
+  "license": "CC0"
+ },
+ "sugar": {
+  "file": "img/season/sugar.jpg",
+  "commons": "File:Bowl of white sugar without background.jpg",
+  "author": "Douglas P Perkins",
+  "license": "CC BY 3.0"
+ },
+ "cooking-oil": {
+  "file": "img/season/cooking-oil.jpg",
+  "commons": "File:Peanut oil bottle.jpg",
+  "author": "Adam Engelhart",
+  "license": "CC BY-SA 2.0"
+ },
+ "starch": {
+  "file": "img/season/starch.jpg",
+  "commons": "File:Cornstarch mixed with water.jpg",
+  "author": "Picasa author kalaya",
+  "license": "CC BY-SA 3.0"
+ }
+}

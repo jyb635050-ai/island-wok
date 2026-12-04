@@ -62,6 +62,12 @@
   "idea": {
    "zh": "本地番茄小而酸、汁少，所以比国内多放一点、先去皮再炒出汁；白糖是为了中和酸味。鸡蛋先炒嫩盛出、最后回锅，才嫩而不老。",
    "en": "Philippine tomatoes are small and tart, so use more, peel them and cook them down; the sugar balances the acidity. Scramble the eggs separately and fold them back at the end so they stay soft."
+  },
+  "photo": {
+   "file": "img/dish/tomato-egg.jpg",
+   "commons": "File:Hunan cuisine, stir-fried tomato with eggs.jpg",
+   "author": "Huangdan2060",
+   "license": "CC BY 3.0"
   }
  },
  {
@@ -155,6 +161,12 @@
   "idea": {
    "zh": "Tokwa 是老豆腐，比川菜用的嫩豆腐硬，所以先焯水去豆腥、多煮几分钟让它吸汁；分三次勾芡，汁才能裹住硬一点的豆腐块。",
    "en": "Tokwa is firmer than the silken tofu used in Sichuan, so blanch it first and simmer longer so it soaks up the sauce. Thickening in three stages helps the sauce cling to the firmer cubes."
+  },
+  "photo": {
+   "file": "img/dish/mapo-tofu.jpg",
+   "commons": "File:Authentic Mapo Tofu.jpg",
+   "author": "Sichuanfoodlover",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -240,6 +252,12 @@
   "idea": {
    "zh": "本地 Liempo 带皮、肥瘦分明，正适合红烧。家里带来的冰糖、老抽、八角桂皮是灵魂，缺一样都不像；焯水时加料酒能去掉冷冻猪肉的腥味。",
    "en": "Skin-on liempo has the right fat-to-lean layers for red braising. The rock sugar, dark soy sauce, star anise and cassia brought from home are what make it taste right; the wine in the blanching water removes porky smells."
+  },
+  "photo": {
+   "file": "img/dish/hongshao-pork.jpg",
+   "commons": "File:Red braised pork (20141106191221).JPG",
+   "author": "N509FZ",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -313,6 +331,12 @@
   "idea": {
    "zh": "本地土豆偏糯，切丝后一定要泡水洗掉淀粉才能炒得脆。用 siling haba 代替国内的青椒丝，辣度刚好；醋沿锅边淋下去，香味比直接倒在菜上浓。",
    "en": "Local potatoes are waxy, so rinsing away the starch is essential for crunch. Siling haba stands in for Chinese green pepper with gentle heat, and vinegar hitting the hot wok edge smells far better."
+  },
+  "photo": {
+   "file": "img/dish/sour-spicy-potato.jpg",
+   "commons": "File:Taste of Beijing, Soho, London (4363975792).jpg",
+   "author": "Ewan Munro from London, UK",
+   "license": "CC BY-SA 2.0"
   }
  },
  {
@@ -382,6 +406,12 @@
   "idea": {
    "zh": "本地罗非鱼是淡水养殖，土腥味比国内鲈鱼重：撕掉黑膜、用姜和料酒腌、蒸完倒掉腥水，三步缺一不可。蒸鱼豉油是家里带来的，比本地酱油鲜甜。",
    "en": "Farmed tilapia tastes muddier than sea bass, so removing the black lining, marinating with ginger and wine, and discarding the steaming liquid all matter. Steamed fish soy sauce from home is sweeter and fresher than local soy."
+  },
+  "photo": {
+   "file": "img/dish/steamed-tilapia.jpg",
+   "commons": "File:Ginger Scallion Red Perch (50-366) (25058329532).jpg",
+   "author": "Tim Sackton from Somerville, MA",
+   "license": "CC BY-SA 2.0"
   }
  },
  {
@@ -443,6 +473,12 @@
   "idea": {
    "zh": "Kangkong 就是粤菜里的通菜，菜场一捆十几比索。腐乳本身够咸，所以不再放盐；梗比叶难熟，分开下锅才不会叶烂梗生。",
    "en": "Kangkong is the Cantonese tong choy and costs a few pesos a bundle. Fermented tofu is salty enough, so no extra salt; stems go in before leaves so both finish together."
+  },
+  "photo": {
+   "file": "img/dish/furu-kangkong.jpg",
+   "commons": "File:Stir Fried Morning Glory with Salted Bean Curd Sauce in Chilli - Good Friends 2023-09-06.jpg",
+   "author": "Andy Li",
+   "license": "CC0"
   }
  },
  {
@@ -528,6 +564,12 @@
   "idea": {
    "zh": "Talong 细长皮薄，和国内长茄子一样吸油，所以先泡盐水再煎，能少吸一半油。鱼香味靠豆瓣酱、香醋、白糖三样平衡，家里的调料正好派上用场。",
    "en": "Talong soaks up oil like Chinese long eggplant; salting first halves the oil it absorbs. The fish-fragrant flavor is a balance of doubanjiang, Chinkiang vinegar and sugar from your pantry."
+  },
+  "photo": {
+   "file": "img/dish/yuxiang-eggplant.jpg",
+   "commons": "File:Yuxiangqiezi.jpg",
+   "author": "Ewan-M of Flickr",
+   "license": "CC BY-SA 2.0"
   }
  },
  {
@@ -597,6 +639,12 @@
   "idea": {
    "zh": "Baguio beans 就是四季豆，没熟透会中毒，所以煸的时间宁长勿短、表皮起皱才算好。国内用芽菜提味，这里没有，就把肉末炒得更干更香来补。",
    "en": "Baguio beans must be cooked completely, so fry until wrinkled. Chinese versions add preserved mustard greens; without them, frying the pork extra dry gives the savory crunch."
+  },
+  "photo": {
+   "file": "img/dish/dry-fried-beans.jpg",
+   "commons": "File:Sichuan-style-dried fried Green Beans with Minced Pork - Aberdeen Seafood, Brighton 2026-07-19.jpg",
+   "author": "Andy Li",
+   "license": "CC0"
   }
  },
  {
@@ -666,7 +714,8 @@
   "idea": {
    "zh": "天热没胃口时的凉菜。Sitaw 一捆很长，正好切段摆盘；芝麻酱在菲律宾很难买，是这道菜值得从家里带的原因。",
    "en": "A cold dish for hot days. Long bundles of sitaw cut neatly into lengths, and the sesame paste you brought from home is the hard-to-find star here."
-  }
+  },
+  "photo": null
  },
  {
   "id": "bittermelon-egg",
@@ -731,6 +780,12 @@
   "idea": {
    "zh": "本地 ampalaya 比国内苦瓜更苦，盐腌挤水这一步不能省；一点白糖再压一压苦味。菲律宾人也有 ginisang ampalaya 加蛋，所以食材到处都买得到。",
    "en": "Philippine ampalaya is more bitter than the Chinese kind, so do not skip salting and squeezing; a little sugar softens it further. Filipinos cook it with egg too, so it is everywhere."
+  },
+  "photo": {
+   "file": "img/dish/bittermelon-egg.jpg",
+   "commons": "File:Sautéed bitter gourd with egg 02.jpg",
+   "author": "FBenjr123",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -804,6 +859,12 @@
   "idea": {
    "zh": "Kasim 是前腿肉，比里脊便宜又不柴，切丝前冻 20 分钟更好切。Siling haba 和国内青尖椒几乎一样，这是最接近家里味道的一道快手菜。",
    "en": "Kasim is cheaper than loin and stays juicy; freeze it 20 minutes for easy shredding. Siling haba is almost identical to Chinese green peppers, making this one of the most homelike quick dishes."
+  },
+  "photo": {
+   "file": "img/dish/chili-pork-shreds.jpg",
+   "commons": "File:Green pepper steak (青椒肉絲) (26880875325).jpg",
+   "author": "pelican from Tokyo, Japan",
+   "license": "CC BY-SA 2.0"
   }
  },
  {
@@ -869,7 +930,8 @@
   "idea": {
    "zh": "Siling haba 辣度温和、肉厚，很适合做虎皮。先干煸再放油，比直接油煎省油一半；酸甜汁里的香醋是家里带的，换本地醋要减量。",
    "en": "Siling haba is mild and thick-walled, perfect for blistering. Dry-frying before adding oil halves the oil. If you swap in local cane vinegar, use less."
-  }
+  },
+  "photo": null
  },
  {
   "id": "disanxian",
@@ -954,6 +1016,12 @@
   "idea": {
    "zh": "东北地三鲜是土豆、茄子、青椒三样，在菲律宾全能在一个菜摊买齐。国内多是过油炸，这里改成少油煎，家里锅小也好做。",
    "en": "The three treasures of northeast China are all sold at one Philippine vegetable stall. Instead of deep-frying, pan-fry with less oil, which suits a small home kitchen."
+  },
+  "photo": {
+   "file": "img/dish/disanxian.jpg",
+   "commons": "File:지삼선.jpg",
+   "author": "Paularis",
+   "license": "CC BY 4.0"
   }
  },
  {
@@ -1039,6 +1107,12 @@
   "idea": {
    "zh": "本地整鸡便宜，剁小块炸两次才干香。辣子鸡吃的是干辣椒和花椒的香，这两样菲律宾基本买不到，正是家里调料柜的用武之地。炸过的油过滤后还能炒菜。",
    "en": "A whole local chicken is cheap; small pieces fried twice get properly crisp. The dish is all about dried chili and Sichuan pepper, both nearly impossible to buy locally. Strain and reuse the frying oil."
+  },
+  "photo": {
+   "file": "img/dish/laziji.jpg",
+   "commons": "File:Laziji 辣子鸡.jpg",
+   "author": "Suginami",
+   "license": "CC0"
   }
  },
  {
@@ -1140,6 +1214,12 @@
   "idea": {
    "zh": "Punta y pecho 带骨带筋，最适合长时间红烧；本地人常拿它做 nilaga 清汤，换成家里的豆瓣酱和香料，就变成下饭的红烧牛腩。土豆最后放才不会炖烂。",
    "en": "Bone-in punta y pecho is made for long braising; Filipinos use it for nilaga soup. With doubanjiang and whole spices from home it becomes rice-friendly red-braised beef. Add the potato last so it holds its shape."
+  },
+  "photo": {
+   "file": "img/dish/braised-beef-potato.jpg",
+   "commons": "File:土豆烧牛肉.jpg",
+   "author": "xyzx124",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -1213,6 +1293,12 @@
   "idea": {
    "zh": "本地 labanos 比国内白萝卜细、辣，先焯水再炖就温和了。这是清汤做法，菲律宾人的 nilaga 也是牛腩炖汤，只是我们用八角桂皮换掉了胡椒粒和香蕉。",
    "en": "Local labanos is slimmer and sharper than daikon; blanching mellows it. This clear-broth stew is close to Filipino nilaga, but star anise and cassia replace peppercorns and saba banana."
+  },
+  "photo": {
+   "file": "img/dish/radish-beef.jpg",
+   "commons": "File:Beef Brisket & White Radish in Broth.jpg",
+   "author": "Ceeseven",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -1286,7 +1372,8 @@
   "idea": {
    "zh": "番茄分两次放：先炒成酱打底，后放的保留果肉。本地番茄酸，白糖比国内多一点；不想用糖可以加一勺番茄酱（ketchup）。",
    "en": "Add tomato twice: first cooked into a base, then fresh chunks for texture. Local tomatoes are tart, so a little more sugar helps; a spoon of ketchup also works."
-  }
+  },
+  "photo": null
  },
  {
   "id": "cabbage-twice-cooked",
@@ -1367,6 +1454,12 @@
   "idea": {
    "zh": "国内回锅肉配蒜苗，菲律宾菜场很少见，四川人家常用包菜代替，甜脆还吸油。豆瓣酱加甜面酱的组合是回锅肉的味道核心，两样都从家里带。",
    "en": "Sichuan cooks often swap the hard-to-find garlic shoots for cabbage, which turns sweet and soaks up the fat. Doubanjiang plus sweet bean sauce is the essential flavor, both from your pantry."
+  },
+  "photo": {
+   "file": "img/dish/cabbage-twice-cooked.jpg",
+   "commons": "File:Twice-cooked Pork 回锅肉 (1648213963).jpg",
+   "author": "Alpha from Melbourne, Australia",
+   "license": "CC BY-SA 2.0"
   }
  },
  {
@@ -1444,6 +1537,12 @@
   "idea": {
    "zh": "本地包菜结球紧，选偏扁、叶子松的那种炒出来更脆。手撕比刀切的断面粗糙，挂汁更多；整道菜要大火快炒，别盖锅盖。",
    "en": "Local cabbage is tight; choose a flatter, looser head for crunch. Torn edges hold more sauce than cut ones. Keep the heat high and never cover the wok."
+  },
+  "photo": {
+   "file": "img/dish/torn-cabbage.jpg",
+   "commons": "File:Stir Fried Cabbage and Bacon 培根高丽菜.jpg",
+   "author": "Christopher",
+   "license": "CC BY 2.0"
   }
  },
  {
@@ -1517,7 +1616,8 @@
   "idea": {
    "zh": "Pechay Baguio 才是大白菜，菜帮厚，斜刀片薄才熟得快、出水少。碗汁提前调好一次倒入，整个过程不超过 3 分钟，白菜才脆。",
    "en": "Pechay Baguio is napa cabbage; thin bias slices cook fast and release less water. Mixing the sauce ahead and adding it at once keeps the whole cook under 3 minutes."
-  }
+  },
+  "photo": null
  },
  {
   "id": "napa-tofu-stew",
@@ -1594,6 +1694,12 @@
   "idea": {
    "zh": "东北的冬天炖菜，用大白菜和 tokwa 正合适：tokwa 结实不易碎，炖久了更吸汤。一锅连汤带菜，配米饭就是一顿。",
    "en": "A northeastern winter stew. Firm tokwa holds together and soaks up the broth over a long simmer. One pot with rice makes a full meal."
+  },
+  "photo": {
+   "file": "img/dish/napa-tofu-stew.jpg",
+   "commons": "File:Napa Cabbage & Tofu soup (白菜豆腐湯).jpg",
+   "author": "NeoBatfreak",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -1659,7 +1765,8 @@
   "idea": {
    "zh": "本地 Pechay 叶子大、梗短，和广东的小白菜很像。焯水时加油能让菜色更绿；蚝油在菲律宾超市就能买到，是一道不靠家里调料也能做的快手菜。",
    "en": "Native pechay is very close to Cantonese baby bok choy. A few drops of oil in the blanching water keep it bright green. Oyster sauce is sold in every Philippine supermarket."
-  }
+  },
+  "photo": null
  },
  {
   "id": "broccoli-shrimp",
@@ -1732,6 +1839,12 @@
   "idea": {
    "zh": "菲律宾海边虾便宜，剥虾仁大约损耗一半重量，所以按带壳 250 克买。本地西兰花小朵，焯水时间比国内的短。",
    "en": "Shrimp is affordable near the coast; peeling loses about half the weight, so buy 250 g shell-on. Local broccoli florets are small and need less blanching."
+  },
+  "photo": {
+   "file": "img/dish/broccoli-shrimp.jpg",
+   "commons": "File:HK SWH 西灣河 Sai Wan Ho SKW 筲箕灣道 33 Shau Kei Wan Road shop 麗灣大廈 Lai Wan Building 海寶漁港 Ocean Treasure Seafood Restaurant diner food 西蘭花大蝦仁 Stir-fry broccoli with peeled shrimp March 2026 N13P 03.jpg",
+   "author": "TOMW maowu LOU ShaSha",
+   "license": "CC0"
   }
  },
  {
@@ -1813,7 +1926,8 @@
   "idea": {
    "zh": "干锅的关键是不加水、把花菜煸干，所以要撕小、沥干。本地花菜偏紧实，比国内的有机花菜更难入味，豆瓣酱和五花肉的油就是帮它入味的。",
    "en": "Dry-pot means no added water, so florets must be small and dry. Compact local cauliflower absorbs flavor slowly; pork fat and doubanjiang do the work."
-  }
+  },
+  "photo": null
  },
  {
   "id": "celery-squid",
@@ -1894,6 +2008,12 @@
   "idea": {
    "zh": "本地 pusit 很新鲜，最怕炒老：焯水不超过 20 秒，回锅后 30 秒内出锅。西芹的清脆配鱿鱼的弹，是广东家常的配法。",
    "en": "Fresh local pusit turns rubbery fast: blanch no more than 20 seconds and finish within 30 seconds back in the wok. Crisp celery with springy squid is a classic Cantonese pairing."
+  },
+  "photo": {
+   "file": "img/dish/celery-squid.jpg",
+   "commons": "File:Stir fried squid.jpg",
+   "author": "Thang Nguyen",
+   "license": "CC BY-SA 2.0"
   }
  },
  {
@@ -1971,7 +2091,8 @@
   "idea": {
    "zh": "酱爆是鲁菜的手法：先把酱小火炒出香味，再大火快炒主料。两种酱都够咸，不需要再放盐；本地红洋葱比白洋葱冲，炒软一点就甜了。",
    "en": "Jiangbao is a Shandong technique: fry the bean sauces gently, then flash-fry the main ingredient. Both sauces are salty enough, so no salt; sharp red onions turn sweet once softened."
-  }
+  },
+  "photo": null
  },
  {
   "id": "braised-roundscad",
@@ -2052,6 +2173,12 @@
   "idea": {
    "zh": "Galunggong 就是闽南人熟悉的巴浪鱼，是菲律宾最平价的海鱼。擦干、热锅、不急着翻，是煎鱼不破皮的三个要点；醋能去腥还让鱼骨变软。",
    "en": "Galunggong is the round scad Fujianese cooks know, and the cheapest sea fish in the Philippines. Dry fish, a hot pan and patience keep the skin intact; vinegar removes fishiness and softens bones."
+  },
+  "photo": {
+   "file": "img/dish/braised-roundscad.jpg",
+   "commons": "File:Red-braised perch on Z99 (20260107182918).jpg",
+   "author": "N509FZ",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -2121,6 +2248,12 @@
   "idea": {
    "zh": "Bangus 刺多，但鱼腩部分刺少肉肥，超市有现成的 boneless bangus belly。豆豉的咸香很配这种油润的鱼，粤式蒸法比本地的煎炸更清爽。",
    "en": "Bangus is bony, but the belly is rich and nearly boneless; supermarkets sell it ready to cook. Salty fermented black beans suit the oily fish, and Cantonese steaming is lighter than frying."
+  },
+  "photo": {
+   "file": "img/dish/douchi-bangus.jpg",
+   "commons": "File:Douchi Fish.jpg",
+   "author": "Waiwong",
+   "license": "CC BY-SA 3.0"
   }
  },
  {
@@ -2218,6 +2351,12 @@
   "idea": {
    "zh": "国内用草鱼，这里用便宜的罗非鱼，肉质一样细嫩、刺少。淋油那一下是香味来源，干辣椒和花椒都是家里带的，比本地 siling labuyo 香而不冲。",
    "en": "Cheap tilapia replaces grass carp with the same tender, low-bone flesh. The final splash of hot oil over dried chili and Sichuan pepper from home creates the aroma; local siling labuyo is hotter but less fragrant."
+  },
+  "photo": {
+   "file": "img/dish/boiled-fish.jpg",
+   "commons": "File:Shuizhuyu at Hamarkand Silk Road Cuisine, Beiqinglu (20230121154615).jpg",
+   "author": "N509FZ",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -2295,6 +2434,12 @@
   "idea": {
    "zh": "无锡、上海一带的做法，靠香醋和白糖收出亮汁，不用番茄酱。香醋分两次放：先放的炖进肉里，最后放的保留酸香。本地排骨要让摊主锯成小段。",
    "en": "The Wuxi and Shanghai style uses Chinkiang vinegar and sugar for the glaze, no ketchup. Add vinegar twice: once to braise in, once at the end for aroma. Ask the butcher to saw the ribs small."
+  },
+  "photo": {
+   "file": "img/dish/sweet-sour-ribs.jpg",
+   "commons": "File:Tángcù páigǔ.jpg",
+   "author": "Lim Ashley",
+   "license": "CC BY 2.0"
   }
  },
  {
@@ -2364,7 +2509,8 @@
   "idea": {
    "zh": "广东人的家常老火汤。要用黄色甜玉米，白色的糯玉米煲不出甜味；盐最后放，排骨才不会紧。天热也可以煲好放冰箱，第二天更入味。",
    "en": "An everyday Cantonese slow soup. Use yellow sweet corn, not the white glutinous kind, for sweetness. Salt at the end keeps the ribs tender; it tastes even better the next day."
-  }
+  },
+  "photo": null
  },
  {
   "id": "loofah-egg-soup",
@@ -2437,7 +2583,8 @@
   "idea": {
    "zh": "Patola 是有棱的丝瓜，只刨掉棱角就好，保留一点绿皮汤色更好看。丝瓜切好要立刻下锅，放久会发黑。十五分钟的快手汤，配任何菜都行。",
    "en": "Patola only needs its ridges peeled; leaving some green skin keeps the soup pretty. Cook it right after cutting so it does not darken. A fifteen-minute soup that goes with anything."
-  }
+  },
+  "photo": null
  },
  {
   "id": "upo-pork",
@@ -2506,7 +2653,8 @@
   "idea": {
    "zh": "Upo 就是国内的瓠子、葫芦瓜，本地人用来煮 ginisang upo。它自己会出甜水，所以不放糖、少放水；嫩瓜皮薄，老了要削厚一点。",
    "en": "Upo is the Chinese hulu gourd that Filipinos sauté as ginisang upo. It releases sweet juice, so no sugar or water is needed; peel older gourds more thickly."
-  }
+  },
+  "photo": null
  },
  {
   "id": "upo-shrimp-soup",
@@ -2567,7 +2715,8 @@
   "idea": {
    "zh": "整只带壳的虾煮汤，虾壳就是汤底的鲜味来源，比放鸡精更自然。这道汤和菲律宾的 upo 汤很像，只是我们用姜和白胡椒代替了 patis。",
    "en": "Shell-on shrimp give the broth its sweetness, better than any powder. It resembles Filipino upo soup, with ginger and white pepper instead of fish sauce."
-  }
+  },
+  "photo": null
  },
  {
   "id": "vinegar-sprouts",
@@ -2632,7 +2781,8 @@
   "idea": {
    "zh": "Togue 一包十几比索，是最省钱的炒菜。火要大、时间要短，一出水就软塌了；醋淋在锅边激出香味，豆芽也更脆。",
    "en": "A bag of togue costs very little. High heat and under a minute keep it crisp; vinegar on the hot wok edge adds aroma and keeps the sprouts snappy."
-  }
+  },
+  "photo": null
  },
  {
   "id": "chili-oil-radish",
@@ -2697,7 +2847,8 @@
   "idea": {
    "zh": "本地 labanos 带点辣，用盐腌出水正好去掉辛辣和一部分盐分，留下脆甜。凉菜下饭也下酒，冰箱里能放两天。",
    "en": "Salting local labanos draws out its sharpness and much of the salt, leaving it crisp and sweet. A cold side that keeps two days in the fridge."
-  }
+  },
+  "photo": null
  },
  {
   "id": "squash-ribs",
@@ -2774,6 +2925,12 @@
   "idea": {
    "zh": "粤式茶楼的豉汁蒸排骨，底下垫本地 kalabasa：南瓜吸了排骨汁又粉又甜，一盘有肉有菜。排骨泡掉血水、淀粉锁汁，蒸出来才嫩。",
    "en": "Dim sum black bean ribs steamed over local kalabasa, which soaks up the juices and turns sweet. Soaking out the blood and coating with starch keeps the ribs tender."
+  },
+  "photo": {
+   "file": "img/dish/squash-ribs.jpg",
+   "commons": "File:Food 豉汁蒸排骨, 新葡苑, Shin Pu Yuan, 台北 (21531923392).jpg",
+   "author": "bryan... from Taipei, Taiwan",
+   "license": "CC BY-SA 2.0"
   }
  },
  {
@@ -2847,6 +3004,12 @@
   "idea": {
    "zh": "Sayote 是菜场最便宜的瓜之一，口感像脆一点的西葫芦。削皮会出黏液，戴手套或手上抹油；切丝快炒保持脆，比本地炖汤的做法更下饭。",
    "en": "Sayote is one of the cheapest market vegetables, like a crisper zucchini. Its sap is sticky, so wear gloves. Shredded and flash-fried, it is crunchier and more rice-friendly than in local soups."
+  },
+  "photo": {
+   "file": "img/dish/chayote-pork.jpg",
+   "commons": "File:Sautéed chayote okra chicken luncheon meat 05.jpg",
+   "author": "FBenjr123",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -2968,6 +3131,12 @@
   "idea": {
    "zh": "新疆大盘鸡用一整只鸡，本地整鸡便宜，刚好一锅。香料全靠家里带的八角、桂皮、花椒和干辣椒；剩下的汤汁拌面或拌饭都香。",
    "en": "Big plate chicken uses a whole bird, and local whole chickens are cheap. The spices all come from your pantry; leftover sauce is wonderful over noodles or rice."
+  },
+  "photo": {
+   "file": "img/dish/dapanji.jpg",
+   "commons": "File:Dapanji Uyghur Style.jpg",
+   "author": "Mizu basyo",
+   "license": "CC BY-SA 3.0"
   }
  },
  {
@@ -3033,6 +3202,12 @@
   "idea": {
    "zh": "本地肉鸡一只 1 公斤左右，浸 25 分钟刚好熟。白切鸡靠的是鸡本身和姜葱蘸料，不需要什么难买的调料，是在菲律宾最容易做出家乡味的粤菜之一。",
    "en": "A local broiler of about 1 kg cooks perfectly in 25 minutes. White-cut chicken relies on the bird and the ginger-scallion dip, so it is one of the easiest Cantonese tastes of home to make here."
+  },
+  "photo": {
+   "file": "img/dish/white-cut-chicken.jpg",
+   "commons": "File:BeiQieJi-WhiteCutChicken.jpg",
+   "author": "Sjschen",
+   "license": "CC BY-SA 3.0"
   }
  },
  {
@@ -3102,6 +3277,12 @@
   "idea": {
    "zh": "三杯指香油、米酒、酱油各一杯，是闽台菜。国内常放九层塔，菲律宾菜场的 balanoy（罗勒）可以最后撒一把，没有也不影响；关键是冰糖和料酒。",
    "en": "Three cups means sesame oil, rice wine and soy sauce, a Fujian-Taiwanese classic. Local balanoy basil can stand in for Thai basil at the end if you have it; the rock sugar and wine matter most."
+  },
+  "photo": {
+   "file": "img/dish/three-cup-chicken.jpg",
+   "commons": "File:Three Cup Chicken in Clay Pot.jpg",
+   "author": "Ceeseven",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -3167,6 +3348,12 @@
   "idea": {
    "zh": "先把番茄炒出汁再加水，汤才红才浓；本地番茄酸，可以多放一个。薄芡让蛋花浮起来，是国内食堂那个味道。",
    "en": "Cook the tomato down before adding water for a red, rich broth; use an extra local tomato because they are small. A light starch slurry keeps the egg ribbons floating."
+  },
+  "photo": {
+   "file": "img/dish/tomato-egg-soup.jpg",
+   "commons": "File:Tomato and egg soup.jpg",
+   "author": "NNU-10-HanRongrong",
+   "license": "CC BY 3.0"
   }
  },
  {
@@ -3224,6 +3411,12 @@
   "idea": {
    "zh": "菲律宾鸡蛋 Medium 号和国内普通鸡蛋差不多大，按 1:1.5 加水就不会错。过滤和盖保鲜膜是蒸出镜面没有蜂窝的关键，给孩子或胃口不好时吃。",
    "en": "A medium Philippine egg matches a regular Chinese egg, so the 1 to 1.5 water ratio works. Straining and covering give a smooth mirror surface; good for kids or an upset stomach."
+  },
+  "photo": {
+   "file": "img/dish/steamed-egg.jpg",
+   "commons": "File:蒸水蛋 - 基隆茶餐廳.jpg",
+   "author": "Andy Li",
+   "license": "CC0"
   }
  },
  {
@@ -3309,6 +3502,12 @@
   "idea": {
    "zh": "卤肉饭的灵魂是油葱酥，台湾用红葱头，菲律宾的红洋葱小而冲，切碎慢炸效果很接近。五花肉切丁不绞，才有咬劲；卤蛋一起炖，一锅出两样。",
    "en": "Fried shallots are the soul of lu rou; small, sharp Philippine red onions fried slowly come very close. Dice rather than grind the pork for bite, and braise eggs in the same pot."
+  },
+  "photo": {
+   "file": "img/dish/lu-rou.jpg",
+   "commons": "File:Lurou fan(Taiwanese cuisine).jpg",
+   "author": "Jzest",
+   "license": "CC BY-SA 2.5"
   }
  },
  {
@@ -3402,6 +3601,12 @@
   "idea": {
    "zh": "国内配木耳和笋丝，菲律宾不好买，用胡萝卜和甜椒代替，颜色和脆度都够。鱼香汁糖醋比例 1:1，按家里口味微调。",
    "en": "Wood ear and bamboo shoots are hard to find, so carrot and bell pepper replace them for color and crunch. Keep sugar and vinegar about one to one and adjust to taste."
+  },
+  "photo": {
+   "file": "img/dish/yuxiang-pork.jpg",
+   "commons": "File:川菜鱼香肉丝.jpg",
+   "author": "Liuxingy",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -3475,6 +3680,12 @@
   "idea": {
    "zh": "北京用大葱白，本地小香葱细，就多放一倍、只用葱白和浅绿部分。甜面酱是灵魂，菲律宾几乎买不到，家里带的一定留给这道菜。可以用生菜叶包着吃。",
    "en": "Beijing uses thick leeks; local spring onions are thin, so double them and use the white parts. Sweet bean sauce is nearly impossible to buy here. Try wrapping it in lettuce leaves."
+  },
+  "photo": {
+   "file": "img/dish/jingjiang-pork.jpg",
+   "commons": "File:京酱肉丝.jpg",
+   "author": "Дмитрий Журавлев (dejur)",
+   "license": "CC BY-SA 3.0"
   }
  },
  {
@@ -3564,6 +3775,12 @@
   "idea": {
    "zh": "酸辣汤的酸来自香醋、辣来自白胡椒，两样都要关火后放，煮久就跑味了。国内还放木耳和笋，这里用胡萝卜和 tokwa 也很满足。",
    "en": "Sourness comes from Chinkiang vinegar and heat from white pepper; add both off the heat or they fade. Carrot and tokwa replace the wood ear and bamboo shoots."
+  },
+  "photo": {
+   "file": "img/dish/hot-sour-soup.jpg",
+   "commons": "File:Hot-and-Sour-Soup-Bowl.jpg",
+   "author": "Evan-Amos",
+   "license": "Public domain"
   }
  },
  {
@@ -3637,6 +3854,12 @@
   "idea": {
    "zh": "湖南人最想念的小炒肉。Siling haba 的辣度比湖南螺丝椒温和，怕辣的正好；能吃辣的再加两根 siling labuyo。辣椒先干煸，香味和锅气才出得来。",
    "en": "The stir-fry Hunan people miss most. Siling haba is milder than Hunan peppers; add a couple of siling labuyo for more heat. Dry-frying the chilies first brings out the smoky aroma."
+  },
+  "photo": {
+   "file": "img/dish/hunan-pork.jpg",
+   "commons": "File:Lajiao Chaorou at Xiangzhongyuan Hunan Cuisine, Beijing (20240131171407).jpg",
+   "author": "N509FZ",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -3710,6 +3933,12 @@
   "idea": {
    "zh": "鲁菜葱烧的关键是把葱煸出焦香。Tokwa 是老豆腐，煎过不容易碎，正适合葱烧；本地葱细，所以用量给得多。",
    "en": "Shandong scallion braising depends on frying the onion until browned and fragrant. Firm tokwa holds together after frying; local onions are thin, so use plenty."
+  },
+  "photo": {
+   "file": "img/dish/scallion-tofu.jpg",
+   "commons": "File:Dubu-mu-jorim 1.jpg",
+   "author": "lazy fri13th",
+   "license": "CC BY 2.0"
   }
  },
  {
@@ -3787,6 +4016,12 @@
   "idea": {
    "zh": "川菜馆的家常豆腐要先煎后烧，tokwa 本来就硬，煎完外皮起壳更吸汁。豆瓣酱提供咸香，所以不需要再放盐。",
    "en": "Restaurant home-style tofu is fried, then braised; firm tokwa forms a skin that drinks up the sauce. Doubanjiang supplies the salt, so none is added."
+  },
+  "photo": {
+   "file": "img/dish/homestyle-tofu.jpg",
+   "commons": "File:Hunan cuisine, Fried Tofu, Home Style.jpg",
+   "author": "Huangdan2060",
+   "license": "CC BY 3.0"
   }
  },
  {
@@ -3860,6 +4095,12 @@
   "idea": {
    "zh": "油焖大虾的红和香都来自虾头里的虾黄，所以一定要买带头的整虾、并且用铲子压出来。菲律宾的海虾新鲜便宜，比国内做起来还划算。",
    "en": "The red color and flavor come from the shrimp heads, so buy whole shrimp and press the heads. Philippine sea shrimp are fresh and affordable, cheaper than back home."
+  },
+  "photo": {
+   "file": "img/dish/braised-prawns.jpg",
+   "commons": "File:中国家常菜-油焖大虾.jpg",
+   "author": "Zsllong",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -3925,6 +4166,12 @@
   "idea": {
    "zh": "新鲜的虾最适合白灼，吃的是原味。菲律宾海边城市的虾常常是当天捕的，挑头不发黑、壳硬的就行；蘸料用家里的蒸鱼豉油。",
    "en": "Very fresh shrimp suit plain poaching best. Coastal Philippine markets often sell same-day catch; choose firm shells and clean heads, and dip in steamed fish soy sauce from home."
+  },
+  "photo": {
+   "file": "img/dish/blanched-shrimp.jpg",
+   "commons": "File:Canto white boiled shrimp.jpg",
+   "author": "Alpha",
+   "license": "CC BY-SA 2.0"
   }
  },
  {
@@ -4014,6 +4261,12 @@
   "idea": {
    "zh": "上海人家的罗宋汤不用甜菜，靠番茄炒出红色和酸甜，菲律宾的菜摊上这些菜一样不缺。土豆炖烂后汤会自然变稠，不用面粉。",
    "en": "Shanghai borscht skips beetroot and gets its color from fried-down tomatoes, all easy to find at a Philippine stall. Potatoes thicken the soup naturally, no flour needed."
+  },
+  "photo": {
+   "file": "img/dish/borscht.jpg",
+   "commons": "File:Shanghai-style borscht at Deda Western Restaurant (20191114173345).jpg",
+   "author": "N509FZ",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -4111,6 +4364,12 @@
   "idea": {
    "zh": "扬州狮子头要肥瘦三七开的肉末，超市的 giniling 偏瘦，最好让摊主现绞带肥的。红烧狮子头扬州的配法是一圈青菜，菜场的小白菜（pechay）最接近，吸饱肉汁比肉还好吃；想做清炖版就换成大白菜。",
    "en": "Yangzhou meatballs need about 30 percent fat; supermarket giniling is lean, so ask a butcher to grind fattier pork. Red-braised Yangzhou style is served ringed with greens, and market pechay is the closest match; it soaks up the juices and steals the show. For the clear-broth version use napa cabbage instead."
+  },
+  "photo": {
+   "file": "img/dish/lions-head.jpg",
+   "commons": "File:Lions head meatballs in brown sauce.jpg",
+   "author": "Jpatokal",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -4188,6 +4447,12 @@
   "idea": {
    "zh": "哈尔滨老式锅包肉用白醋，菲律宾超市的甘蔗醋也能代替，用香醋颜色深一点但更香。炸油用 800 毫升是为了能浸过肉片，炸完过滤可重复用。",
    "en": "Old Harbin guobaorou uses white vinegar; local cane vinegar works too, while Chinkiang vinegar is darker but more fragrant. The 800 ml of oil is for deep-frying and can be strained and reused."
+  },
+  "photo": {
+   "file": "img/dish/guobaorou.jpg",
+   "commons": "File:Guobaorou at Zhenbutong, Changchun (20220826174428).jpg",
+   "author": "N509FZ",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -4273,7 +4538,8 @@
   "idea": {
    "zh": "东北用的是大酱，这里拿豆瓣酱代替，咸鲜够但少了点豆香。乱炖就是把菜场买的剩菜一锅炖，土豆茄子豇豆玉米番茄，在菲律宾一个菜摊就买齐。",
    "en": "Northeastern cooks use dajiang soybean paste; doubanjiang is a close stand-in. This stew is for using up market vegetables, and every one of them is at a single Philippine stall."
-  }
+  },
+  "photo": null
  },
  {
   "id": "bokchoy-meatball-soup",
@@ -4350,6 +4616,12 @@
   "idea": {
    "zh": "最家常的一碗汤，丸子用小火煮才嫩，水大开会把丸子冲散。本地 Pechay 下锅两分钟就好，煮久就黄了。",
    "en": "The homiest soup: keep the water at a gentle simmer so the meatballs stay tender and whole. Native pechay needs only two minutes or it turns yellow."
+  },
+  "photo": {
+   "file": "img/dish/bokchoy-meatball-soup.jpg",
+   "commons": "File:白菜粉条丸子汤 Cabbage vermicelli meatball soup-Col sopa de albóndigas vermicelli (14703418288).jpg",
+   "author": "Kun Bao",
+   "license": "CC BY 2.0"
   }
  },
  {
@@ -4435,6 +4707,12 @@
   "idea": {
    "zh": "客家酿苦瓜。本地 ampalaya 细长，切圈正好一口一个；先焯水去掉一部分苦味，肉馅的油和豆豉的咸香再中和剩下的苦。",
    "en": "Hakka stuffed bitter melon. Slim local ampalaya makes bite-size rings; blanching removes some bitterness, and the pork fat and black beans balance the rest."
+  },
+  "photo": {
+   "file": "img/dish/stuffed-bittermelon.jpg",
+   "commons": "File:Bitter melon soup stuffed with pork.jpg",
+   "author": "HungryHuy",
+   "license": "CC BY 2.0"
   }
  },
  {
@@ -4512,6 +4790,12 @@
   "idea": {
    "zh": "本地也有 calamares 炸鱿鱼圈，但裹的是面糊；粤式椒盐只裹薄淀粉，更脆更香。花椒和五香粉让椒盐有家乡味，炸油过滤后还能再用。",
    "en": "Filipino calamares uses a batter; Cantonese salt and pepper squid has only a thin starch coat for extra crunch. Sichuan pepper and five-spice make the seasoning taste like home."
+  },
+  "photo": {
+   "file": "img/dish/salt-pepper-squid.jpg",
+   "commons": "File:HK Sai Ying Pun Pokfulam Road 鴻興茶餐廳 Hung Hing Restaurant food 椒鹽魷魚 salt and pepper squid Aug 2016 DSC.jpg",
+   "author": "Moakeyaucheea",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -4597,6 +4881,12 @@
   "idea": {
    "zh": "上海熏鱼并不烟熏，是炸后浸甜卤。国内用草鱼，罗非鱼肉质相近、刺更少；热鱼进冷卤是它外脆里入味的诀窍，冷吃热吃都行，冰箱能放三天。",
    "en": "Shanghai smoked fish is not smoked at all: it is fried and soaked in sweet soy. Tilapia replaces grass carp with fewer bones. Hot fish into cool sauce gives the crisp-yet-seasoned texture; it keeps three days."
+  },
+  "photo": {
+   "file": "img/dish/shanghai-smoked-fish.jpg",
+   "commons": "File:Deep-fried fish fillets with sweet soy sauce (2).jpg",
+   "author": "Fumikas Sagisavas",
+   "license": "CC0"
   }
  }
 ]

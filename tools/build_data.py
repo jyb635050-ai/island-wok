@@ -1,6 +1,6 @@
 """把 tools/src_*.py 的可读源数据生成 data/*.json，并做自检（逐道菜报告问题，比判卷更细）。
 用法：python tools/build_data.py
-照片信息来自 tools/photos.json（{食材id: {file, commons, author, license}}），没有就是 null。
+照片信息来自 tools/photos.json（食材）、dish_photos.json（成品菜）、season_photos.json（调料），格式 {id: {file, commons, author, license}}，没有就是 null。
 """
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -13,10 +13,14 @@ try:
 except ImportError:
     R2 = []
 
-photos = {}
-pf = os.path.join(HERE, 'photos.json')
-if os.path.exists(pf):
-    photos = json.load(open(pf, encoding='utf-8'))
+def load_photos(name):
+    f = os.path.join(HERE, name)
+    return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
+
+
+photos = load_photos('photos.json')               # 食材
+dish_photos = load_photos('dish_photos.json')     # 成品菜（photo_extra*.py）
+season_photos = load_photos('season_photos.json') # 调料
 
 ings = []
 for (iid, zh, en, tl, cat, unit, da, tz, te) in INGREDIENTS:
@@ -24,7 +28,7 @@ for (iid, zh, en, tl, cat, unit, da, tz, te) in INGREDIENTS:
                  'da': {'name': da, 'price': DA_PRICES[da]} if da else None,
                  'tip': {'zh': tz, 'en': te}, 'photo': photos.get(iid)})
 pantry = [{'id': pid, 'name': {'zh': zh, 'en': en}, 'unit': u, 'cn': cn, 'saltPct': s,
-           'alt': {'zh': a[0], 'en': a[1]} if a else None} for (pid, zh, en, u, cn, s, a) in PANTRY]
+           'alt': {'zh': a[0], 'en': a[1]} if a else None, 'photo': season_photos.get(pid)} for (pid, zh, en, u, cn, s, a) in PANTRY]
 iby = {i['id']: i for i in ings}
 pby = {p['id']: p for p in pantry}
 
@@ -42,7 +46,7 @@ for (rid, zh, en, style, serv, t, lvl, main, season, steps, idea) in R1 + R2:
     r = {'id': rid, 'name': {'zh': zh, 'en': en}, 'style': style, 'servings': serv, 'time': t, 'level': lvl,
          'main': [{'id': k, 'qty': v} for k, v in parse(main)],
          'season': [{'id': k, 'amt': v} for k, v in parse(season)],
-         'steps': [{'zh': a, 'en': b} for a, b in steps], 'idea': {'zh': idea[0], 'en': idea[1]}}
+         'steps': [{'zh': a, 'en': b} for a, b in steps], 'idea': {'zh': idea[0], 'en': idea[1]}, 'photo': dish_photos.get(rid)}
     recipes.append(r)
     zs = '\n'.join(s['zh'] for s in r['steps']); es = '\n'.join(s['en'] for s in r['steps']).lower()
     e = []
