@@ -155,7 +155,7 @@
     return `<article class="fade-in" data-testid="ing-detail" data-id="${i.id}">
       <button type="button" class="back" data-testid="close">‹ ${t('back')}</button>
       <div class="d-hero">
-        <div>${ph ? `<div class="ph"><img data-testid="d-photo" src="${ph.file}" alt="${esc(i.name.en)}"></div>
+        <div>${ph ? `<div class="ph"><img data-testid="d-photo" fetchpriority="high" src="${ph.file}" alt="${esc(i.name.en)}"></div>
           <p class="credit" data-testid="d-credit">${t('photoBy')}: ${esc(ph.author)} · ${esc(ph.license)} · <a href="https://commons.wikimedia.org/wiki/${encodeURIComponent(ph.commons.replace(/ /g, '_'))}" target="_blank" rel="noopener">Wikimedia Commons</a></p>`
           : '<div class="ph"></div>'}</div>
         <div>
