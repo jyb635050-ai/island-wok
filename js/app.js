@@ -172,15 +172,29 @@
 
   /* ---------- 路由 ---------- */
   let current = 'home';
+  // 食材页的大图先在后台载好再整页换上，免得先出空框再跳一下；网慢时最多等 2.5 秒
+  const loaded = new Set();
+  function whenPhoto(src, cb) {
+    if (loaded.has(src)) return cb();
+    const im = new Image(); let done = false;
+    const fin = (ok) => { if (done) return; done = true; if (ok) loaded.add(src); cb(); };
+    im.onload = () => fin(true); im.onerror = () => fin(false); setTimeout(() => fin(false), 2500);
+    im.src = src;
+  }
   function route() {
-    const m = location.hash.match(/^#\/(r|i)\/([a-z0-9-]+)$/);
+    const hash = location.hash;
+    const m = hash.match(/^#\/(r|i)\/([a-z0-9-]+)$/);
     const view = $('#view'); const home = $('#home');
     const o = m && (m[1] === 'r' ? rById[m[2]] : iById[m[2]]);
     if (o) {
-      if (current === 'home') st.homeY = window.scrollY;
-      view.innerHTML = m[1] === 'r' ? renderRecipe(o) : renderIng(o);
-      view.hidden = false; home.hidden = true; current = location.hash;
-      window.scrollTo({ top: 0, behavior: 'instant' });
+      const show = () => {
+        if (location.hash !== hash) return;
+        if (current === 'home') st.homeY = window.scrollY;
+        view.innerHTML = m[1] === 'r' ? renderRecipe(o) : renderIng(o);
+        view.hidden = false; home.hidden = true; current = hash;
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      };
+      if (m[1] === 'i' && o.photo) whenPhoto(o.photo.file, show); else show();
       return;
     }
     const wasDetail = current !== 'home';
